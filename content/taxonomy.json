@@ -1,0 +1,105 @@
+{
+  "SAT": {
+    "label": "SAT Reading and Writing",
+    "domains": [
+      {
+        "name": "Information and Ideas",
+        "skills": [
+          "Central Ideas and Details",
+          "Command of Evidence: Textual",
+          "Command of Evidence: Quantitative",
+          "Inferences"
+        ],
+        "official": true
+      },
+      {
+        "name": "Craft and Structure",
+        "skills": [
+          "Words in Context",
+          "Text Structure and Purpose",
+          "Cross-Text Connections"
+        ],
+        "official": true
+      },
+      {
+        "name": "Expression of Ideas",
+        "skills": [
+          "Rhetorical Synthesis",
+          "Transitions"
+        ],
+        "official": true
+      },
+      {
+        "name": "Standard English Conventions",
+        "skills": [
+          "Boundaries",
+          "Form, Structure, and Sense"
+        ],
+        "official": true
+      }
+    ]
+  },
+  "GAT": {
+    "label": "GAT Verbal (English)",
+    "source": "ETEC General Aptitude Test English-language guide, pp. 4–6, 9–10 and 17–19, as supplied by the platform administrator.",
+    "domains": [
+      {
+        "name": "Verbal Analogies",
+        "official": true,
+        "weight": 17,
+        "skills": [
+          "Verbal Analogy"
+        ]
+      },
+      {
+        "name": "Sentence Completion",
+        "official": true,
+        "weight": 7,
+        "skills": [
+          "Sentence Completion"
+        ]
+      },
+      {
+        "name": "Contextual Error",
+        "official": true,
+        "weight": 10,
+        "skills": [
+          "Contextual Errors"
+        ]
+      },
+      {
+        "name": "Reading Comprehension",
+        "official": true,
+        "weight": 21,
+        "skills": [
+          "Reading Comprehension",
+          "Main Ideas and Supporting Details",
+          "Inference"
+        ]
+      },
+      {
+        "name": "Additional Practice Formats",
+        "official": false,
+        "note": "Odd One Out appears in the official sample questions but has no separate weighting in the official table. Mixed Verbal Reasoning is the platform’s cumulative review. Neither is an official weighted domain.",
+        "skills": [
+          "Odd One Out",
+          "Mixed Verbal Reasoning"
+        ]
+      }
+    ],
+    "verbalWeightTotal": 55
+  },
+  "difficulties": [
+    "Foundation",
+    "Intermediate",
+    "Advanced"
+  ],
+  "banks": [
+    "diagnostic",
+    "modeled",
+    "guided",
+    "independent",
+    "exit",
+    "simulator"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "sat-cross-text",
+  "order": 3,
+  "domain": "Craft and Structure",
+  "skill": "Cross-Text Connections",
+  "title": "Cross-Text Connections",
+  "summary": "Cross-Text Connections questions present two short texts, Text 1 and Text 2, on a related topic. You must understand each author’s central claim, compare their perspectives and decide how one author would respond to the other, without mixing up who said what.",
+  "stems": [
+    "Based on the texts, how would the author of Text 2 most likely respond to the claim presented in Text 1?",
+    "Which choice best describes how Text 2 relates to Text 1?",
+    "Based on the texts, the authors of both texts would most likely agree that…",
+    "Which choice best describes a difference in how the authors view…?"
+  ],
+  "strategy": [
+    {
+      "step": "Summarize Text 1 in one sentence",
+      "detail": "Name the central claim, including any cause-and-effect or evaluative language."
+    },
+    {
+      "step": "Summarize Text 2 in one sentence",
+      "detail": "Note whether it agrees, disagrees, qualifies, adds a condition or narrows the scope."
+    },
+    {
+      "step": "Locate the exact point of contact",
+      "detail": "Find the specific claim in Text 1 that Text 2’s evidence or argument addresses."
+    },
+    {
+      "step": "Look for partial agreement",
+      "detail": "Many pairs agree on facts but disagree on causes, ranking or scope. Words such as certainly, can, but and only when signal this."
+    },
+    {
+      "step": "Check each choice against both texts",
+      "detail": "Eliminate choices that misstate either author, exaggerate a position or introduce ideas neither text discusses."
+    }
+  ],
+  "traps": [
+    {
+      "name": "Author swap",
+      "desc": "A choice that attributes Text 1’s view to Text 2, or the reverse."
+    },
+    {
+      "name": "Total rejection",
+      "desc": "Choosing “rejects completely” when Text 2 actually agrees in part."
+    },
+    {
+      "name": "New idea",
+      "desc": "A response about a topic neither author mentions (cost, safety, policy)."
+    },
+    {
+      "name": "Scope error",
+      "desc": "Missing that Text 2 limits a claim to certain cases (beginners, some cities)."
+    }
+  ],
+  "recap": [
+    "One-sentence summary of each text.",
+    "Find the exact point where the texts meet.",
+    "Expect partial agreement and conditions.",
+    "Keep the authors’ positions separate."
+  ],
+  "exam": "SAT",
+  "type": "essentials",
+  "status": "ready",
+  "collection": "SAT Strategy Essentials",
+  "collectionSubtitle": "Four essential skills for comprehensive SAT preparation.",
+  "selfPaced": "Self-paced supplementary module. It is not part of the seven-week Classroom Mode roadmap and needs no teacher preparation.",
+  "modeled": [
+    "SAT-ESS-CTC-M01",
+    "SAT-ESS-CTC-M02"
+  ],
+  "practiceCount": 10,
+  "questionCount": 12
+}

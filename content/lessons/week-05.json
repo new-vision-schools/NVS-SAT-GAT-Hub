@@ -1,0 +1,214 @@
+{
+  "week": 5,
+  "title": "Purposeful Writing and Completion",
+  "status": "ready",
+  "sat": {
+    "domain": "Expression of Ideas",
+    "skill": "Rhetorical Synthesis"
+  },
+  "gat": {
+    "domain": "Sentence Completion",
+    "skill": "Sentence Completion"
+  },
+  "objectives": [
+    "Read the goal before the notes, and select only the notes the goal requires.",
+    "Eliminate choices that are accurate but miss the goal, use part of the goal or add unsupported information.",
+    "Complete single- and double-blank sentences by predicting meaning from clues and testing each word in the sentence."
+  ],
+  "diagnostic": {
+    "sat": "SAT-W5-D01",
+    "gat": "GAT-W5-D01"
+  },
+  "instruction": {
+    "sat": {
+      "title": "Rhetorical Synthesis",
+      "summary": "You see a bulleted list of a student’s research notes and a specific goal. Every choice usually uses accurate information from the notes, so accuracy is not enough. The correct choice is the one that accomplishes the stated goal completely, without unsupported additions. The correct answer is not necessarily the longest or most detailed choice.",
+      "stems": [
+        "Which choice most effectively uses relevant information from the notes to accomplish this goal?"
+      ],
+      "strategy": [
+        {
+          "step": "Read the goal first",
+          "detail": "Highlight its key words: introduce, emphasize a similarity, contrast, explain a cause, present a result, acknowledge a limitation."
+        },
+        {
+          "step": "Translate the goal into requirements",
+          "detail": "“Introduce to an unfamiliar audience” = who/what + why it matters. “Contrast” = both items + a difference on the named feature."
+        },
+        {
+          "step": "Select the notes",
+          "detail": "Mark only the notes that meet those requirements; ignore interesting but irrelevant ones."
+        },
+        {
+          "step": "Check every part of the goal",
+          "detail": "Goals with two parts (benefit + concern, definition + example) need both."
+        },
+        {
+          "step": "Reject unsupported claims",
+          "detail": "Eliminate choices that overstate numbers (“more than doubled”), generalize (“all visitors”) or add facts not in the notes."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Accurate but off-goal",
+          "desc": "True information from the notes that does not do what the goal asks."
+        },
+        {
+          "name": "Half the goal",
+          "desc": "Covers one part of a two-part goal or only one of two items in a comparison."
+        },
+        {
+          "name": "Unsupported addition",
+          "desc": "Adds a claim, number or generalization that the notes do not support."
+        },
+        {
+          "name": "Longest is best",
+          "desc": "A detailed choice can still miss the goal; length is not a clue."
+        }
+      ]
+    },
+    "gat": {
+      "title": "Advanced Sentence Completion",
+      "summary": "Sentence Completion is one of the four official GAT verbal domains (7% of the full test). A sentence contains one or two blanks; you choose the word (or the pair of words, in order) that best completes its meaning. Usually every choice fits the grammar, so the answer depends on clues and logic.",
+      "stems": [
+        "Choose the word that best completes the sentence.",
+        "Choose the pair of words that best completes the sentence."
+      ],
+      "strategy": [
+        {
+          "step": "Find the clues",
+          "detail": "Definitions after a colon, examples, results after “so… that,” reasons after “because.”"
+        },
+        {
+          "step": "Find the signal words",
+          "detail": "Although, but, yet, far from = contrast. And, so, because, which makes = same direction."
+        },
+        {
+          "step": "Predict the meaning",
+          "detail": "Cover the choices and supply your own word (or a positive/negative sign)."
+        },
+        {
+          "step": "Solve the easier blank first",
+          "detail": "In double blanks, eliminate using the blank with the stronger clue, then check the other blank."
+        },
+        {
+          "step": "Test in the sentence",
+          "detail": "Reread the whole sentence with your choice. Both words must work; one correct word is not enough."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Half-right pair",
+          "desc": "One word fits perfectly; the other contradicts the sentence."
+        },
+        {
+          "name": "Reversed pair",
+          "desc": "Both words belong in the sentence but in each other’s blank (vague — precise)."
+        },
+        {
+          "name": "No contrast",
+          "desc": "Choosing two words with the same meaning when “although” or “but” requires opposites."
+        },
+        {
+          "name": "Familiar word, wrong logic",
+          "desc": "A word that sounds natural but does not follow from the clues."
+        }
+      ]
+    }
+  },
+  "modeled": {
+    "sat": [
+      "SAT-W5-M01",
+      "SAT-W5-M02"
+    ],
+    "gat": [
+      "GAT-W5-M01",
+      "GAT-W5-M02"
+    ]
+  },
+  "guided": {
+    "sat": [
+      "SAT-W5-G01",
+      "SAT-W5-G02",
+      "SAT-W5-G03",
+      "SAT-W5-G04",
+      "SAT-W5-G05"
+    ],
+    "gat": [
+      "GAT-W5-G01",
+      "GAT-W5-G02",
+      "GAT-W5-G03",
+      "GAT-W5-G04",
+      "GAT-W5-G05"
+    ],
+    "defaultSelection": [
+      "SAT-W5-G03",
+      "SAT-W5-G04",
+      "GAT-W5-G03",
+      "GAT-W5-G04",
+      "GAT-W5-G05"
+    ]
+  },
+  "independent": {
+    "note": "Each pathway contains 30 questions (10 Foundation, 10 Intermediate, 10 Advanced). Students complete what they can in class and continue at home; progress is saved on their own browser."
+  },
+  "review": {
+    "recap": [
+      "Goal first, notes second.",
+      "Accurate is not enough: the choice must do exactly what the goal asks, and nothing unsupported.",
+      "In sentence completion, clues and signal words decide the meaning; grammar rarely does.",
+      "In double blanks, both words must fit."
+    ],
+    "misconceptions": [
+      {
+        "myth": "The choice with the most information from the notes is best.",
+        "fix": "Extra information does not help if it does not serve the goal. Several correct answers this week are among the shorter choices."
+      },
+      {
+        "myth": "A comparison can be made with one item.",
+        "fix": "Similarity and contrast goals need both items in the same choice."
+      },
+      {
+        "myth": "If one word in a double-blank choice fits perfectly, choose it.",
+        "fix": "Check the second word. Half-right pairs are the most common trap."
+      },
+      {
+        "myth": "Any word that sounds natural is correct.",
+        "fix": "Follow the clues: “Although… now widely accepted” requires a negative first reaction."
+      }
+    ],
+    "exit": {
+      "sat": "SAT-W5-X01",
+      "gat": "GAT-W5-X01"
+    }
+  },
+  "teacher": {
+    "stages": [
+      {
+        "stage": "Diagnostic & Objectives",
+        "minutes": 5,
+        "notes": "Display the SAT diagnostic (Zaha Hadid). Cover the choices and ask students to underline the goal’s key words. Run the GAT diagnostic as a quick vote: what clue tells you the meaning? Read the objectives aloud."
+      },
+      {
+        "stage": "Expert Modeling",
+        "minutes": 10,
+        "notes": "SAT M01 and M02: reveal the goal step before the notes step; ask “What must the answer include?” GAT M01: predict a word on mini-whiteboards before revealing choices. GAT M02: solve blank 2 first, then use “Although” for blank 1."
+      },
+      {
+        "stage": "Guided Practice",
+        "minutes": 10,
+        "notes": "Choose 3–5 questions in the Teacher Panel. SAT G03 (persuade the principal) and G04 (similarity) work well; GAT G03 and G04 show half-right pairs. Ask students to justify both blanks aloud."
+      },
+      {
+        "stage": "Independent Practice",
+        "minutes": 15,
+        "notes": "Students choose a path (Question Bank → Week 5) or use printed worksheets; research notes print as bullet lists with the goal in a box. Suggest 6–8 questions in class."
+      },
+      {
+        "stage": "Performance Review",
+        "minutes": 5,
+        "notes": "Review the recap and misconceptions. Students complete the exit challenges individually before you reveal them."
+      }
+    ]
+  }
+}

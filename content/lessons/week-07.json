@@ -1,0 +1,226 @@
+{
+  "week": 7,
+  "title": "Grammar Precision and Mixed Reasoning",
+  "status": "ready",
+  "sat": {
+    "domain": "Standard English Conventions",
+    "skill": "Form, Structure, and Sense"
+  },
+  "gat": {
+    "domain": "Additional Practice Formats",
+    "skill": "Odd One Out"
+  },
+  "objectives": [
+    "Choose verb, pronoun, noun and possessive forms that agree with their subjects and antecedents, even with distracting words between them.",
+    "Place modifiers correctly, keep series parallel and make comparisons logical.",
+    "Solve Odd One Out questions with a precise rule, and apply the right strategy to every GAT verbal format in mixed practice."
+  ],
+  "diagnostic": {
+    "sat": "SAT-W7-D01",
+    "gat": "GAT-W7-D01"
+  },
+  "instruction": {
+    "sat": {
+      "title": "Form, Structure, and Sense",
+      "summary": "These questions also use a short text with a blank, but the choices differ in word form rather than punctuation: verb tense and agreement, pronouns, possessives, plurals, modifiers, parallel structure and comparisons. The correct choice is the one that is grammatically accurate AND logical in the sentence.",
+      "stems": [
+        "Which choice completes the text so that it conforms to the conventions of Standard English?"
+      ],
+      "strategy": [
+        {
+          "step": "Identify the feature being tested",
+          "detail": "Compare the choices: different verb forms → agreement or tense; pronouns → antecedent; apostrophes → possessive/plural; different first nouns → modifier; list endings → parallelism; “that of/those of” → comparison."
+        },
+        {
+          "step": "Locate the controlling word",
+          "detail": "Find the real subject, antecedent or modified noun. It is often far from the blank."
+        },
+        {
+          "step": "Ignore intervening information",
+          "detail": "Cross out prepositional phrases, “which/who” clauses and “together with” phrases between the subject and the verb."
+        },
+        {
+          "step": "Apply the rule",
+          "detail": "Singular subject → singular verb; time markers decide tense; every sentence needs a finite verb; the noun after an introductory modifier must be what it describes; series match; compare like with like."
+        },
+        {
+          "step": "Test the completed sentence",
+          "detail": "Read the whole sentence with your choice. It must be both grammatical and logical."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Nearest noun",
+          "desc": "Matching the verb to a noun next to the blank instead of the true subject."
+        },
+        {
+          "name": "Dangling modifier",
+          "desc": "A choice that puts the wrong noun right after an introductory phrase."
+        },
+        {
+          "name": "Illogical comparison",
+          "desc": "Comparing a lifespan with an animal, or cells with a whole plant."
+        },
+        {
+          "name": "Non-finite main verb",
+          "desc": "-ing, to + verb or having + verb forms cannot be the only verb of a sentence."
+        },
+        {
+          "name": "Apostrophe plurals",
+          "desc": "Using ’s to make a plural, or the wrong possessive for plural owners."
+        }
+      ]
+    },
+    "gat": {
+      "title": "Odd One Out and Mixed Verbal Reasoning",
+      "summary": "Each Odd One Out question gives four words. Three share a precise relationship or characteristic; one does not. Your task is to name the shared feature exactly — not just a general topic — and choose the word that falls outside it. Week 7 also reviews all five GAT verbal formats taught in Weeks 1–6. Each review question is classified under its real domain and skill, so your results show exactly which format needs more practice. Odd One Out is a practice format; it is not a separately weighted ETEC domain.",
+      "stems": [
+        "Which of the following is the odd one out?",
+        "Choose the pair of words whose relationship is most similar to that of the given pair.",
+        "Choose the word (or pair of words) that best completes the sentence.",
+        "Which of the four boldfaced words is inconsistent with the overall meaning?",
+        "The word “X” is closest in meaning / opposite in meaning to… · The word “it / they / this / these / that / those” refers to…"
+      ],
+      "strategy": [
+        {
+          "step": "Examine all four words",
+          "detail": "Read every choice before deciding. Do not choose a word just because it looks or sounds different."
+        },
+        {
+          "step": "Identify possible relationships",
+          "detail": "List the links you notice: a shared topic, category, function, characteristic, meaning or form."
+        },
+        {
+          "step": "Find the most precise shared characteristic",
+          "detail": "A topic shared by all four words is too broad. Narrow it until exactly three words fit (for example, “marine mammals,” not “sea animals”)."
+        },
+        {
+          "step": "Verify that the fourth word does not share it",
+          "detail": "Check the remaining word against the rule. It must clearly fall outside it."
+        },
+        {
+          "step": "Reject broad or competing classifications",
+          "detail": "If another rule would exclude a different single word, your rule is not precise enough. Refine it until only one answer is defensible."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Topic-level grouping",
+          "desc": "Choosing a word because it ‘seems different’ when all four actually share the same broad topic."
+        },
+        {
+          "name": "Surface features",
+          "desc": "Grouping by spelling, length or first letter rather than meaning."
+        },
+        {
+          "name": "Two possible answers",
+          "desc": "If two words could be excluded, the rule is not precise enough — refine it before choosing."
+        },
+        {
+          "name": "Unfamiliar word bias",
+          "desc": "Assuming the unfamiliar word must be the odd one out. Work out its meaning before eliminating it."
+        },
+        {
+          "name": "Reference words",
+          "desc": "Pronouns and demonstratives (it, they, this, these, that, those) usually point back to the nearest idea that fits in number and meaning. Test by substitution: “those methods” = drying, salting, pickling and storing ice."
+        }
+      ],
+      "moduleRef": "odd-one-out"
+    }
+  },
+  "modeled": {
+    "sat": [
+      "SAT-W7-M01",
+      "SAT-W7-M02"
+    ],
+    "gat": [
+      "GAT-W7-M01",
+      "GAT-W7-M02"
+    ]
+  },
+  "guided": {
+    "sat": [
+      "SAT-W7-G01",
+      "SAT-W7-G02",
+      "SAT-W7-G03",
+      "SAT-W7-G04",
+      "SAT-W7-G05"
+    ],
+    "gat": [
+      "GAT-W7-G01",
+      "GAT-W7-G02",
+      "GAT-W7-G03",
+      "GAT-W7-G04",
+      "GAT-W7-G05"
+    ],
+    "defaultSelection": [
+      "SAT-W7-G03",
+      "SAT-W7-G05",
+      "GAT-W7-G01",
+      "GAT-W7-G02",
+      "GAT-W7-G05"
+    ]
+  },
+  "independent": {
+    "note": "Each pathway contains 30 questions (10 Foundation, 10 Intermediate, 10 Advanced). Students complete what they can in class and continue at home; progress is saved on their own browser. The Week 7 GAT set is a cumulative review: 10 Odd One Out, 8 Reading Comprehension, 4 Verbal Analogy, 4 Sentence Completion and 4 Contextual Error questions (a teaching distribution, not an official weighting)."
+  },
+  "review": {
+    "recap": [
+      "Find the controlling word (subject, antecedent, modified noun) before choosing a form.",
+      "Cross out intervening phrases; match the verb to the true subject.",
+      "Parallel series and logical comparisons: compare and list like with like.",
+      "Odd One Out: the most precise rule wins; if two answers are possible, refine the rule."
+    ],
+    "misconceptions": [
+      {
+        "myth": "The verb agrees with the noun closest to it.",
+        "fix": "It agrees with its subject, which may be several words earlier (“The collection of letters… is”)."
+      },
+      {
+        "myth": "“Together with” makes a subject plural.",
+        "fix": "Only “and” joins subjects into a plural; together with, along with and as well as do not."
+      },
+      {
+        "myth": "The odd one out is the unusual or unfamiliar word.",
+        "fix": "It is the word outside the most precise rule; the familiar word can be the answer (shark among marine mammals)."
+      },
+      {
+        "myth": "Reference words always mean the nearest noun.",
+        "fix": "“This” and “these” often refer to a whole idea or several items; test by substitution."
+      }
+    ],
+    "exit": {
+      "sat": "SAT-W7-X01",
+      "gat": "GAT-W7-X01"
+    }
+  },
+  "teacher": {
+    "stages": [
+      {
+        "stage": "Diagnostic & Objectives",
+        "minutes": 5,
+        "notes": "Display the SAT diagnostic (collection of letters). Ask students to cross out everything between the subject and the blank. Run the GAT Odd One Out diagnostic: ask for two possible rules before voting. Read the objectives aloud."
+      },
+      {
+        "stage": "Expert Modeling",
+        "minutes": 10,
+        "notes": "SAT M01: reveal the antecedent annotation before step 4. SAT M02: ask “Who was carved?” GAT M01: write the broad rule (sea animals) and the precise rule (marine mammals) on the board. GAT M02: students substitute each candidate for “This.”"
+      },
+      {
+        "stage": "Guided Practice",
+        "minutes": 10,
+        "notes": "Default selection covers parallelism, comparisons, Odd One Out, a reference question and a contextual error. Ask students to name the format and the strategy before answering."
+      },
+      {
+        "stage": "Independent Practice",
+        "minutes": 15,
+        "notes": "Students choose a path (Question Bank → Week 7) or use printed worksheets. GAT students see a mix of all five formats; encourage them to check My Performance afterwards to see results by skill."
+      },
+      {
+        "stage": "Performance Review",
+        "minutes": 5,
+        "notes": "Review the recap and misconceptions. Students complete the exit challenges individually. Remind students that the seven-week program is complete and the full simulator assessments come next."
+      }
+    ]
+  }
+}

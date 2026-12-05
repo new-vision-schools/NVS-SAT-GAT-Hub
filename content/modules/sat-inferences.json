@@ -1,0 +1,70 @@
+{
+  "id": "sat-inferences",
+  "order": 1,
+  "domain": "Information and Ideas",
+  "skill": "Inferences",
+  "title": "Inferences",
+  "summary": "Inference questions give you a short text that stops just before its conclusion. Your job is to choose the ending that follows logically from the evidence in the text, not the ending that is most interesting, most general or most consistent with outside knowledge.",
+  "stems": [
+    "Which choice most logically completes the text?",
+    "Based on the text, what can most reasonably be inferred about…?"
+  ],
+  "strategy": [
+    {
+      "step": "Separate stated from implied",
+      "detail": "List what the text actually says. The inference is the gap between those facts and the conclusion the text is building toward."
+    },
+    {
+      "step": "Find the evidence the blank depends on",
+      "detail": "Look closely at the sentence containing the blank and any signal words (because, however, therefore)."
+    },
+    {
+      "step": "Predict the conclusion",
+      "detail": "Before reading the choices, say in a few words what must logically follow."
+    },
+    {
+      "step": "Eliminate unsupported and excessive choices",
+      "detail": "Remove choices that contradict the text, add new information, generalize to “all” or “always,” or claim certainty the evidence cannot provide."
+    },
+    {
+      "step": "Prefer the modest conclusion",
+      "detail": "The correct answer is usually the most limited statement that the evidence fully supports, often with words such as may, likely or cannot establish."
+    }
+  ],
+  "traps": [
+    {
+      "name": "Overgeneralization",
+      "desc": "One study, one city or one species becomes “all” or “every.”"
+    },
+    {
+      "name": "Correlation as cause",
+      "desc": "Two things occur together, so the choice claims one caused the other, ignoring a second factor the text mentions."
+    },
+    {
+      "name": "True but unsupported",
+      "desc": "A statement that may be true in real life but is not supported by this text."
+    },
+    {
+      "name": "Contradiction",
+      "desc": "A choice that conflicts with a detail stated earlier in the text."
+    }
+  ],
+  "recap": [
+    "Facts first: what does the text actually say?",
+    "Predict the conclusion before you read the choices.",
+    "Choose the conclusion that uses all the evidence and goes no further.",
+    "Watch for “however” sentences that limit what a finding can show."
+  ],
+  "exam": "SAT",
+  "type": "essentials",
+  "status": "ready",
+  "collection": "SAT Strategy Essentials",
+  "collectionSubtitle": "Four essential skills for comprehensive SAT preparation.",
+  "selfPaced": "Self-paced supplementary module. It is not part of the seven-week Classroom Mode roadmap and needs no teacher preparation.",
+  "modeled": [
+    "SAT-ESS-INF-M01",
+    "SAT-ESS-INF-M02"
+  ],
+  "practiceCount": 10,
+  "questionCount": 12
+}

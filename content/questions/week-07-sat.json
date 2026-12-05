@@ -1,0 +1,1276 @@
+{
+  "meta": {
+    "exam": "SAT",
+    "week": 7,
+    "skill": "Form, Structure, and Sense",
+    "note": "Original Digital SAT-style conventions items written for New Vision Schools. Not official College Board material."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "SAT-W7-D01",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "diagnostic",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "subject–verb agreement (intervening phrase)",
+      "passage": "The collection of handwritten letters, which includes notes from several famous scientists, ______ on display at the city museum until June.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "answer": 0,
+      "explanation": "The subject is “collection” (singular). “Of handwritten letters” and the “which” clause sit between the subject and the verb, but they do not change it. The singular verb “is” agrees.",
+      "distractors": {
+        "B": "“Are” agrees with “letters” or “scientists,” but the subject is the singular “collection.”",
+        "C": "Plural and past; the subject is singular and the display continues until June.",
+        "D": "Plural helping verb; the subject “collection” is singular."
+      },
+      "strategy": "Cross out phrases and clauses between the subject and the verb, then match the verb to the true subject.",
+      "evidence": [
+        "The collection of handwritten letters"
+      ]
+    },
+    {
+      "id": "SAT-W7-M01",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "modeled",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "pronoun–antecedent agreement",
+      "passage": "The committee reviewed proposals from all twelve schools and announced that ______ final decision would be published on Friday.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "their",
+        "it’s",
+        "its",
+        "they’re"
+      ],
+      "answer": 2,
+      "explanation": "The decision belongs to “the committee,” a singular collective noun acting as one body. The singular possessive pronoun is “its” (no apostrophe).",
+      "distractors": {
+        "A": "“Their” is plural; the decision belongs to the committee, a singular noun. It could also be misread as the schools’ decision.",
+        "B": "“It’s” means “it is,” which makes no sense before “final decision.”",
+        "D": "“They’re” means “they are.”"
+      },
+      "strategy": "Find the noun the pronoun replaces; match number (singular/plural) and form (possessive vs. contraction).",
+      "evidence": [
+        "The committee reviewed proposals"
+      ],
+      "steps": [
+        {
+          "title": "Identify the grammatical feature being tested",
+          "text": "The choices are its, their, it’s and they’re: possessive pronouns and contractions. The question tests pronoun agreement and pronoun form.",
+          "highlight": []
+        },
+        {
+          "title": "Locate the antecedent",
+          "text": "Whose decision is it? The committee announced its decision. The antecedent is “committee.” The schools only sent proposals.",
+          "highlight": [
+            {
+              "text": "The committee",
+              "kind": "key",
+              "label": "antecedent"
+            },
+            {
+              "text": "from all twelve schools",
+              "kind": "dep",
+              "label": "distractor noun"
+            }
+          ]
+        },
+        {
+          "title": "Ignore distracting nouns",
+          "text": "“Twelve schools” is plural and sits close to the blank, which makes “their” tempting. But the schools do not make the decision.",
+          "highlight": [
+            {
+              "text": "The committee",
+              "kind": "key",
+              "label": "antecedent"
+            }
+          ]
+        },
+        {
+          "title": "Apply the rule",
+          "text": "A singular noun needs a singular pronoun; a possessive needs no apostrophe (its). “It’s” and “they’re” are contractions, not possessives.",
+          "eliminate": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "title": "Test the completed sentence",
+          "text": "“The committee… announced that its final decision would be published on Friday.” Correct in number and form.",
+          "highlightChoices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W7-M02",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "modeled",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "dangling modifier",
+      "passage": "Carved from a single block of granite more than three thousand years ago, ______",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "archaeologists were amazed by the remarkable detail in the statue’s facial features.",
+        "the statue still shows remarkable detail in its facial features.",
+        "the remarkable detail in the statue’s facial features still amazes visitors.",
+        "visitors are still amazed by the statue’s remarkably detailed facial features."
+      ],
+      "answer": 1,
+      "explanation": "An introductory modifier describes the noun that immediately follows the comma. Only a statue can be “carved from a single block of granite,” so “the statue” must come right after the comma.",
+      "distractors": {
+        "A": "This says the archaeologists were carved from granite.",
+        "C": "This says the detail, not the statue, was carved from a block of granite.",
+        "D": "This says the visitors were carved from granite."
+      },
+      "strategy": "After an introductory modifier, ask “Who or what is doing or receiving this?” That noun must come first after the comma.",
+      "evidence": [
+        "Carved from a single block of granite"
+      ],
+      "steps": [
+        {
+          "title": "Identify the grammatical feature being tested",
+          "text": "The sentence begins with an introductory phrase, and every choice begins with a different noun. The question tests modifier placement.",
+          "highlight": [
+            {
+              "text": "Carved from a single block of granite more than three thousand years ago",
+              "kind": "dep",
+              "label": "modifier"
+            }
+          ]
+        },
+        {
+          "title": "Locate what the modifier describes",
+          "text": "What was carved from granite three thousand years ago? A statue: not archaeologists, visitors or “detail.”",
+          "highlight": [
+            {
+              "text": "Carved from a single block of granite more than three thousand years ago",
+              "kind": "dep",
+              "label": "modifier"
+            }
+          ]
+        },
+        {
+          "title": "Ignore distracting information",
+          "text": "All four choices mention the same ideas (detail, facial features). Ignore which sounds most impressive; focus only on the first noun after the comma.",
+          "highlight": []
+        },
+        {
+          "title": "Apply the rule",
+          "text": "The noun right after an introductory modifier must be the thing it describes. A, C and D begin with archaeologists, the remarkable detail and visitors, so each creates a dangling modifier.",
+          "eliminate": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Test the completed sentence",
+          "text": "“Carved from a single block of granite…, the statue still shows remarkable detail…” The statue is the thing that was carved. Correct.",
+          "highlightChoices": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W7-G01",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "guided",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "verb tense",
+      "passage": "In May 1953, Edmund Hillary and Tenzing Norgay ______ the first climbers confirmed to have reached the summit of Mount Everest.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "become",
+        "have become",
+        "will become",
+        "became"
+      ],
+      "answer": 3,
+      "explanation": "“In May 1953” marks a completed event at a specific past time, so the simple past “became” is required.",
+      "distractors": {
+        "A": "Present tense does not fit an event in 1953.",
+        "B": "The present perfect is not used with a specific past date.",
+        "C": "Future tense contradicts “In May 1953.”"
+      },
+      "strategy": "Time expressions (in 1953, yesterday, since, by the time) decide the tense.",
+      "evidence": [
+        "In May 1953"
+      ]
+    },
+    {
+      "id": "SAT-W7-G02",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "guided",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "plural possessive",
+      "passage": "The original study was published in 2021, and several other ______ attempts to repeat the experiment have since succeeded.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "laboratory’s",
+        "laboratories’",
+        "laboratories",
+        "laboratories’s"
+      ],
+      "answer": 1,
+      "explanation": "The attempts belong to several laboratories: plural possessive. Make the plural (laboratories), then add an apostrophe: laboratories’.",
+      "distractors": {
+        "A": "Singular possessive, but “several other” requires a plural.",
+        "C": "A plural without an apostrophe cannot show that the attempts belong to the laboratories.",
+        "D": "A plural ending in -s takes only an apostrophe."
+      },
+      "strategy": "Plural possessive: write the plural first, then add only an apostrophe if it ends in -s.",
+      "evidence": [
+        "several other"
+      ]
+    },
+    {
+      "id": "SAT-W7-G03",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "guided",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "parallel structure",
+      "passage": "The new training program teaches volunteers how to identify invasive plants, how to remove them safely and ______",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "how to replant the area with native species.",
+        "replanting the area with native species.",
+        "the area should be replanted with native species.",
+        "to replant the area with native species."
+      ],
+      "answer": 0,
+      "explanation": "The list has three items after “teaches volunteers”: “how to identify…, how to remove… and how to replant….” Items in a series must share the same grammatical form.",
+      "distractors": {
+        "B": "An -ing phrase breaks the “how to…” pattern.",
+        "C": "A full clause does not match the other two items.",
+        "D": "The first two items begin “how to”; the third must as well."
+      },
+      "strategy": "In a series, match the form of the first item.",
+      "evidence": [
+        "how to identify invasive plants, how to remove them safely"
+      ]
+    },
+    {
+      "id": "SAT-W7-G04",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "guided",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "finite verb (avoiding fragments)",
+      "passage": "The researchers, hoping to understand how octopuses solve problems, ______ a series of puzzle boxes for the animals to open.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "designing",
+        "to design",
+        "designed",
+        "having designed"
+      ],
+      "answer": 2,
+      "explanation": "The subject “The researchers” needs a finite (main) verb. “Hoping to understand…” is a modifier between commas. Only “designed” gives the sentence a main verb.",
+      "distractors": {
+        "A": "An -ing form cannot be the main verb; the sentence would be a fragment.",
+        "B": "An infinitive cannot be the main verb.",
+        "D": "A participle phrase leaves the sentence without a main verb."
+      },
+      "strategy": "Every sentence needs a subject and a finite verb; -ing, to + verb and having + verb forms cannot fill that role alone.",
+      "evidence": [
+        "The researchers"
+      ]
+    },
+    {
+      "id": "SAT-W7-G05",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "guided",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "logical comparison",
+      "passage": "The wingspan of the wandering albatross is wider than ______",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "any other living bird.",
+        "those of any other living bird.",
+        "any other living bird’s wingspans.",
+        "that of any other living bird."
+      ],
+      "answer": 3,
+      "explanation": "The sentence compares one wingspan with another wingspan. “That of any other living bird” means “the wingspan of any other living bird,” and “that” matches the singular “wingspan.”",
+      "distractors": {
+        "A": "This compares a wingspan with a bird.",
+        "B": "“Those” is plural, but it replaces the singular “wingspan.”",
+        "C": "The plural “wingspans” does not match the singular “wingspan.”"
+      },
+      "strategy": "Compare like with like: a wingspan with a wingspan, not with a bird.",
+      "evidence": [
+        "The wingspan of the wandering albatross"
+      ]
+    },
+    {
+      "id": "SAT-W7-X01",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "exit",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "subject–verb agreement (neither/nor)",
+      "passage": "Neither the coach nor the players ______ prepared for the storm that delayed the final match by three hours.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "was",
+        "were",
+        "is",
+        "has been"
+      ],
+      "answer": 1,
+      "explanation": "With “neither… nor” (and “either… or”), the verb agrees with the subject closest to it. “Players” is plural, so the verb is “were.”",
+      "distractors": {
+        "A": "With “neither… nor,” the verb agrees with the nearer subject, “players,” which is plural.",
+        "C": "Singular and present; the storm is a past event.",
+        "D": "Singular; the nearer subject “players” is plural."
+      },
+      "strategy": "Either/or, neither/nor: match the verb to the nearer subject.",
+      "evidence": [
+        "Neither the coach nor the players"
+      ]
+    },
+    {
+      "id": "SAT-W7-F01",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "subject–verb agreement",
+      "passage": "The trees along the river ______ a home for many species of birds.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "provides",
+        "providing",
+        "provide",
+        "has provided"
+      ],
+      "answer": 2,
+      "explanation": "The subject is “trees” (plural); “along the river” describes them. The plural verb “provide” agrees.",
+      "distractors": {
+        "A": "“Provides” is singular; the subject “trees” is plural.",
+        "B": "An -ing form cannot be the main verb.",
+        "D": "“Has” is singular."
+      },
+      "strategy": "Find the subject before the prepositional phrase.",
+      "evidence": [
+        "The trees"
+      ]
+    },
+    {
+      "id": "SAT-W7-F02",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "verb tense (present perfect)",
+      "passage": "Every summer since 1990, the town ______ a festival to celebrate the harvest.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "has held",
+        "held",
+        "holds",
+        "will hold"
+      ],
+      "answer": 0,
+      "explanation": "“Since 1990” describes an action that began in the past and continues to the present, so the present perfect “has held” is required.",
+      "distractors": {
+        "B": "With “since 1990,” an action continuing to now needs the present perfect.",
+        "C": "“Since” requires the present perfect, not the simple present.",
+        "D": "Future tense does not fit an ongoing tradition since 1990."
+      },
+      "strategy": "Since + a past time → present perfect (has/have + past participle).",
+      "evidence": [
+        "Every summer since 1990"
+      ]
+    },
+    {
+      "id": "SAT-W7-F03",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "pronoun–antecedent agreement",
+      "passage": "When the students finished the experiment, ______ wrote a report describing the results.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "it",
+        "he",
+        "she",
+        "they"
+      ],
+      "answer": 3,
+      "explanation": "The pronoun refers to “the students” (plural), so “they” is correct.",
+      "distractors": {
+        "A": "“It” cannot refer to “students.”",
+        "B": "“He” is singular; “students” is plural.",
+        "C": "“She” is singular; “students” is plural."
+      },
+      "strategy": "Match the pronoun’s number to its antecedent.",
+      "evidence": [
+        "the students"
+      ]
+    },
+    {
+      "id": "SAT-W7-F04",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "plural noun forms",
+      "passage": "The museum displays two ______ that were found at the ancient site.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "skeleton",
+        "skeletons",
+        "skeleton’s",
+        "skeletons’"
+      ],
+      "answer": 1,
+      "explanation": "“Two” requires a plural noun, and nothing is being possessed, so no apostrophe: “skeletons.”",
+      "distractors": {
+        "A": "“Two” requires a plural noun.",
+        "C": "An apostrophe shows possession; nothing here belongs to a skeleton.",
+        "D": "A plural possessive needs something owned after it."
+      },
+      "strategy": "Use an apostrophe only to show possession, never just to make a plural.",
+      "evidence": [
+        "The museum displays two"
+      ]
+    },
+    {
+      "id": "SAT-W7-F05",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "singular possessive",
+      "passage": "The young eagle stayed close to its nest because the ______ wings were not yet strong enough for long flights.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "birds",
+        "birds’",
+        "birds’s",
+        "bird’s"
+      ],
+      "answer": 3,
+      "explanation": "The wings belong to one bird (the young eagle): singular possessive “bird’s.”",
+      "distractors": {
+        "A": "A possessive is needed: the wings belong to the bird.",
+        "B": "Plural possessive, but there is only one eagle.",
+        "C": "Not a correct possessive form."
+      },
+      "strategy": "One owner: ’s. More than one owner ending in -s: ’ only.",
+      "evidence": [
+        "The young eagle"
+      ]
+    },
+    {
+      "id": "SAT-W7-F06",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "finite verb (avoiding fragments)",
+      "passage": "The old lighthouse on the island ______ ships away from the rocks for more than a century.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "guided",
+        "guiding",
+        "to guide",
+        "having guided"
+      ],
+      "answer": 0,
+      "explanation": "“The old lighthouse” needs a finite verb. “Guided” completes the sentence.",
+      "distractors": {
+        "B": "The sentence needs a main verb; “guiding” cannot be one by itself.",
+        "C": "An infinitive cannot be the main verb.",
+        "D": "A participle leaves the sentence without a main verb."
+      },
+      "strategy": "Check that the subject has a real (finite) verb.",
+      "evidence": [
+        "The old lighthouse on the island"
+      ]
+    },
+    {
+      "id": "SAT-W7-F07",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "subject–verb agreement (each)",
+      "passage": "Each of the paintings in the gallery ______ a small label with the artist’s name.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "have",
+        "having",
+        "has",
+        "are having"
+      ],
+      "answer": 2,
+      "explanation": "The subject is “Each” (singular). “Of the paintings in the gallery” does not change that, so the verb is “has.”",
+      "distractors": {
+        "A": "“Each” is singular, even when followed by “of the paintings.”",
+        "B": "An -ing form cannot be the main verb.",
+        "D": "Plural and the wrong meaning."
+      },
+      "strategy": "Each, every, either, neither and one are singular subjects.",
+      "evidence": [
+        "Each of the paintings"
+      ]
+    },
+    {
+      "id": "SAT-W7-F08",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "parallel structure",
+      "passage": "On weekends, Hamza enjoys hiking, swimming and ______",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "to cycle.",
+        "cycling.",
+        "he cycles.",
+        "goes cycling."
+      ],
+      "answer": 1,
+      "explanation": "“Hiking, swimming and cycling” are three -ing words in a parallel list after “enjoys.”",
+      "distractors": {
+        "A": "An infinitive breaks the -ing pattern.",
+        "C": "A clause breaks the list of -ing nouns.",
+        "D": "A verb phrase does not match “hiking” and “swimming.”"
+      },
+      "strategy": "Keep every item in a list in the same form.",
+      "evidence": [
+        "hiking, swimming"
+      ]
+    },
+    {
+      "id": "SAT-W7-F09",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "pronoun–antecedent agreement (possessive)",
+      "passage": "The company updated ______ website to make it easier for customers to find information.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "its",
+        "their",
+        "it’s",
+        "there"
+      ],
+      "answer": 0,
+      "explanation": "The website belongs to the company (singular): “its,” with no apostrophe.",
+      "distractors": {
+        "B": "“Company” is singular.",
+        "C": "“It’s” means “it is.”",
+        "D": "“There” is a place word, not a possessive."
+      },
+      "strategy": "Its = belonging to it; it’s = it is.",
+      "evidence": [
+        "The company"
+      ]
+    },
+    {
+      "id": "SAT-W7-F10",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "verb form consistency",
+      "passage": "Yesterday, the volunteers cleaned the beach and ______ more than two hundred kilograms of plastic.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "collect",
+        "are collecting",
+        "will collect",
+        "collected"
+      ],
+      "answer": 3,
+      "explanation": "“Yesterday” and “cleaned” set the past tense; the second verb in the pair must match: “collected.”",
+      "distractors": {
+        "A": "Present tense does not match “Yesterday” or “cleaned.”",
+        "B": "Present progressive does not match a completed past event.",
+        "C": "Future tense contradicts “Yesterday.”"
+      },
+      "strategy": "Verbs joined by “and” usually share the same tense.",
+      "evidence": [
+        "Yesterday, the volunteers cleaned the beach"
+      ]
+    },
+    {
+      "id": "SAT-W7-I01",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "subject–verb agreement (intervening clause)",
+      "passage": "The results of the survey, which was conducted in five cities, ______ that most residents support the new park.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "suggests",
+        "suggest",
+        "has suggested",
+        "is suggesting"
+      ],
+      "answer": 1,
+      "explanation": "The subject is “results” (plural). The “which” clause describes the survey and does not affect the verb. Plural verb: “suggest.”",
+      "distractors": {
+        "A": "Singular; the subject is “results.”",
+        "C": "“Has” is singular.",
+        "D": "“Is” is singular."
+      },
+      "strategy": "Ignore “which/who” clauses when finding the subject.",
+      "evidence": [
+        "The results of the survey"
+      ]
+    },
+    {
+      "id": "SAT-W7-I02",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "verb tense (past perfect progressive)",
+      "passage": "By the time the rescue team arrived, the hikers ______ for nearly twelve hours.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "have been waiting",
+        "are waiting",
+        "had been waiting",
+        "will have waited"
+      ],
+      "answer": 2,
+      "explanation": "The waiting continued up to a past moment (when the team arrived), so the past perfect progressive “had been waiting” is required.",
+      "distractors": {
+        "A": "Present perfect does not fit an action completed before a past event (“arrived”).",
+        "B": "Present tense contradicts the past time frame.",
+        "D": "Future perfect contradicts the past time frame."
+      },
+      "strategy": "By the time + past tense → past perfect for the earlier, continuing action.",
+      "evidence": [
+        "By the time the rescue team arrived"
+      ]
+    },
+    {
+      "id": "SAT-W7-I03",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "plural possessive",
+      "passage": "The two ______ findings contradicted each other, so a third team repeated the study.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "researchers’",
+        "researcher’s",
+        "researchers",
+        "researchers’s"
+      ],
+      "answer": 0,
+      "explanation": "The findings belong to two researchers: plural possessive “researchers’.”",
+      "distractors": {
+        "B": "“Two” requires plural owners.",
+        "C": "A possessive is needed before “findings.”",
+        "D": "A plural ending in -s takes only an apostrophe."
+      },
+      "strategy": "Count the owners first, then form the possessive.",
+      "evidence": [
+        "The two"
+      ]
+    },
+    {
+      "id": "SAT-W7-I04",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "parallel structure (not only… but also)",
+      "passage": "Archaeologists study ancient cities not only to learn how people lived but also ______",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "understanding why some cities declined.",
+        "because they want to understand why some cities declined.",
+        "for understanding why some cities declined.",
+        "to understand why some cities declined."
+      ],
+      "answer": 3,
+      "explanation": "“Not only… but also” joins two parallel elements, so both must be infinitive phrases: “to learn…” and “to understand….”",
+      "distractors": {
+        "A": "Does not match “to learn.”",
+        "B": "A clause does not match the infinitive “to learn.”",
+        "C": "A prepositional phrase does not match “to learn.”"
+      },
+      "strategy": "Not only X but also Y: X and Y must have the same form.",
+      "evidence": [
+        "not only to learn how people lived"
+      ]
+    },
+    {
+      "id": "SAT-W7-I05",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "dangling modifier",
+      "passage": "Walking through the ancient market for the first time, ______",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "the smell of spices struck the visitors.",
+        "there was a strong smell of spices.",
+        "the visitors were struck by the smell of spices.",
+        "the spices had a strong smell that struck the visitors."
+      ],
+      "answer": 2,
+      "explanation": "The introductory phrase “Walking through the ancient market” must describe the noun right after the comma. Only people walk, so “the visitors” must come first.",
+      "distractors": {
+        "A": "This says the smell was walking through the market.",
+        "B": "No noun follows that could be walking; the modifier dangles.",
+        "D": "This says the spices were walking."
+      },
+      "strategy": "Put the doer of the introductory action right after the comma.",
+      "evidence": [
+        "Walking through the ancient market for the first time"
+      ]
+    },
+    {
+      "id": "SAT-W7-I06",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "finite verb (avoiding fragments)",
+      "passage": "The bridge, completed in 1883 after fourteen years of construction, ______ the first in the world to use steel-wire suspension cables.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "being",
+        "was",
+        "having been",
+        "to be"
+      ],
+      "answer": 1,
+      "explanation": "Subject: “The bridge.” The phrase between commas is a modifier. The sentence needs a finite verb: “was.”",
+      "distractors": {
+        "A": "“Being” cannot serve as the main verb.",
+        "C": "A participle leaves the sentence without a main verb.",
+        "D": "An infinitive cannot be the main verb."
+      },
+      "strategy": "After a long modifier, return to the subject and give it a finite verb.",
+      "evidence": [
+        "The bridge"
+      ]
+    },
+    {
+      "id": "SAT-W7-I07",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "pronoun–antecedent agreement",
+      "passage": "The members of the orchestra, who had rehearsed for months, tuned ______ instruments before the concert began.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "its",
+        "his",
+        "there",
+        "their"
+      ],
+      "answer": 3,
+      "explanation": "The members (plural) tuned their own instruments. The pronoun refers to “members,” not “orchestra.”",
+      "distractors": {
+        "A": "“Its” would agree with “orchestra,” but the subject who tuned the instruments is “members.”",
+        "B": "Singular; “members” is plural.",
+        "C": "“There” is not a possessive."
+      },
+      "strategy": "Identify the real antecedent; a nearby noun (orchestra) may be a trap.",
+      "evidence": [
+        "The members of the orchestra"
+      ]
+    },
+    {
+      "id": "SAT-W7-I08",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "logical comparison",
+      "passage": "Like ______, the poems of Rumi are still widely read and translated today.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "those of Shakespeare",
+        "Shakespeare",
+        "Shakespeare’s poem",
+        "the poet Shakespeare"
+      ],
+      "answer": 0,
+      "explanation": "The sentence compares Rumi’s poems with Shakespeare’s poems. “Those of Shakespeare” = “the poems of Shakespeare,” plural to match “poems.”",
+      "distractors": {
+        "B": "This compares a person with poems.",
+        "C": "A single poem does not match the plural “poems of Rumi.”",
+        "D": "This compares a person with poems."
+      },
+      "strategy": "Like X, Y…: X and Y must be the same kind of thing.",
+      "evidence": [
+        "the poems of Rumi"
+      ]
+    },
+    {
+      "id": "SAT-W7-I09",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "subject–verb agreement (compound subject)",
+      "passage": "The quality of the soil and the amount of rainfall ______ how well the crop grows.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "determines",
+        "has determined",
+        "determine",
+        "is determining"
+      ],
+      "answer": 2,
+      "explanation": "Two subjects (“the quality of the soil” and “the amount of rainfall”) are joined by “and,” making a plural subject. Plural verb: “determine.”",
+      "distractors": {
+        "A": "Singular; two subjects joined by “and” are plural.",
+        "B": "“Has” is singular.",
+        "D": "“Is” is singular."
+      },
+      "strategy": "Subject A and subject B → plural verb.",
+      "evidence": [
+        "The quality of the soil and the amount of rainfall"
+      ]
+    },
+    {
+      "id": "SAT-W7-I10",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "verb form consistency",
+      "passage": "The engineers tested the prototype, identified several flaws and ______ the design before the final presentation.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "revising",
+        "revised",
+        "revise",
+        "have revised"
+      ],
+      "answer": 1,
+      "explanation": "Three verbs share the subject “the engineers”: tested, identified, revised. They must be in the same form.",
+      "distractors": {
+        "A": "Breaks the series of past-tense verbs.",
+        "C": "Present tense does not match “tested” and “identified.”",
+        "D": "Present perfect does not match the simple past series."
+      },
+      "strategy": "Verbs in a series share tense and form.",
+      "evidence": [
+        "tested the prototype, identified several flaws"
+      ]
+    },
+    {
+      "id": "SAT-W7-A01",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "subject–verb agreement (together with)",
+      "passage": "The discovery of ancient seeds preserved in the permafrost, together with evidence that some of them could still germinate, ______ researchers to reconsider how long plant life can remain dormant.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "have led",
+        "were leading",
+        "lead",
+        "has led"
+      ],
+      "answer": 3,
+      "explanation": "The subject is “The discovery” (singular). “Of ancient seeds…” and “together with evidence…” are additions between commas; unlike “and,” “together with” does not make the subject plural.",
+      "distractors": {
+        "A": "“Together with” does not create a compound subject; the subject “discovery” is singular.",
+        "B": "Plural and progressive.",
+        "C": "Plural present."
+      },
+      "strategy": "Along with, together with, as well as: these phrases do not change the number of the subject.",
+      "evidence": [
+        "The discovery of ancient seeds"
+      ]
+    },
+    {
+      "id": "SAT-W7-A02",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "dangling modifier",
+      "passage": "Originally built to store grain for the winter, ______",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "the stone tower was later converted into a small museum.",
+        "the town later converted the stone tower into a small museum.",
+        "a small museum was later created inside the stone tower.",
+        "the conversion of the stone tower into a small museum happened later."
+      ],
+      "answer": 0,
+      "explanation": "The introductory modifier “Originally built to store grain” describes the noun right after the comma. Only the tower was built to store grain, so “the stone tower” must follow the comma.",
+      "distractors": {
+        "B": "This says the town was built to store grain.",
+        "C": "This says the museum was built to store grain.",
+        "D": "This says the conversion was built to store grain."
+      },
+      "strategy": "Introductory -ed phrases describe the noun right after the comma.",
+      "evidence": [
+        "Originally built to store grain for the winter"
+      ]
+    },
+    {
+      "id": "SAT-W7-A03",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "logical comparison",
+      "passage": "Unlike the cells of animals, ______ have rigid walls made of cellulose.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "plants",
+        "those of plants",
+        "a plant",
+        "plant’s"
+      ],
+      "answer": 1,
+      "explanation": "The sentence compares animal cells with plant cells. “Those of plants” = “the cells of plants.”",
+      "distractors": {
+        "A": "This compares animal cells with whole plants.",
+        "C": "Singular and illogical: it compares cells with a whole plant.",
+        "D": "A possessive with no noun after it does not form a subject."
+      },
+      "strategy": "When a comparison begins with “the X of…,” complete it with “that of” or “those of.”",
+      "evidence": [
+        "the cells of animals"
+      ]
+    },
+    {
+      "id": "SAT-W7-A04",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "pronoun clarity",
+      "passage": "The astronomer compared the new comet with a nearby asteroid, and ______ turned out to be far brighter than her early measurements had predicted.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "it",
+        "them",
+        "the comet",
+        "which"
+      ],
+      "answer": 2,
+      "explanation": "Two singular nouns come before the blank (comet and asteroid), and either could be the brighter object. “It” would leave the reader unsure which one the astronomer meant, so the noun “the comet” is needed.",
+      "distractors": {
+        "A": "Ambiguous: “it” could refer to the comet or the asteroid.",
+        "B": "“Them” is an object pronoun and plural; the blank needs a singular subject.",
+        "D": "“Which” turns the second half into a relative clause with nothing to attach to after “and.”"
+      },
+      "strategy": "If a pronoun could refer to more than one noun, use the noun instead.",
+      "evidence": [
+        "compared the new comet with a nearby asteroid"
+      ]
+    },
+    {
+      "id": "SAT-W7-A05",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "verb tense (embedded clause)",
+      "passage": "Scientists now believe that the asteroid that struck the Yucatán Peninsula about 66 million years ago ______ a global winter that contributed to the extinction of the dinosaurs.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "caused",
+        "causes",
+        "has caused",
+        "will cause"
+      ],
+      "answer": 0,
+      "explanation": "The main clause is in the present (“Scientists now believe”), but the embedded clause describes a completed past event, so it needs the simple past “caused.”",
+      "distractors": {
+        "B": "Present tense does not fit an event 66 million years ago.",
+        "C": "The present perfect does not fit a specific, completed past event.",
+        "D": "Future tense contradicts “66 million years ago.”"
+      },
+      "strategy": "In embedded clauses, match the tense to when that event happened, not to the main verb.",
+      "evidence": [
+        "about 66 million years ago"
+      ]
+    },
+    {
+      "id": "SAT-W7-A06",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "finite verb and agreement",
+      "passage": "The theory that continents slowly drift across Earth’s surface, first proposed by Alfred Wegener in 1912, ______ widely rejected for decades before new evidence emerged.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "were",
+        "being",
+        "having been",
+        "was"
+      ],
+      "answer": 3,
+      "explanation": "The subject is “The theory” (singular); “that continents… surface” and “first proposed… 1912” are modifiers. The sentence needs a singular finite verb: “was.”",
+      "distractors": {
+        "A": "Plural agrees with “continents,” but the subject is “The theory.”",
+        "B": "Not a finite verb.",
+        "C": "Not a finite verb."
+      },
+      "strategy": "In long subjects, find the head noun (theory), not the nearest noun (continents).",
+      "evidence": [
+        "The theory"
+      ]
+    },
+    {
+      "id": "SAT-W7-A07",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "plural possessive",
+      "passage": "Ibn Sina’s Canon of Medicine and al-Razi’s clinical writings shaped ______ understanding of disease for centuries.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "physician’s",
+        "physicians",
+        "physicians’",
+        "physicians’s"
+      ],
+      "answer": 2,
+      "explanation": "The understanding belonged to many physicians: plural possessive “physicians’.”",
+      "distractors": {
+        "A": "A singular noun needs an article (“a physician’s”); the sentence refers to physicians in general.",
+        "B": "A possessive is needed before “understanding.”",
+        "D": "A plural ending in -s takes only an apostrophe."
+      },
+      "strategy": "General groups → plural possessive.",
+      "evidence": [
+        "shaped"
+      ]
+    },
+    {
+      "id": "SAT-W7-A08",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "parallel structure (clauses)",
+      "passage": "The report recommends that the city expand its bus routes, that it lower fares for students and ______",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "extending service hours on weekends.",
+        "that it extend service hours on weekends.",
+        "to extend service hours on weekends.",
+        "the extension of service hours on weekends."
+      ],
+      "answer": 1,
+      "explanation": "The three recommendations form a series of “that” clauses, so all three must share the same form: “that the city expand…, that it lower… and that it extend….”",
+      "distractors": {
+        "A": "Breaks the series of “that” clauses.",
+        "C": "An infinitive does not match the “that” clauses.",
+        "D": "A noun phrase does not match the “that” clauses."
+      },
+      "strategy": "Parallel series can be clauses, too: match the first item exactly.",
+      "evidence": [
+        "that the city expand its bus routes, that it lower fares"
+      ]
+    },
+    {
+      "id": "SAT-W7-A09",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "subject–verb agreement (a number of)",
+      "passage": "A growing number of cities ______ banning cars from their historic centers to reduce pollution.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "are",
+        "is",
+        "has been",
+        "was"
+      ],
+      "answer": 0,
+      "explanation": "“A number of cities” means “many cities,” so the verb is plural: “are.” (By contrast, “The number of cities is…” takes a singular verb.)",
+      "distractors": {
+        "B": "“A number of” means “many” and takes a plural verb.",
+        "C": "Singular.",
+        "D": "Singular and past."
+      },
+      "strategy": "A number of → plural; the number of → singular.",
+      "evidence": [
+        "A growing number of cities"
+      ]
+    },
+    {
+      "id": "SAT-W7-A10",
+      "exam": "SAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "verb tense consistency",
+      "passage": "Although the first printed books ______ expensive, by the end of the fifteenth century printing had made books far more affordable in Europe.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "are",
+        "have been",
+        "will be",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "The sentence describes the past (“by the end of the fifteenth century… had made”). The first printed books were expensive at that earlier time: simple past “were.”",
+      "distractors": {
+        "A": "Present tense does not fit the first printed books.",
+        "B": "Present perfect does not fit a historical period.",
+        "C": "Future tense contradicts the historical context."
+      },
+      "strategy": "Keep the time frame consistent across the clauses of a sentence.",
+      "evidence": [
+        "by the end of the fifteenth century"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "_readme": "answer is 0–3 (0 = A). Use passage for SAT single texts, passageId for GAT passage sets. status: draft | published | archived. format: standard | analogy | completion | odd-one-out | contextual-error | research-notes | conventions — the WX examples show each format. Strategy Essentials questions use bank essentials, a module id and no week; simulator questions use bank simulator, an assessment id and no week. Assessments list exactly 20 questionIds in delivery order (see docs/CONTENT-SCHEMA.md for the mini-mock distribution rules). Remove this _readme key or leave it — it is ignored.",
+  "passages": [
+    {
+      "id": "GAT-W2-P1",
+      "title": "Passage title",
+      "text": "Paragraph one…\n\nParagraph two…",
+      "status": "draft"
+    }
+  ],
+  "questions": [
+    {
+      "id": "SAT-W2-F01",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passage": "Replace with an original SAT-style text of 25–150 words.",
+      "stem": "Which quotation from the text most effectively illustrates the claim?",
+      "choices": [
+        "Choice A text",
+        "Choice B text",
+        "Choice C text",
+        "Choice D text"
+      ],
+      "answer": 2,
+      "explanation": "Explain why C is correct, citing the text.",
+      "distractors": {
+        "A": "Why A is incorrect.",
+        "B": "Why B is incorrect.",
+        "D": "Why D is incorrect."
+      },
+      "strategy": "One transferable strategy.",
+      "evidence": [
+        "exact phrase to highlight"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "GAT-W2-F01",
+      "exam": "GAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Inference",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W2-P1",
+      "stem": "It can be inferred from the passage that ______.",
+      "choices": [
+        "First option",
+        "Second option",
+        "Third option",
+        "Fourth option"
+      ],
+      "answer": 0,
+      "explanation": "…",
+      "distractors": {
+        "B": "…",
+        "C": "…",
+        "D": "…"
+      },
+      "strategy": "…",
+      "status": "draft"
+    },
+    {
+      "id": "GAT-WX-F01",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "KETTLE",
+        "BOIL"
+      ],
+      "relationship": "tool–function",
+      "choices": [
+        "cup : saucer",
+        "ladder : climb",
+        "salt : taste",
+        "bake : oven"
+      ],
+      "answer": 1,
+      "explanation": "A kettle is a tool used to boil; a ladder is a tool used to climb. D reverses the order.",
+      "distractors": {
+        "A": "…",
+        "C": "…",
+        "D": "…"
+      },
+      "strategy": "…",
+      "status": "draft"
+    },
+    {
+      "id": "GAT-WX-F02",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "stem": "Although the first results were ______, the team remained ______ about the project.",
+      "choices": [
+        "promising — hopeful",
+        "excellent — doubtful",
+        "disappointing — optimistic",
+        "useful — certain"
+      ],
+      "answer": 2,
+      "explanation": "Evaluate both blanks: …",
+      "distractors": {
+        "A": "…",
+        "B": "…",
+        "D": "…"
+      },
+      "strategy": "…",
+      "status": "draft"
+    },
+    {
+      "id": "GAT-WX-F03",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "concept": "causality",
+      "replacement": "flooded",
+      "passage": "The **heavy** rain **flooded** the streets, so the drivers moved **quickly** through the **dry** roads.",
+      "choices": [
+        "heavy",
+        "flooded",
+        "quickly",
+        "dry"
+      ],
+      "answer": 3,
+      "explanation": "…",
+      "distractors": {
+        "A": "…",
+        "B": "…",
+        "C": "…"
+      },
+      "strategy": "…",
+      "status": "draft"
+    },
+    {
+      "id": "GAT-WX-F04",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Foundation",
+      "format": "odd-one-out",
+      "stem": "Which of the following is the odd one out?",
+      "concept": "semantic classification",
+      "choices": [
+        "carrot",
+        "apple",
+        "banana",
+        "mango"
+      ],
+      "answer": 0,
+      "explanation": "…",
+      "distractors": {
+        "B": "…",
+        "C": "…",
+        "D": "…"
+      },
+      "strategy": "…",
+      "status": "draft"
+    },
+    {
+      "id": "SAT-WX-F01",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "(Fictional example) A school garden was started in 2025.",
+        "Students grew tomatoes and mint.",
+        "The produce was donated to a local food bank."
+      ],
+      "goal": "The student wants to explain what happened to the garden's produce.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The produce from the school garden was donated to a local food bank.",
+        "A school garden was started in 2025.",
+        "Students grew tomatoes and mint in the garden.",
+        "The garden began in 2025 and grew mint."
+      ],
+      "answer": 0,
+      "explanation": "…",
+      "distractors": {
+        "B": "…",
+        "C": "…",
+        "D": "…"
+      },
+      "strategy": "…",
+      "status": "draft"
+    },
+    {
+      "id": "SAT-WX-F02",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "Many people think deserts are always hot. __In fact, the largest desert on Earth is Antarctica.__ A desert is defined by low precipitation, not by temperature.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It challenges a common assumption with a counterexample.",
+        "It describes the climate of a hot desert.",
+        "It explains how rainfall is measured.",
+        "It summarizes the definition given later."
+      ],
+      "answer": 0,
+      "explanation": "…",
+      "distractors": {
+        "B": "…",
+        "C": "…",
+        "D": "…"
+      },
+      "strategy": "…",
+      "status": "draft"
+    },
+    {
+      "id": "SAT-WX-F03",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "semicolon between independent clauses",
+      "passage": "The school garden produced more vegetables this year than ever ______ now plan to donate the extra harvest to a local food bank.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "before, its volunteers",
+        "before; its volunteers",
+        "before its volunteers",
+        "before and, its volunteers"
+      ],
+      "answer": 1,
+      "explanation": "Two independent clauses: a semicolon joins them.",
+      "distractors": {
+        "A": "Comma splice.",
+        "C": "Run-on sentence.",
+        "D": "Misplaced comma after the conjunction."
+      },
+      "strategy": "…",
+      "status": "draft"
+    },
+    {
+      "id": "SAT-W2-M01",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "modeled",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "Replace with an original SAT-style text of 25–150 words.",
+      "stem": "Which quotation from the text most effectively illustrates the claim?",
+      "choices": [
+        "Choice A text",
+        "Choice B text",
+        "Choice C text",
+        "Choice D text"
+      ],
+      "answer": 2,
+      "explanation": "Explain why C is correct, citing the text.",
+      "distractors": {
+        "A": "Why A is incorrect.",
+        "B": "Why B is incorrect.",
+        "D": "Why D is incorrect."
+      },
+      "strategy": "One transferable strategy.",
+      "evidence": [
+        "exact phrase to highlight"
+      ],
+      "status": "draft",
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "…",
+          "highlight": []
+        },
+        {
+          "title": "Find the evidence",
+          "text": "…",
+          "highlight": [
+            "exact phrase to highlight"
+          ]
+        },
+        {
+          "title": "Predict, then eliminate",
+          "text": "…",
+          "eliminate": [
+            0,
+            1
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "…",
+          "highlightChoices": [
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "SAT-MOCK-4",
+      "exam": "SAT",
+      "title": "SAT Mini-Mock 4",
+      "description": "20 unseen questions across all four domains and all eleven skills.",
+      "defaultMinutes": 24,
+      "distributionNote": "Platform distribution, not an official allocation.",
+      "questionIds": [
+        "SAT-SIM-M4-01",
+        "SAT-SIM-M4-02",
+        "… 20 ids in delivery order"
+      ],
+      "status": "draft"
+    }
+  ],
+  "modules": [
+    {
+      "id": "sat-example-module",
+      "exam": "SAT",
+      "type": "essentials",
+      "order": 5,
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "title": "Module title",
+      "summary": "What the skill tests.",
+      "stems": [
+        "Which choice most logically completes the text?"
+      ],
+      "strategy": [
+        {
+          "step": "Step name",
+          "detail": "What to do."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Trap name",
+          "desc": "Why it is tempting and wrong."
+        }
+      ],
+      "recap": [
+        "Key point one.",
+        "Key point two."
+      ],
+      "modeled": [
+        "SAT-ESS-XXX-M01",
+        "SAT-ESS-XXX-M02"
+      ],
+      "collection": "SAT Strategy Essentials",
+      "collectionSubtitle": "Four essential skills for comprehensive SAT preparation.",
+      "status": "draft"
+    }
+  ]
+}

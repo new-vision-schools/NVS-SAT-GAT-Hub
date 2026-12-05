@@ -1,0 +1,107 @@
+{
+  "id": "odd-one-out",
+  "exam": "GAT",
+  "domain": "Additional Practice Formats",
+  "skill": "Odd One Out",
+  "title": "Odd One Out",
+  "status": "ready",
+  "plannedWeek": 7,
+  "officialStatus": "Odd One Out appears among the verbal sample questions in the ETEC guide supplied by the platform administrator, but the guide’s weighting table does not give it a separate percentage. It is taught here as a practice format, not as a fifth weighted domain.",
+  "summary": "Each Odd One Out question gives four words. Three share a precise relationship or characteristic; one does not. Your task is to name the shared feature exactly — not just a general topic — and choose the word that falls outside it.",
+  "format": "Four single words (or short phrases) appear as answer choices A–D. There is no passage. Choose the word that does not belong with the other three.",
+  "stems": [
+    "Which of the following is the odd one out?"
+  ],
+  "strategy": [
+    {
+      "step": "Examine all four words",
+      "detail": "Read every choice before deciding. Do not choose a word just because it looks or sounds different."
+    },
+    {
+      "step": "Identify possible relationships",
+      "detail": "List the links you notice: a shared topic, category, function, characteristic, meaning or form."
+    },
+    {
+      "step": "Find the most precise shared characteristic",
+      "detail": "A topic shared by all four words is too broad. Narrow it until exactly three words fit (for example, “marine mammals,” not “sea animals”)."
+    },
+    {
+      "step": "Verify that the fourth word does not share it",
+      "detail": "Check the remaining word against the rule. It must clearly fall outside it."
+    },
+    {
+      "step": "Reject broad or competing classifications",
+      "detail": "If another rule would exclude a different single word, your rule is not precise enough. Refine it until only one answer is defensible."
+    }
+  ],
+  "relationshipTypes": [
+    {
+      "name": "Semantic classification",
+      "desc": "Three words belong to one category (months, rivers); one belongs elsewhere."
+    },
+    {
+      "name": "Shared function",
+      "desc": "Three objects do the same job (keep food cold); one does a different job."
+    },
+    {
+      "name": "Shared characteristic",
+      "desc": "Three items share a property (straight sides, grows underground); one lacks it."
+    },
+    {
+      "name": "Conceptual relationships",
+      "desc": "Three ideas are stages or parts of one process (the water cycle); one is not."
+    },
+    {
+      "name": "Categories and subcategories",
+      "desc": "Three items are at the same level of a category; one is the category itself or a different level."
+    },
+    {
+      "name": "Concrete and abstract concepts",
+      "desc": "Three words name ideas (freedom, justice); one names a physical thing."
+    },
+    {
+      "name": "Synonym and antonym relationships",
+      "desc": "Three words share a meaning; one means the opposite."
+    },
+    {
+      "name": "Broad association vs. precise classification",
+      "desc": "A word may be associated with the group (courthouse and justice) without belonging to its category."
+    }
+  ],
+  "traps": [
+    {
+      "name": "Topic-level grouping",
+      "desc": "Choosing a word because it ‘seems different’ when all four actually share the same broad topic."
+    },
+    {
+      "name": "Surface features",
+      "desc": "Grouping by spelling, length or first letter rather than meaning."
+    },
+    {
+      "name": "Two possible answers",
+      "desc": "If two words could be excluded, the rule is not precise enough — refine it before choosing."
+    },
+    {
+      "name": "Unfamiliar word bias",
+      "desc": "Assuming the unfamiliar word must be the odd one out. Work out its meaning before eliminating it."
+    }
+  ],
+  "workedExample": {
+    "note": "Original instructional example (not counted as a practice question).",
+    "stem": "Which of the following is the odd one out?",
+    "choices": [
+      "thermometer",
+      "barometer",
+      "odometer",
+      "telescope"
+    ],
+    "answer": 3,
+    "reasoning": [
+      "Topic: all four are scientific instruments — too broad to decide.",
+      "Precise rule: three instruments measure a quantity (temperature, air pressure, distance).",
+      "Test: a telescope magnifies distant objects; it does not measure a quantity.",
+      "Answer: D, telescope."
+    ]
+  },
+  "practiceStatus": "Practice: Week 7 includes 14 Odd One Out questions (diagnostic, expert model, guided, 10 independent and the exit challenge). Odd One Out is a practice format, not a separately weighted domain."
+}

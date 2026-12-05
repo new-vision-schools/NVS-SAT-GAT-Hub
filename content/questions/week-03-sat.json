@@ -1,0 +1,2529 @@
+{
+  "meta": {
+    "exam": "SAT",
+    "week": 3,
+    "skill": "Command of Evidence: Quantitative",
+    "note": "Original SAT-style practice items written for New Vision Schools. All datasets are fictional and illustrative. Not official College Board material."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "SAT-W3-D01",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "diagnostic",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "Students in a botany class grew bean seedlings under lamps of different colors for 14 days and measured their average height. The students concluded that, among the colored lamps they tested, seedlings grew tallest under red light.",
+      "stem": "Which choice most effectively uses data from the table to support the students’ conclusion?",
+      "choices": [
+        "Seedlings under white light, used as a comparison, grew to an average of 10.5 centimeters.",
+        "Seedlings under red light averaged 11.2 centimeters, compared with 8.4 centimeters under blue light and 6.1 centimeters under green light.",
+        "Seedlings under green light averaged 6.1 centimeters, the shortest of all the conditions.",
+        "Seedlings under blue light averaged 8.4 centimeters, more than seedlings under white light."
+      ],
+      "answer": 1,
+      "explanation": "The conclusion compares the colored lamps. Choice B compares red (11.2 cm) with every other colored lamp, blue (8.4 cm) and green (6.1 cm), and shows red was tallest.",
+      "distractors": {
+        "A": "White light was the comparison, not one of the colored lamps, so its value alone cannot show which colored lamp was best.",
+        "C": "This identifies the shortest condition, not the tallest.",
+        "D": "This misreads the table: 8.4 cm is less than the 10.5 cm for white light."
+      },
+      "strategy": "Translate the claim into a comparison, then pick the choice that makes that exact comparison with accurate numbers.",
+      "evidence": [
+        "among the colored lamps they tested, seedlings grew tallest under red light"
+      ],
+      "table": {
+        "caption": "Average height of bean seedlings after 14 days (illustrative data)",
+        "headers": [
+          "Lamp color",
+          "Average height (cm)"
+        ],
+        "rows": [
+          [
+            "Red",
+            "11.2"
+          ],
+          [
+            "Blue",
+            "8.4"
+          ],
+          [
+            "Green",
+            "6.1"
+          ],
+          [
+            "White (comparison)",
+            "10.5"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-M01",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "modeled",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A media studies student surveyed two age groups about which news sources they use daily. She claims that, of the four sources in her survey, the gap between the two age groups is largest for social media.",
+      "stem": "Which choice most effectively uses data from the graph to support the student’s claim?",
+      "choices": [
+        "68% of respondents aged 16–24 use social media daily, the highest percentage for any source in either age group.",
+        "58% of respondents aged 45–64 use television daily, compared with 22% of respondents aged 16–24.",
+        "The difference between the age groups is 38 percentage points for social media (68% vs. 30%), compared with 36 for television, 16 for print newspapers, and 6 for websites.",
+        "Respondents aged 45–64 use print newspapers daily at a higher rate than respondents aged 16–24 do (21% vs. 5%)."
+      ],
+      "answer": 2,
+      "explanation": "The claim is about the size of the gap between age groups. Choice C calculates the gap for every source (social media 68 − 30 = 38; television 58 − 22 = 36; print 21 − 5 = 16; websites 47 − 41 = 6) and shows social media’s is largest.",
+      "distractors": {
+        "A": "This is accurate but describes one group’s highest value, not the gap between groups.",
+        "B": "This gives the television gap (36 points), which is slightly smaller than the social media gap.",
+        "D": "Accurate, but it concerns print newspapers and does not compare gaps."
+      },
+      "strategy": "When a claim uses “largest,” “most” or “only,” the evidence must compare every category, not just one.",
+      "evidence": [
+        "the gap between the two age groups is largest for social media"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Daily Use of News Sources by Age Group",
+        "categories": [
+          "Television",
+          "Websites",
+          "Social media",
+          "Print newspapers"
+        ],
+        "series": [
+          {
+            "name": "Ages 16–24",
+            "values": [
+              22,
+              41,
+              68,
+              5
+            ]
+          },
+          {
+            "name": "Ages 45–64",
+            "values": [
+              58,
+              47,
+              30,
+              21
+            ]
+          }
+        ],
+        "unit": "%",
+        "yMax": 80,
+        "yStep": 20,
+        "yLabel": "Respondents (%)",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "Social media"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "This is a quantitative Command of Evidence question: the correct choice must be accurate according to the graph AND support the specific claim.",
+          "highlight": []
+        },
+        {
+          "title": "Pin down the claim",
+          "text": "The claim is not that social media is popular. It is that the GAP between the two age groups is largest for social media. You need differences, not single values.",
+          "highlight": [
+            "the gap between the two age groups is largest for social media"
+          ]
+        },
+        {
+          "title": "Read the graph and calculate",
+          "text": "Subtract for each source: Television 58 − 22 = 36. Websites 47 − 41 = 6. Social media 68 − 30 = 38. Print 21 − 5 = 16. Social media’s gap (38) is the largest, though television (36) is close.",
+          "highlight": [
+            "the gap between the two age groups is largest for social media"
+          ],
+          "chartHighlight": [
+            "Television",
+            "Social media"
+          ]
+        },
+        {
+          "title": "Eliminate accurate but irrelevant choices",
+          "text": "A, B and D all report correct numbers, but A gives a single value, B gives the television gap, and D gives the print gap. None proves social media’s gap is the largest.",
+          "highlight": [],
+          "eliminate": [
+            0,
+            1,
+            3
+          ],
+          "chartHighlight": [
+            "Social media"
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "C compares all four gaps with correct arithmetic. Strategy: true is not enough — the right choice must be true AND address exactly what the claim says.",
+          "highlight": [],
+          "highlightChoices": [
+            2
+          ],
+          "chartHighlight": [
+            "Social media"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W3-M02",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "modeled",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "In 2020, the town of Wadi Sahl began giving households free low-flow taps and showerheads. An analyst claims that this program, rather than a regional change such as a shift in weather, was responsible for the drop in Wadi Sahl’s household water use. The graph also shows water use in Al Qurain, a nearby town with similar weather that had no such program.",
+      "stem": "Which choice best describes data from the graph that support the analyst’s claim?",
+      "choices": [
+        "Household water use in Wadi Sahl fell from 518 liters per day in 2019 to 418 liters per day in 2024, while use in Al Qurain stayed close to 510 liters per day throughout that period.",
+        "Household water use in Wadi Sahl was higher than in Al Qurain in every year from 2016 to 2019.",
+        "Household water use in Wadi Sahl decreased every year from 2016 to 2024.",
+        "Household water use in Al Qurain rose from 505 liters per day in 2016 to 511 liters per day in 2024."
+      ],
+      "answer": 0,
+      "explanation": "To show that the program, not regional weather, caused the drop, we need a comparison: Wadi Sahl fell sharply after 2019 (518 to 418), while nearby Al Qurain, with similar weather and no program, stayed near 510 (512 in 2019, 511 in 2024). A regional cause would have affected both towns.",
+      "distractors": {
+        "B": "Accurate, but it describes the years before the program and says nothing about its effect.",
+        "C": "Inaccurate: use rose from 515 in 2017 to 522 in 2018.",
+        "D": "Accurate, but on its own it does not show anything about Wadi Sahl’s drop or its cause."
+      },
+      "strategy": "To support a causal claim with data, look for a comparison group that did not receive the cause and did not show the effect.",
+      "evidence": [
+        "this program, rather than a regional change such as a shift in weather, was responsible",
+        "a nearby town with similar weather that had no such program"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Average Household Water Use, 2016–2024",
+        "categories": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024"
+        ],
+        "series": [
+          {
+            "name": "Wadi Sahl (program from 2020)",
+            "values": [
+              520,
+              515,
+              522,
+              518,
+              470,
+              440,
+              425,
+              420,
+              418
+            ]
+          },
+          {
+            "name": "Al Qurain (no program)",
+            "values": [
+              505,
+              510,
+              508,
+              512,
+              509,
+              507,
+              510,
+              508,
+              511
+            ]
+          }
+        ],
+        "yMin": 380,
+        "yMax": 540,
+        "yStep": 40,
+        "yLabel": "Liters per household per day",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "2019",
+        "2024"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "“Best describes data that support” — the answer must be accurate and must support this particular claim, which is about cause.",
+          "highlight": []
+        },
+        {
+          "title": "Find both parts of the claim",
+          "text": "The analyst says (1) the program caused the drop and (2) a regional change, such as weather, did not. Support must address the rival explanation.",
+          "highlight": [
+            "this program, rather than a regional change such as a shift in weather, was responsible"
+          ]
+        },
+        {
+          "title": "Use the comparison town",
+          "text": "Al Qurain has similar weather but no program. If weather caused the drop, Al Qurain should drop too. It stays near 510, while Wadi Sahl falls from 518 to 418 after 2019.",
+          "highlight": [
+            "a nearby town with similar weather that had no such program"
+          ],
+          "chartHighlight": [
+            "2019",
+            "2024"
+          ]
+        },
+        {
+          "title": "Check accuracy, then relevance",
+          "text": "C is false (2017→2018 rose from 515 to 522). B describes only the years before the program. D describes only Al Qurain, without comparing it to Wadi Sahl.",
+          "highlight": [],
+          "eliminate": [
+            1,
+            2,
+            3
+          ],
+          "chartHighlight": [
+            "2017",
+            "2018"
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "A shows the effect where the program existed and no effect where it did not. Strategy: to rule out a rival cause, find data where that rival cause was present but the effect was not.",
+          "highlight": [],
+          "highlightChoices": [
+            0
+          ],
+          "chartHighlight": [
+            "2019",
+            "2024"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W3-G01",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "guided",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A school librarian reviewed how many times books in each genre were borrowed during September. She noted that fiction was the most borrowed genre that month, with graphic novels close behind.",
+      "stem": "Which choice most effectively uses data from the table to support the librarian’s statement?",
+      "choices": [
+        "Science books were borrowed 145 times, more than history books, which were borrowed 98 times.",
+        "Poetry books were borrowed 41 times, the fewest of any genre.",
+        "Fiction and science books together were borrowed 457 times.",
+        "Fiction books were borrowed 312 times and graphic novels 276 times, more than any other genre."
+      ],
+      "answer": 3,
+      "explanation": "The statement has two parts: fiction was first and graphic novels were close behind. Choice D gives both values (312 and 276), which are higher than every other genre.",
+      "distractors": {
+        "A": "Accurate, but it compares two genres that the statement does not mention.",
+        "B": "Accurate, but it is about the least borrowed genre.",
+        "C": "The sum is correct (312 + 145 = 457), but combining two genres says nothing about which genre was borrowed most."
+      },
+      "strategy": "Check that the evidence covers every part of the statement — here, both the top genre and the runner-up.",
+      "evidence": [
+        "fiction was the most borrowed genre that month, with graphic novels close behind"
+      ],
+      "table": {
+        "caption": "Books borrowed from the school library in September, by genre (illustrative data)",
+        "headers": [
+          "Genre",
+          "Times borrowed"
+        ],
+        "rows": [
+          [
+            "Fiction",
+            "312"
+          ],
+          [
+            "Science",
+            "145"
+          ],
+          [
+            "History",
+            "98"
+          ],
+          [
+            "Poetry",
+            "41"
+          ],
+          [
+            "Graphic novels",
+            "276"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-G02",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "guided",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A student surveyed classmates about how many hours per week they spend on four activities. She reports that, compared with Grade 10 students, Grade 12 students spend more time on homework but less time on sports.",
+      "stem": "Which choice most effectively uses data from the graph to support the student’s report?",
+      "choices": [
+        "Grade 12 students spend 12 hours per week on homework, more than on any other activity shown.",
+        "Grade 12 students average 12 hours of homework and 4 hours of sports per week, compared with 8 hours and 6 hours for Grade 10 students.",
+        "Students in both grades spend less time reading for pleasure than doing homework.",
+        "Grade 12 students spend twice as much time volunteering as Grade 10 students."
+      ],
+      "answer": 1,
+      "explanation": "The report compares the grades on two activities. Choice B gives both: homework 12 vs. 8 hours (more) and sports 4 vs. 6 hours (less).",
+      "distractors": {
+        "A": "This covers only homework, and only for Grade 12, so no comparison is made.",
+        "C": "Accurate but irrelevant to the comparison between grades.",
+        "D": "Accurate (2 hours vs. 1 hour), but volunteering is not part of the report."
+      },
+      "strategy": "A comparison claim needs numbers for both groups on every activity mentioned.",
+      "evidence": [
+        "Grade 12 students spend more time on homework but less time on sports"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Average Weekly Hours Spent on Activities",
+        "categories": [
+          "Homework",
+          "Sports",
+          "Reading for pleasure",
+          "Volunteering"
+        ],
+        "series": [
+          {
+            "name": "Grade 10",
+            "values": [
+              8,
+              6,
+              3,
+              1
+            ]
+          },
+          {
+            "name": "Grade 12",
+            "values": [
+              12,
+              4,
+              2,
+              2
+            ]
+          }
+        ],
+        "yMax": 14,
+        "yStep": 2,
+        "yLabel": "Hours per week",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "Homework",
+        "Sports"
+      ]
+    },
+    {
+      "id": "SAT-W3-G03",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "guided",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A geography student compared average monthly temperatures in a coastal city and an inland city. He claims that the inland city experiences a greater range of temperatures over the year than the coastal city does.",
+      "stem": "Which choice most effectively uses data from the graph to support the student’s claim?",
+      "choices": [
+        "The inland city’s average temperature ranges from 14°C in January to 38°C in July and August, a span of 24 degrees, while the coastal city’s ranges from 19°C to 33°C, a span of 14 degrees.",
+        "In August, the coastal city’s average temperature is 33°C.",
+        "Both cities have their highest average temperatures in the summer months.",
+        "In October, both cities have an average temperature of 28°C."
+      ],
+      "answer": 0,
+      "explanation": "A range is the difference between the highest and lowest values. Inland: 38 − 14 = 24 degrees. Coastal: 33 − 19 = 14 degrees. Choice A computes both and shows the inland range is greater.",
+      "distractors": {
+        "B": "A single value cannot show a range.",
+        "C": "Accurate, but it says nothing about which city’s range is larger.",
+        "D": "Accurate (both are 28°C), but one month cannot show a yearly range."
+      },
+      "strategy": "Know what statistical words mean: “range” requires both a maximum and a minimum.",
+      "evidence": [
+        "the inland city experiences a greater range of temperatures over the year"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Average Monthly Temperature in Two Cities",
+        "categories": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "series": [
+          {
+            "name": "Coastal city",
+            "values": [
+              19,
+              20,
+              22,
+              25,
+              28,
+              30,
+              32,
+              33,
+              31,
+              28,
+              24,
+              21
+            ]
+          },
+          {
+            "name": "Inland city",
+            "values": [
+              14,
+              16,
+              20,
+              26,
+              32,
+              36,
+              38,
+              38,
+              34,
+              28,
+              21,
+              16
+            ]
+          }
+        ],
+        "unit": "°C",
+        "yMin": 10,
+        "yMax": 40,
+        "yStep": 5,
+        "yLabel": "Temperature (°C)",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "Jan",
+        "Jul",
+        "Aug"
+      ]
+    },
+    {
+      "id": "SAT-W3-G04",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "guided",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A student surveyed 200 classmates about how many hours they usually sleep on school nights and compared the results with their average quiz scores. She wrote: “In this survey, students who reported more sleep tended to have higher average quiz scores. ______”",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "Therefore, every student who sleeps more than 8 hours will score at least 80 on a quiz.",
+        "This shows that getting more sleep causes students to score higher on quizzes.",
+        "However, the data alone do not show whether more sleep caused the higher scores, since other factors could explain the pattern.",
+        "Most students in the survey reported sleeping more than 8 hours."
+      ],
+      "answer": 2,
+      "explanation": "The table shows a pattern (correlation): average scores rise from 64 to 80 as sleep increases. A survey like this cannot prove causation, so the most logical completion acknowledges that other factors might explain the pattern.",
+      "distractors": {
+        "A": "The table shows group averages; an average of 80 does not mean every student scored at least 80, and the data do not predict future quizzes.",
+        "B": "A survey shows that two things occur together, not that one causes the other.",
+        "D": "Inaccurate: only 28 of the 200 students reported more than 8 hours."
+      },
+      "strategy": "Data that show two things rising together do not prove that one causes the other.",
+      "evidence": [
+        "students who reported more sleep tended to have higher average quiz scores"
+      ],
+      "table": {
+        "caption": "Sleep on school nights and quiz performance (200 students) (illustrative data)",
+        "headers": [
+          "Usual sleep on school nights",
+          "Number of students",
+          "Average quiz score"
+        ],
+        "rows": [
+          [
+            "Less than 6 hours",
+            "38",
+            "64"
+          ],
+          [
+            "6–7 hours",
+            "71",
+            "72"
+          ],
+          [
+            "7–8 hours",
+            "63",
+            "78"
+          ],
+          [
+            "More than 8 hours",
+            "28",
+            "80"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-G05",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "guided",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "An environmental officer compared recycling rates for three materials in three city districts. She claims that South district recycles a higher percentage of its plastic than either of the other districts, but a lower percentage of its glass.",
+      "stem": "Which choice most effectively uses data from the graph to support the officer’s claim?",
+      "choices": [
+        "South district recycles 41% of its plastic, compared with 34% in North district and 28% in Central district.",
+        "South district recycles 41% of its plastic, compared with 34% in North and 28% in Central, but only 38% of its glass, compared with 45% in North and 52% in Central.",
+        "Central district recycles 70% of its paper, the highest rate for any material in any district.",
+        "South district recycles a lower percentage of its paper (55%) than either of the other districts."
+      ],
+      "answer": 1,
+      "explanation": "The claim has two parts: South is highest for plastic (41% vs. 34% and 28%) and lowest for glass (38% vs. 45% and 52%). Only Choice B supports both parts.",
+      "distractors": {
+        "A": "Accurate, but it supports only the plastic half of the claim.",
+        "C": "Accurate, but it concerns paper in Central district.",
+        "D": "Accurate (55% vs. 61% and 70%), but paper is not part of the claim."
+      },
+      "strategy": "With grouped bar charts, find the exact category and series the claim names — and check every part of the claim.",
+      "evidence": [
+        "South district recycles a higher percentage of its plastic than either of the other districts, but a lower percentage of its glass"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Percentage of Waste Recycled, by District and Material",
+        "categories": [
+          "North",
+          "Central",
+          "South"
+        ],
+        "series": [
+          {
+            "name": "Plastic",
+            "values": [
+              34,
+              28,
+              41
+            ]
+          },
+          {
+            "name": "Paper",
+            "values": [
+              61,
+              70,
+              55
+            ]
+          },
+          {
+            "name": "Glass",
+            "values": [
+              45,
+              52,
+              38
+            ]
+          }
+        ],
+        "unit": "%",
+        "yMax": 80,
+        "yStep": 20,
+        "yLabel": "Recycled (%)",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "South"
+      ]
+    },
+    {
+      "id": "SAT-W3-F01",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A science museum recorded its number of visitors for the first four months of the year. According to the table, the museum had the most visitors in ______",
+      "stem": "Which choice most effectively uses data from the table to complete the statement?",
+      "choices": [
+        "April, with 21.0 thousand visitors.",
+        "March, with 18.6 thousand visitors.",
+        "January, with 12.4 thousand visitors.",
+        "February, with 13.1 thousand visitors."
+      ],
+      "answer": 0,
+      "explanation": "The largest value in the table is 21.0 thousand, in April.",
+      "distractors": {
+        "B": "March (18.6 thousand) had fewer visitors than April.",
+        "C": "January had the fewest visitors.",
+        "D": "February (13.1 thousand) had fewer visitors than March and April."
+      },
+      "strategy": "For “most” or “least,” scan every row before choosing.",
+      "evidence": [
+        "the museum had the most visitors in"
+      ],
+      "table": {
+        "caption": "Visitors to a science museum, January–April (illustrative data)",
+        "headers": [
+          "Month",
+          "Visitors (thousands)"
+        ],
+        "rows": [
+          [
+            "January",
+            "12.4"
+          ],
+          [
+            "February",
+            "13.1"
+          ],
+          [
+            "March",
+            "18.6"
+          ],
+          [
+            "April",
+            "21.0"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-F02",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "Students at a secondary school each chose one elective course for the semester. A counselor states that robotics was the most popular elective.",
+      "stem": "Which choice most effectively uses data from the graph to support the counselor’s statement?",
+      "choices": [
+        "Art was chosen by 42 students, more than music, which was chosen by 35 students.",
+        "Drama was chosen by 27 students, the fewest of any elective.",
+        "Robotics was chosen by 58 students, more than any other elective.",
+        "Photography was chosen by 31 students, more than drama."
+      ],
+      "answer": 2,
+      "explanation": "Robotics has the tallest bar (58 students), higher than art (42), music (35), photography (31) and drama (27).",
+      "distractors": {
+        "A": "Accurate, but it compares two electives other than robotics.",
+        "B": "Accurate, but it is about the least popular elective.",
+        "D": "Accurate (31 vs. 27), but irrelevant to robotics."
+      },
+      "strategy": "Match the claim’s key word (“most popular”) to the highest value on the graph.",
+      "evidence": [
+        "robotics was the most popular elective"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Number of Students Choosing Each Elective",
+        "categories": [
+          "Art",
+          "Music",
+          "Robotics",
+          "Drama",
+          "Photography"
+        ],
+        "series": [
+          {
+            "name": "Students",
+            "values": [
+              42,
+              35,
+              58,
+              27,
+              31
+            ]
+          }
+        ],
+        "yMax": 60,
+        "yStep": 10,
+        "yLabel": "Number of students",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "SAT-W3-F03",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A city transport office tracked the number of electric cars registered in the city each year. A report states that the number of registered electric cars increased every year from 2019 to 2024.",
+      "stem": "Which choice most effectively uses data from the graph to support the report’s statement?",
+      "choices": [
+        "In 2022, 4,800 electric cars were registered in the city.",
+        "The number of registered electric cars rose from 1,200 in 2019 to 1,900 in 2020, 3,100 in 2021, 4,800 in 2022, 6,900 in 2023, and 9,500 in 2024.",
+        "More electric cars were registered in 2024 than in 2019.",
+        "In 2021, the number of registered electric cars was about two and a half times the number in 2019."
+      ],
+      "answer": 1,
+      "explanation": "“Increased every year” requires a rise between each pair of consecutive years. Choice B lists every year, and each value is higher than the one before.",
+      "distractors": {
+        "A": "One year’s value cannot show a yearly increase.",
+        "C": "Comparing only the first and last years cannot rule out a dip in between.",
+        "D": "Roughly accurate (3,100 ÷ 1,200 ≈ 2.6), but it compares only two years."
+      },
+      "strategy": "“Every year” claims need every year’s data, not just the endpoints.",
+      "evidence": [
+        "increased every year from 2019 to 2024"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Registered Electric Cars in the City, 2019–2024",
+        "categories": [
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024"
+        ],
+        "series": [
+          {
+            "name": "Registered electric cars",
+            "values": [
+              1200,
+              1900,
+              3100,
+              4800,
+              6900,
+              9500
+            ]
+          }
+        ],
+        "yMin": 0,
+        "yMax": 10000,
+        "yStep": 2000,
+        "yLabel": "Registered electric cars",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      }
+    },
+    {
+      "id": "SAT-W3-F04",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A student compared the price of a 1-kilogram bag of rice at four shops in her neighborhood. She found that Harbor Foods offered the lowest price.",
+      "stem": "Which choice most effectively uses data from the table to support the student’s finding?",
+      "choices": [
+        "City Fresh charged 9.20 riyals, less than Corner Grocer, which charged 10.10 riyals.",
+        "Corner Grocer charged 10.10 riyals, the highest price of the four shops.",
+        "Al Noor Market charged 8.75 riyals, less than City Fresh.",
+        "Harbor Foods charged 8.40 riyals, less than any of the other shops."
+      ],
+      "answer": 3,
+      "explanation": "Harbor Foods’ price (8.40 riyals) is lower than Al Noor Market (8.75), City Fresh (9.20) and Corner Grocer (10.10).",
+      "distractors": {
+        "A": "Accurate, but it compares two other shops.",
+        "B": "Accurate, but it identifies the highest price.",
+        "C": "Accurate (8.75 < 9.20), but Al Noor is not the cheapest."
+      },
+      "strategy": "Find the row the claim names and confirm it beats every other row.",
+      "evidence": [
+        "Harbor Foods offered the lowest price"
+      ],
+      "table": {
+        "caption": "Price of a 1 kg bag of rice at four shops (illustrative data)",
+        "headers": [
+          "Shop",
+          "Price (riyals)"
+        ],
+        "rows": [
+          [
+            "Al Noor Market",
+            "8.75"
+          ],
+          [
+            "City Fresh",
+            "9.20"
+          ],
+          [
+            "Corner Grocer",
+            "10.10"
+          ],
+          [
+            "Harbor Foods",
+            "8.40"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-F05",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A school introduced a new swimming training program and compared the percentage of students who passed a swimming test before and after the program. The physical education department reports that the pass rate increased in every grade.",
+      "stem": "Which choice most effectively uses data from the graph to support the department’s report?",
+      "choices": [
+        "Grade 12 had the highest pass rate after the program, at 81%.",
+        "Before the program, 55% of Grade 10 students passed the test.",
+        "Pass rates rose from 55% to 72% in Grade 10, from 60% to 78% in Grade 11, and from 64% to 81% in Grade 12.",
+        "After the program, Grade 11’s pass rate (78%) was higher than Grade 10’s (72%)."
+      ],
+      "answer": 2,
+      "explanation": "“In every grade” requires before-and-after values for all three grades. Choice C gives all three, and each shows an increase.",
+      "distractors": {
+        "A": "This gives one value after the program, with no before value.",
+        "B": "This gives one value before the program, with no after value.",
+        "D": "This compares grades after the program rather than before and after."
+      },
+      "strategy": "Identify the comparison the claim makes (before vs. after) and check that the evidence makes it for every group.",
+      "evidence": [
+        "the pass rate increased in every grade"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Swimming Test Pass Rates Before and After the Program",
+        "categories": [
+          "Grade 10",
+          "Grade 11",
+          "Grade 12"
+        ],
+        "series": [
+          {
+            "name": "Before program",
+            "values": [
+              55,
+              60,
+              64
+            ]
+          },
+          {
+            "name": "After program",
+            "values": [
+              72,
+              78,
+              81
+            ]
+          }
+        ],
+        "unit": "%",
+        "yMax": 100,
+        "yStep": 20,
+        "yLabel": "Students passing (%)",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      }
+    },
+    {
+      "id": "SAT-W3-F06",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A town’s weather office recorded total rainfall in each season of one year. It states that most of the town’s yearly rainfall fell in winter.",
+      "stem": "Which choice most effectively uses data from the table to support the weather office’s statement?",
+      "choices": [
+        "Winter rainfall was 64 millimeters, more than the other three seasons combined (43 millimeters).",
+        "Summer had the least rainfall, 3 millimeters.",
+        "Spring rainfall (22 millimeters) was higher than autumn rainfall (18 millimeters).",
+        "The town received a total of 107 millimeters of rain during the year."
+      ],
+      "answer": 0,
+      "explanation": "“Most” means more than half. Winter’s 64 mm is greater than spring, summer and autumn combined (22 + 3 + 18 = 43 mm), so winter had more than half of the yearly total.",
+      "distractors": {
+        "B": "Accurate, but it is about the driest season.",
+        "C": "Accurate, but it compares spring and autumn.",
+        "D": "Accurate (64 + 22 + 3 + 18 = 107), but the total alone does not show how much fell in winter."
+      },
+      "strategy": "“Most” means more than half — compare the part with everything else combined.",
+      "evidence": [
+        "most of the town’s yearly rainfall fell in winter"
+      ],
+      "table": {
+        "caption": "Rainfall by season in one year (illustrative data)",
+        "headers": [
+          "Season",
+          "Rainfall (mm)"
+        ],
+        "rows": [
+          [
+            "Winter",
+            "64"
+          ],
+          [
+            "Spring",
+            "22"
+          ],
+          [
+            "Summer",
+            "3"
+          ],
+          [
+            "Autumn",
+            "18"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-F07",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A lifeguard team counted the number of visitors to a public beach on each day of one week. The team reported that the beach was busiest on Friday.",
+      "stem": "Which choice most effectively uses data from the graph to support the team’s report?",
+      "choices": [
+        "Saturday had 690 visitors.",
+        "Tuesday was the least busy day, with 290 visitors.",
+        "There were more visitors on Thursday (380) than on Wednesday (300).",
+        "Friday had 760 visitors, the highest number of the week."
+      ],
+      "answer": 3,
+      "explanation": "The highest point on the graph is Friday, with 760 visitors.",
+      "distractors": {
+        "A": "Saturday (690) was busy but had fewer visitors than Friday.",
+        "B": "Accurate, but it identifies the least busy day.",
+        "C": "Accurate, but it compares two other days."
+      },
+      "strategy": "Locate the highest point on the line and check its label.",
+      "evidence": [
+        "the beach was busiest on Friday"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Daily Visitors to a Public Beach in One Week",
+        "categories": [
+          "Sun",
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "series": [
+          {
+            "name": "Visitors",
+            "values": [
+              420,
+              310,
+              290,
+              300,
+              380,
+              760,
+              690
+            ]
+          }
+        ],
+        "yMin": 0,
+        "yMax": 800,
+        "yStep": 200,
+        "yLabel": "Number of visitors",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "Fri"
+      ]
+    },
+    {
+      "id": "SAT-W3-F08",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A student planted 50 bean seeds in each of four soil types and counted how many sprouted. She concluded that loam produced the highest sprouting rate.",
+      "stem": "Which choice most effectively uses data from the table to support the student’s conclusion?",
+      "choices": [
+        "In peat, 33 of 50 seeds sprouted, more than in clay.",
+        "In loam, 41 of 50 seeds sprouted (82%), more than in any other soil type.",
+        "Sandy soil had the fewest seeds sprout, 18 of 50.",
+        "In clay, 24 of 50 seeds sprouted (48%)."
+      ],
+      "answer": 1,
+      "explanation": "Loam had 41 of 50 seeds sprout (41 ÷ 50 = 82%), more than peat (33), clay (24) or sandy soil (18).",
+      "distractors": {
+        "A": "Accurate, but it compares peat and clay.",
+        "C": "Accurate, but it identifies the lowest rate.",
+        "D": "Accurate (24 ÷ 50 = 48%), but it does not concern loam."
+      },
+      "strategy": "When groups are the same size, comparing counts compares rates.",
+      "evidence": [
+        "loam produced the highest sprouting rate"
+      ],
+      "table": {
+        "caption": "Seeds sprouted out of 50 planted, by soil type (illustrative data)",
+        "headers": [
+          "Soil type",
+          "Seeds sprouted (out of 50)"
+        ],
+        "rows": [
+          [
+            "Sandy",
+            "18"
+          ],
+          [
+            "Clay",
+            "24"
+          ],
+          [
+            "Loam",
+            "41"
+          ],
+          [
+            "Peat",
+            "33"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-F09",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A travel writer compared average daily hours of sunshine in June for four cities. She states that Sahra receives more than four hours more sunshine per day in June than Highmoor does.",
+      "stem": "Which choice most effectively uses data from the graph to support the writer’s statement?",
+      "choices": [
+        "Sahra averages 12.1 hours of sunshine per day and Highmoor 7.8 hours, a difference of 4.3 hours.",
+        "Riverton averages 10.6 hours of sunshine per day, more than Port Lumen’s 9.4 hours.",
+        "Highmoor receives the least sunshine of the four cities.",
+        "Port Lumen averages 9.4 hours of sunshine per day."
+      ],
+      "answer": 0,
+      "explanation": "The statement compares Sahra and Highmoor. 12.1 − 7.8 = 4.3 hours, which is more than four hours.",
+      "distractors": {
+        "B": "Accurate, but it compares two other cities.",
+        "C": "Accurate, but it gives no amount and does not mention Sahra.",
+        "D": "Accurate, but irrelevant to the comparison."
+      },
+      "strategy": "When a claim includes a number (“more than four hours”), check the arithmetic.",
+      "evidence": [
+        "Sahra receives more than four hours more sunshine per day in June than Highmoor does"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Average Daily Hours of Sunshine in June",
+        "categories": [
+          "Sahra",
+          "Port Lumen",
+          "Highmoor",
+          "Riverton"
+        ],
+        "series": [
+          {
+            "name": "Hours of sunshine",
+            "values": [
+              12.1,
+              9.4,
+              7.8,
+              10.6
+            ]
+          }
+        ],
+        "yMax": 14,
+        "yStep": 2,
+        "yLabel": "Hours per day",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "Sahra",
+        "Highmoor"
+      ]
+    },
+    {
+      "id": "SAT-W3-F10",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Foundation",
+      "passage": "A student working in the school cafeteria claims that more salads were sold on Monday than on any other day last week.",
+      "stem": "Which choice describes data from the table that weaken the student’s claim?",
+      "choices": [
+        "The cafeteria sold 46 salads on Monday.",
+        "Friday had the fewest salad sales, 31.",
+        "More salads were sold on Monday (46) than on Wednesday (39).",
+        "The cafeteria sold 52 salads on Tuesday, more than the 46 it sold on Monday."
+      ],
+      "answer": 3,
+      "explanation": "The claim says Monday had the most sales. Tuesday’s 52 salads exceed Monday’s 46, so the claim is false.",
+      "distractors": {
+        "A": "This states Monday’s value without comparing it to other days.",
+        "B": "Accurate, but it does not affect whether Monday was highest.",
+        "C": "Accurate, and if anything it supports the claim."
+      },
+      "strategy": "To weaken a “most” claim, find one category with a higher value.",
+      "evidence": [
+        "more salads were sold on Monday than on any other day last week"
+      ],
+      "table": {
+        "caption": "Salads sold in the school cafeteria last week (illustrative data)",
+        "headers": [
+          "Day",
+          "Salads sold"
+        ],
+        "rows": [
+          [
+            "Monday",
+            "46"
+          ],
+          [
+            "Tuesday",
+            "52"
+          ],
+          [
+            "Wednesday",
+            "39"
+          ],
+          [
+            "Thursday",
+            "44"
+          ],
+          [
+            "Friday",
+            "31"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-I01",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A teacher compared the average test scores of students who studied with flashcards and students who studied with practice tests in three subjects. She claims that students using practice tests outscored students using flashcards in every subject shown, with the largest difference in math.",
+      "stem": "Which choice most effectively uses data from the graph to support the teacher’s claim?",
+      "choices": [
+        "Students using practice tests averaged 80 in history, their highest score in any subject.",
+        "In biology, students using practice tests scored 79 on average and students using flashcards scored 71, a difference of 8 points.",
+        "Students using practice tests scored higher in biology (79 vs. 71), history (80 vs. 74), and math (77 vs. 68), and the 9-point gap in math was the largest.",
+        "Students using flashcards scored lowest in math, at 68."
+      ],
+      "answer": 2,
+      "explanation": "The claim has two parts: practice tests led in every subject, and the gap was largest in math. Differences: biology 8, history 6, math 9. Only Choice C covers all subjects and identifies the largest gap.",
+      "distractors": {
+        "A": "Accurate, but it does not compare the two methods.",
+        "B": "Accurate, but it covers only one subject and does not address math.",
+        "D": "Accurate, but it gives one group’s score without a comparison."
+      },
+      "strategy": "For multi-part claims, list each part and tick it off against each choice.",
+      "evidence": [
+        "outscored students using flashcards in every subject shown, with the largest difference in math"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Average Test Score by Study Method and Subject",
+        "categories": [
+          "Biology",
+          "History",
+          "Math"
+        ],
+        "series": [
+          {
+            "name": "Flashcards",
+            "values": [
+              71,
+              74,
+              68
+            ]
+          },
+          {
+            "name": "Practice tests",
+            "values": [
+              79,
+              80,
+              77
+            ]
+          }
+        ],
+        "yMin": 0,
+        "yMax": 100,
+        "yStep": 20,
+        "yLabel": "Average score (out of 100)",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "Math"
+      ]
+    },
+    {
+      "id": "SAT-W3-I02",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A sports journalist tracked membership in two city sports clubs from 2018 to 2024. She writes that in 2022 the Falcons club had more members than the Dunes club for the first time.",
+      "stem": "Which choice most effectively uses data from the graph to support the journalist’s statement?",
+      "choices": [
+        "In 2021, the Falcons had 165 members and the Dunes had 175, but in 2022 the Falcons had 180 members and the Dunes had 170.",
+        "The Falcons’ membership increased by 15 members every year from 2018 to 2024.",
+        "In 2024, the Falcons had 210 members, compared with 160 for the Dunes.",
+        "The Dunes club had fewer members each year than the year before, from 2018 to 2024."
+      ],
+      "answer": 0,
+      "explanation": "“For the first time” requires showing that the Falcons were behind the year before and ahead in 2022. Choice A shows exactly that: 165 < 175 in 2021, then 180 > 170 in 2022.",
+      "distractors": {
+        "B": "Accurate, but steady growth alone does not show when the Falcons overtook the Dunes.",
+        "C": "This shows the Falcons ahead in 2024, not that 2022 was the first such year.",
+        "D": "Accurate, but it does not show when the lines crossed."
+      },
+      "strategy": "“For the first time” claims need both the year before (behind) and the year named (ahead).",
+      "evidence": [
+        "in 2022 the Falcons club had more members than the Dunes club for the first time"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Membership in Two Sports Clubs, 2018–2024",
+        "categories": [
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024"
+        ],
+        "series": [
+          {
+            "name": "Falcons",
+            "values": [
+              120,
+              135,
+              150,
+              165,
+              180,
+              195,
+              210
+            ]
+          },
+          {
+            "name": "Dunes",
+            "values": [
+              200,
+              190,
+              185,
+              175,
+              170,
+              165,
+              160
+            ]
+          }
+        ],
+        "yMin": 100,
+        "yMax": 220,
+        "yStep": 20,
+        "yLabel": "Number of members",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "2021",
+        "2022"
+      ]
+    },
+    {
+      "id": "SAT-W3-I03",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A student examined monthly data from a seaside town and noticed that months with more ice cream sales also had more cases of sunburn treated at the beach clinic. She concluded that ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "eating ice cream makes people more likely to get sunburned.",
+        "reducing ice cream sales at the beach would reduce sunburn cases.",
+        "sunburn cases were highest in July.",
+        "both figures may rise in hotter, sunnier months, so the data do not show that one causes the other."
+      ],
+      "answer": 3,
+      "explanation": "Both values peak in August and are lowest in May, so they rise and fall together. A shared factor such as sunny weather could explain both, so the data show a correlation, not that one causes the other.",
+      "distractors": {
+        "A": "This assumes causation from a pattern that a third factor could explain.",
+        "B": "This also assumes ice cream causes sunburn.",
+        "C": "Inaccurate: sunburn cases were highest in August (52), not July (47)."
+      },
+      "strategy": "When two quantities move together, consider whether a third factor drives both before concluding cause.",
+      "evidence": [
+        "months with more ice cream sales also had more cases of sunburn"
+      ],
+      "table": {
+        "caption": "Ice cream sales and sunburn cases at a seaside town, May–September (illustrative data)",
+        "headers": [
+          "Month",
+          "Ice creams sold",
+          "Sunburn cases treated"
+        ],
+        "rows": [
+          [
+            "May",
+            "1,200",
+            "14"
+          ],
+          [
+            "June",
+            "2,600",
+            "31"
+          ],
+          [
+            "July",
+            "3,900",
+            "47"
+          ],
+          [
+            "August",
+            "4,100",
+            "52"
+          ],
+          [
+            "September",
+            "2,300",
+            "26"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-I04",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A report on a country’s electricity supply compares the share of electricity generated from four sources in 2015 and 2025. The report claims that solar power’s share grew more than any other source’s over this period.",
+      "stem": "Which choice most effectively uses data from the graph to support the report’s claim?",
+      "choices": [
+        "Solar power provided 21% of the country’s electricity in 2025.",
+        "Solar power’s share rose by 15 percentage points (from 6% to 21%), while wind’s rose by 5 points and the shares of natural gas and oil fell.",
+        "Natural gas remained the largest source of electricity in both years.",
+        "Oil’s share fell from 30% to 18%, the largest decrease of any source."
+      ],
+      "answer": 1,
+      "explanation": "Changes: natural gas 60 → 52 (−8), oil 30 → 18 (−12), solar 6 → 21 (+15), wind 4 → 9 (+5). Choice B shows solar had the largest growth.",
+      "distractors": {
+        "A": "A single 2025 value does not show growth.",
+        "C": "Accurate, but irrelevant to growth.",
+        "D": "Accurate, but it concerns the largest decrease, not the largest increase."
+      },
+      "strategy": "Growth means change between two points — calculate the difference for every category.",
+      "evidence": [
+        "solar power’s share grew more than any other source’s"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Share of Electricity Generated by Source, 2015 and 2025",
+        "categories": [
+          "Natural gas",
+          "Oil",
+          "Solar",
+          "Wind"
+        ],
+        "series": [
+          {
+            "name": "2015",
+            "values": [
+              60,
+              30,
+              6,
+              4
+            ]
+          },
+          {
+            "name": "2025",
+            "values": [
+              52,
+              18,
+              21,
+              9
+            ]
+          }
+        ],
+        "unit": "%",
+        "yMax": 70,
+        "yStep": 10,
+        "yLabel": "Share of electricity (%)",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "Solar",
+        "Wind"
+      ]
+    },
+    {
+      "id": "SAT-W3-I05",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A student claims that members of the school’s reading club read more books over the summer than students who were not members.",
+      "stem": "Which choice describes data from the table that weaken the student’s claim?",
+      "choices": [
+        "Grade 10 reading club members read an average of 4.2 books.",
+        "Grade 12 students read fewer books than Grade 10 students, whether or not they were in the club.",
+        "Reading club members in Grade 11 read 3.8 books on average, more than members in Grade 12 (3.1).",
+        "In every grade, non-members read slightly more books on average than reading club members did."
+      ],
+      "answer": 3,
+      "explanation": "The claim says members read more. In each grade, non-members read more: 4.5 vs. 4.2, 4.1 vs. 3.8, and 3.4 vs. 3.1. Choice D summarizes this.",
+      "distractors": {
+        "A": "One value without a comparison neither supports nor weakens the claim.",
+        "B": "Accurate, but it compares grades, not members with non-members.",
+        "C": "Accurate, but it compares two groups of members."
+      },
+      "strategy": "To weaken a comparison claim, show the comparison going the other way.",
+      "evidence": [
+        "members of the school’s reading club read more books over the summer"
+      ],
+      "table": {
+        "caption": "Average number of books read over the summer (illustrative data)",
+        "headers": [
+          "Grade",
+          "Reading club members",
+          "Non-members"
+        ],
+        "rows": [
+          [
+            "Grade 10",
+            "4.2",
+            "4.5"
+          ],
+          [
+            "Grade 11",
+            "3.8",
+            "4.1"
+          ],
+          [
+            "Grade 12",
+            "3.1",
+            "3.4"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-I06",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A traffic engineer measured the average speed of vehicles on Coastal Road at each hour on weekday mornings. She reports that traffic is slowest during the morning rush, with average speeds falling below 30 kilometers per hour at 8:00.",
+      "stem": "Which choice most effectively uses data from the graph to support the engineer’s report?",
+      "choices": [
+        "At 7:00, the average speed was 41 kilometers per hour.",
+        "The average speed at 6:00 was 62 kilometers per hour, the fastest shown.",
+        "The average speed dropped from 41 kilometers per hour at 7:00 to 24 kilometers per hour at 8:00, the lowest value shown, before rising to 33 kilometers per hour at 9:00.",
+        "The average speed at 11:00 (52 kilometers per hour) was higher than at 12:00 (50 kilometers per hour)."
+      ],
+      "answer": 2,
+      "explanation": "The report says speeds are lowest around 8:00 and fall below 30 km/h then. Choice C shows 24 km/h at 8:00 — the lowest value, below 30 — with higher speeds before and after.",
+      "distractors": {
+        "A": "41 km/h is above 30 and is not the slowest time.",
+        "B": "Accurate, but it is about the fastest time.",
+        "D": "Accurate, but irrelevant to the morning rush."
+      },
+      "strategy": "Locate the lowest point and check the specific threshold in the claim (“below 30”).",
+      "evidence": [
+        "average speeds falling below 30 kilometers per hour at 8:00"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Average Weekday Morning Traffic Speed on Coastal Road",
+        "categories": [
+          "6:00",
+          "7:00",
+          "8:00",
+          "9:00",
+          "10:00",
+          "11:00",
+          "12:00"
+        ],
+        "series": [
+          {
+            "name": "Average speed",
+            "values": [
+              62,
+              41,
+              24,
+              33,
+              48,
+              52,
+              50
+            ]
+          }
+        ],
+        "yMin": 0,
+        "yMax": 70,
+        "yStep": 10,
+        "yLabel": "Average speed (km/h)",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "8:00"
+      ]
+    },
+    {
+      "id": "SAT-W3-I07",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A school surveyed students about how they prefer to receive feedback on their work. A teacher noticed that the preference for spoken feedback increased with each higher grade.",
+      "stem": "Which choice most effectively uses data from the table to support the teacher’s observation?",
+      "choices": [
+        "Spoken conversation was preferred by 41% of Grade 10 students, 45% of Grade 11 students, and 51% of Grade 12 students.",
+        "Written comments were preferred by fewer students in Grade 12 (22%) than in Grade 10 (34%).",
+        "In Grade 12, spoken conversation was the most preferred type of feedback, at 51%.",
+        "A rubric score alone was preferred by roughly a quarter of students in every grade."
+      ],
+      "answer": 0,
+      "explanation": "“Increased with each higher grade” requires all three grades in order. Choice A shows 41% → 45% → 51%.",
+      "distractors": {
+        "B": "Accurate, but it concerns written comments.",
+        "C": "Accurate, but one grade cannot show an increase across grades.",
+        "D": "Accurate (25%, 26%, 27%), but it concerns rubric scores."
+      },
+      "strategy": "Trend claims across groups need a value for every group, in order.",
+      "evidence": [
+        "the preference for spoken feedback increased with each higher grade"
+      ],
+      "table": {
+        "caption": "Preferred type of feedback, by grade (percentage of students) (illustrative data)",
+        "headers": [
+          "Type of feedback",
+          "Grade 10",
+          "Grade 11",
+          "Grade 12"
+        ],
+        "rows": [
+          [
+            "Written comments",
+            "34%",
+            "29%",
+            "22%"
+          ],
+          [
+            "Spoken conversation",
+            "41%",
+            "45%",
+            "51%"
+          ],
+          [
+            "Rubric score only",
+            "25%",
+            "26%",
+            "27%"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-I08",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A nutrition student compared the protein and sugar content of four packaged snacks. A classmate claimed that, among these snacks, the one with the most protein also has the most sugar.",
+      "stem": "Which choice describes data from the graph that weaken the classmate’s claim?",
+      "choices": [
+        "The yogurt cup has 9 grams of protein, the most of any snack.",
+        "The yogurt cup has the most protein (9 grams), but the fruit cup has the most sugar (18 grams).",
+        "The trail mix has less sugar (10 grams) than the granola bar (12 grams).",
+        "The fruit cup has only 1 gram of protein."
+      ],
+      "answer": 1,
+      "explanation": "The claim requires one snack to lead in both protein and sugar. The yogurt cup leads in protein (9 g), but the fruit cup leads in sugar (18 g vs. 14 g for yogurt). Choice B shows the claim is false.",
+      "distractors": {
+        "A": "This identifies the protein leader but says nothing about sugar.",
+        "C": "Accurate, but it does not involve the protein leader.",
+        "D": "Accurate, but it does not test the claim."
+      },
+      "strategy": "To test “the one with the most X also has the most Y,” identify the leader in X, then the leader in Y.",
+      "evidence": [
+        "the one with the most protein also has the most sugar"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Protein and Sugar per Serving in Four Snacks",
+        "categories": [
+          "Granola bar",
+          "Yogurt cup",
+          "Trail mix",
+          "Fruit cup"
+        ],
+        "series": [
+          {
+            "name": "Protein",
+            "values": [
+              4,
+              9,
+              6,
+              1
+            ]
+          },
+          {
+            "name": "Sugar",
+            "values": [
+              12,
+              14,
+              10,
+              18
+            ]
+          }
+        ],
+        "unit": " g",
+        "yMax": 20,
+        "yStep": 5,
+        "yLabel": "Grams per serving",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "Yogurt cup",
+        "Fruit cup"
+      ]
+    },
+    {
+      "id": "SAT-W3-I09",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A researcher studying a region’s technology use observes that household internet access grew rapidly at first but that growth slowed after 2020.",
+      "stem": "Which choice most effectively uses data from the graph to support the researcher’s observation?",
+      "choices": [
+        "Internet access reached 92% of households in 2024.",
+        "Between 2012 and 2014, access grew by 11 percentage points.",
+        "Access rose by 8 to 11 percentage points in each two-year period from 2010 to 2020, but by only 5 points from 2020 to 2022 and 3 points from 2022 to 2024.",
+        "Access more than doubled between 2010 and 2020."
+      ],
+      "answer": 2,
+      "explanation": "Two-year increases: 9, 11, 9, 8, 9 (2010–2020), then 5 and 3. Choice C contrasts the rapid early growth with the slower growth after 2020.",
+      "distractors": {
+        "A": "A final value does not show how fast growth occurred.",
+        "B": "Accurate, but it shows only one rapid period, not the later slowdown.",
+        "D": "Accurate (38% to 84%), but it does not address the slowdown after 2020."
+      },
+      "strategy": "To show a change in the rate of growth, compare the size of the increases in different periods.",
+      "evidence": [
+        "grew rapidly at first but that growth slowed after 2020"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Households with Home Internet Access",
+        "categories": [
+          "2010",
+          "2012",
+          "2014",
+          "2016",
+          "2018",
+          "2020",
+          "2022",
+          "2024"
+        ],
+        "series": [
+          {
+            "name": "Households with access",
+            "values": [
+              38,
+              47,
+              58,
+              67,
+              75,
+              84,
+              89,
+              92
+            ]
+          }
+        ],
+        "unit": "%",
+        "yMin": 0,
+        "yMax": 100,
+        "yStep": 20,
+        "yLabel": "Households (%)",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "2020",
+        "2022",
+        "2024"
+      ]
+    },
+    {
+      "id": "SAT-W3-I10",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A conservation group counted the bird species observed at three wetland sites in 2015 and 2025. The group claims that Eastern Marsh, which was restored in 2018, showed a larger increase in bird species than the other two sites.",
+      "stem": "Which choice most effectively uses data from the table to support the group’s claim?",
+      "choices": [
+        "River Delta had the most bird species of the three sites in both years.",
+        "The number of species at Eastern Marsh rose by 13, from 48 to 61, while the number at Salt Flats fell by 2 and the number at River Delta rose by only 2.",
+        "Eastern Marsh had 61 bird species in 2025.",
+        "Salt Flats was the only site where the number of species decreased."
+      ],
+      "answer": 1,
+      "explanation": "Changes: Eastern Marsh +13 (48 → 61), Salt Flats −2 (35 → 33), River Delta +2 (72 → 74). Choice B shows Eastern Marsh had the largest increase.",
+      "distractors": {
+        "A": "Accurate, but having the most species is not the same as the largest increase.",
+        "C": "One value does not show an increase.",
+        "D": "Accurate, but it does not compare Eastern Marsh’s increase."
+      },
+      "strategy": "Distinguish “largest value” from “largest change.”",
+      "evidence": [
+        "showed a larger increase in bird species than the other two sites"
+      ],
+      "table": {
+        "caption": "Bird species observed at three wetland sites (illustrative data)",
+        "headers": [
+          "Site",
+          "2015",
+          "2025"
+        ],
+        "rows": [
+          [
+            "Eastern Marsh",
+            "48",
+            "61"
+          ],
+          [
+            "Salt Flats",
+            "35",
+            "33"
+          ],
+          [
+            "River Delta",
+            "72",
+            "74"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-A01",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "A town library tracked its yearly visits and its public computer sessions. After a sharp drop in 2020, visits recovered. The librarian argues that visitors returned to the library after 2020 mainly for reasons other than using the public computers.",
+      "stem": "Which choice most effectively uses data from the graph to support the librarian’s argument?",
+      "choices": [
+        "Library visits fell from 79,000 in 2019 to 52,000 in 2020.",
+        "From 2020 to 2024, library visits rose from 52,000 to 76,000, while computer sessions rose only from 12,000 to 14,000.",
+        "Computer sessions were highest in 2017, at 30,000.",
+        "In every year shown, there were more library visits than computer sessions."
+      ],
+      "answer": 1,
+      "explanation": "If returning visitors came mainly for the computers, computer sessions should have risen along with visits. Instead, visits grew by 24,000 while computer sessions grew by only 2,000.",
+      "distractors": {
+        "A": "This describes the drop, not the recovery the argument is about.",
+        "C": "Accurate, but it concerns 2017, before the period in question.",
+        "D": "Accurate, but it says nothing about why people returned after 2020."
+      },
+      "strategy": "Compare how two related quantities change over the same period to judge what drives the change.",
+      "evidence": [
+        "visitors returned to the library after 2020 mainly for reasons other than using the public computers"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Library Visits and Public Computer Sessions, 2017–2024",
+        "categories": [
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024"
+        ],
+        "series": [
+          {
+            "name": "Library visits",
+            "values": [
+              84,
+              82,
+              79,
+              52,
+              61,
+              70,
+              74,
+              76
+            ]
+          },
+          {
+            "name": "Computer sessions",
+            "values": [
+              30,
+              28,
+              25,
+              12,
+              14,
+              15,
+              15,
+              14
+            ]
+          }
+        ],
+        "yMin": 0,
+        "yMax": 100,
+        "yStep": 20,
+        "yLabel": "Thousands per year",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "2020",
+        "2024"
+      ]
+    },
+    {
+      "id": "SAT-W3-A02",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "In a laboratory exercise, participants completed a reaction-time task with or without caffeine, after either a normal night’s sleep or a night of reduced sleep. A student concludes that caffeine reduced reaction times much more for sleep-deprived participants than for rested participants.",
+      "stem": "Which choice most effectively uses data from the table to support the student’s conclusion?",
+      "choices": [
+        "Sleep-deprived participants without caffeine had the slowest average reaction time, 389 milliseconds.",
+        "Rested participants with caffeine had the fastest average reaction time, 305 milliseconds.",
+        "Even with caffeine, sleep-deprived participants were slower than rested participants (334 vs. 305 milliseconds).",
+        "Caffeine lowered the average reaction time by 55 milliseconds for sleep-deprived participants (from 389 to 334) but by only 7 milliseconds for rested participants (from 312 to 305)."
+      ],
+      "answer": 3,
+      "explanation": "The conclusion compares caffeine’s effect in two groups. Sleep-deprived: 389 − 334 = 55 ms. Rested: 312 − 305 = 7 ms. Choice D compares these two effects.",
+      "distractors": {
+        "A": "Accurate, but a single value does not measure caffeine’s effect.",
+        "B": "Accurate, but it does not compare effects across groups.",
+        "C": "Accurate, but it compares groups under the same condition rather than caffeine’s effect within each group."
+      },
+      "strategy": "When a claim compares effects, calculate each effect (a difference) before comparing them.",
+      "evidence": [
+        "caffeine reduced reaction times much more for sleep-deprived participants than for rested participants"
+      ],
+      "table": {
+        "caption": "Average reaction time in milliseconds, by condition (illustrative data)",
+        "headers": [
+          "Condition",
+          "Rested participants",
+          "Sleep-deprived participants"
+        ],
+        "rows": [
+          [
+            "No caffeine",
+            "312",
+            "389"
+          ],
+          [
+            "Caffeine",
+            "305",
+            "334"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-A03",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "A student claims that the school’s new after-school tutoring program caused a rise in average math scores, arguing that scores improved only among students who attended tutoring.",
+      "stem": "Which choice describes data from the graph that most directly weaken the student’s claim?",
+      "choices": [
+        "Average scores rose by 7 points for students who did not attend tutoring (from 70 to 77), the same increase as for students who attended (from 68 to 75).",
+        "Students who attended tutoring averaged 75 in Term 2.",
+        "In Term 1, students who did not attend tutoring scored higher than students who attended (70 vs. 68).",
+        "Students who attended tutoring raised their average score from 68 to 75."
+      ],
+      "answer": 0,
+      "explanation": "The argument depends on improvement happening only among tutored students. Choice A shows that non-attendees improved by the same 7 points, so tutoring cannot explain the rise.",
+      "distractors": {
+        "B": "A single value neither supports nor weakens the claim.",
+        "C": "Accurate, but a difference in Term 1 does not address the improvement.",
+        "D": "Accurate, and on its own it is consistent with the claim."
+      },
+      "strategy": "To weaken “X caused the change,” show that the same change happened without X.",
+      "evidence": [
+        "scores improved only among students who attended tutoring"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Average Math Score by Tutoring Attendance",
+        "categories": [
+          "Attended tutoring",
+          "Did not attend"
+        ],
+        "series": [
+          {
+            "name": "Term 1",
+            "values": [
+              68,
+              70
+            ]
+          },
+          {
+            "name": "Term 2",
+            "values": [
+              75,
+              77
+            ]
+          }
+        ],
+        "yMin": 0,
+        "yMax": 100,
+        "yStep": 20,
+        "yLabel": "Average score",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "Did not attend"
+      ]
+    },
+    {
+      "id": "SAT-W3-A04",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "An economist describing changes in a country’s workforce states that by 2000, the service sector employed more than twice the share of workers that agriculture did, and that the gap between the two sectors continued to widen afterward.",
+      "stem": "Which choice most effectively uses data from the graph to support the economist’s statement?",
+      "choices": [
+        "In 1980, agriculture employed a larger share of workers (42%) than services did (33%).",
+        "The share of workers employed in services rose in every decade from 1980 to 2020.",
+        "In 2000, services employed 52% of workers and agriculture 22%, and the difference between the two sectors grew from 30 percentage points in 2000 to 58 points in 2020.",
+        "By 1990, services employed a larger share of workers than agriculture did (41% vs. 31%)."
+      ],
+      "answer": 2,
+      "explanation": "Part 1: in 2000, 52% is more than twice 22% (2 × 22 = 44). Part 2: the gap grew from 52 − 22 = 30 points to 68 − 10 = 58 points by 2020. Choice C supports both parts.",
+      "distractors": {
+        "A": "Accurate, but it describes 1980, when agriculture was larger.",
+        "B": "Accurate, but rising services alone does not show that the gap with agriculture widened or that it was more than double in 2000.",
+        "D": "Accurate, but 41% is not more than twice 31%, and it concerns 1990."
+      },
+      "strategy": "Check numerical thresholds such as “more than twice” with arithmetic, and support every part of a multi-part claim.",
+      "evidence": [
+        "by 2000, the service sector employed more than twice the share of workers that agriculture did"
+      ],
+      "chart": {
+        "type": "line",
+        "title": "Share of Workers Employed by Sector, 1980–2020",
+        "categories": [
+          "1980",
+          "1990",
+          "2000",
+          "2010",
+          "2020"
+        ],
+        "series": [
+          {
+            "name": "Agriculture",
+            "values": [
+              42,
+              31,
+              22,
+              15,
+              10
+            ]
+          },
+          {
+            "name": "Services",
+            "values": [
+              33,
+              41,
+              52,
+              61,
+              68
+            ]
+          }
+        ],
+        "unit": "%",
+        "yMin": 0,
+        "yMax": 80,
+        "yStep": 20,
+        "yLabel": "Share of workers (%)",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "2000",
+        "2020"
+      ]
+    },
+    {
+      "id": "SAT-W3-A05",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "Agricultural researchers tested three fertilizer treatments on wheat under low and high irrigation. They observed that which fertilizer treatment produced the highest yield depended on the amount of irrigation.",
+      "stem": "Which choice most effectively uses data from the table to support the researchers’ observation?",
+      "choices": [
+        "Under low irrigation, Fertilizer Y produced the highest yield (3.0 tonnes per hectare), but under high irrigation, Fertilizer X did (4.6 tonnes per hectare).",
+        "Fertilizer X produced 4.6 tonnes per hectare under high irrigation, the highest yield in the table.",
+        "Every treatment produced a higher yield under high irrigation than under low irrigation.",
+        "Without fertilizer, yield increased from 2.1 to 3.4 tonnes per hectare when irrigation was raised."
+      ],
+      "answer": 0,
+      "explanation": "“Depended on the amount of irrigation” means the best treatment changed. Low irrigation: Y (3.0) beat X (2.3) and none (2.1). High irrigation: X (4.6) beat Y (3.9) and none (3.4). Choice A shows the change.",
+      "distractors": {
+        "B": "Accurate, but it names the best treatment under only one condition.",
+        "C": "Accurate, but it shows irrigation helps every treatment, not that the best treatment changes.",
+        "D": "Accurate, but it concerns only the no-fertilizer row."
+      },
+      "strategy": "An “it depends” claim requires showing that the answer changes from one condition to another.",
+      "evidence": [
+        "which fertilizer treatment produced the highest yield depended on the amount of irrigation"
+      ],
+      "table": {
+        "caption": "Wheat yield (tonnes per hectare) by fertilizer and irrigation level (illustrative data)",
+        "headers": [
+          "Fertilizer treatment",
+          "Low irrigation",
+          "High irrigation"
+        ],
+        "rows": [
+          [
+            "None",
+            "2.1",
+            "3.4"
+          ],
+          [
+            "Fertilizer X",
+            "2.3",
+            "4.6"
+          ],
+          [
+            "Fertilizer Y",
+            "3.0",
+            "3.9"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-A06",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "A survey asked adults whether they had learned a new skill online in the past year. The results suggest that online learning is reported in every age group but declines steadily with age: ______",
+      "stem": "Which choice most effectively uses data from the graph to complete the statement?",
+      "choices": [
+        "64% of respondents aged 16–24 reported learning a new skill online.",
+        "respondents aged 35–44 were more likely to learn online than those aged 45–54 (47% vs. 39%).",
+        "fewer than one in five respondents aged 65 and older reported learning a new skill online.",
+        "the percentage falls in each successive age group, from 64% among those aged 16–24 to 18% among those aged 65 and older."
+      ],
+      "answer": 3,
+      "explanation": "“Declines steadily with age” requires a fall in every successive group: 64, 58, 47, 39, 26, 18. Choice D states this pattern from youngest to oldest.",
+      "distractors": {
+        "A": "One group’s value does not show a decline.",
+        "B": "Accurate, but one pair of groups does not show a steady decline across all ages.",
+        "C": "Accurate (18%), but it describes only the oldest group."
+      },
+      "strategy": "When completing a statement about a trend, choose the option that describes the whole trend.",
+      "evidence": [
+        "declines steadily with age"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Adults Who Learned a New Skill Online in the Past Year, by Age",
+        "categories": [
+          "16–24",
+          "25–34",
+          "35–44",
+          "45–54",
+          "55–64",
+          "65+"
+        ],
+        "series": [
+          {
+            "name": "Respondents",
+            "values": [
+              64,
+              58,
+              47,
+              39,
+              26,
+              18
+            ]
+          }
+        ],
+        "unit": "%",
+        "yMax": 80,
+        "yStep": 20,
+        "yLabel": "Respondents (%)",
+        "xLabel": "Age group",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      }
+    },
+    {
+      "id": "SAT-W3-A07",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "A city transport department announced: “Since speed cameras were installed on Route 9 at the start of 2021, accidents on the route have fallen, which proves that the cameras reduced accidents.” The table also shows accidents on Route 12, a similar road where no cameras were installed.",
+      "stem": "Which choice describes data from the table that most directly weaken the department’s claim?",
+      "choices": [
+        "Accidents on Route 9 fell from 58 in 2021 to 54 in 2023.",
+        "Most of the decline on Route 9 happened between 2019 and 2020, before the cameras were installed, and Route 12, which has no cameras, showed a similar decline over the same years.",
+        "Route 9 had more accidents than Route 12 in every year shown.",
+        "In 2023, there were 40 accidents on Route 12."
+      ],
+      "answer": 1,
+      "explanation": "Route 9 fell from 88 to 54 overall (−34), but 27 of that decline (88 → 61) came before the cameras. After installation it fell only from 58 to 54. Route 12, with no cameras, followed a similar pattern (64 → 40). A cause cannot act before it exists, so the cameras cannot explain most of the decline.",
+      "distractors": {
+        "A": "Accurate, and if anything it supports the claim, since it shows a decline after installation.",
+        "C": "Accurate, but it does not address whether the cameras caused the decline.",
+        "D": "A single value does not test the claim."
+      },
+      "strategy": "Check the timing: if most of the change happened before the supposed cause, the causal claim is weak.",
+      "evidence": [
+        "which proves that the cameras reduced accidents",
+        "a similar road where no cameras were installed"
+      ],
+      "table": {
+        "caption": "Accidents per year on two roads (illustrative data)",
+        "headers": [
+          "Year",
+          "Route 9 (cameras from 2021)",
+          "Route 12 (no cameras)"
+        ],
+        "rows": [
+          [
+            "2019",
+            "88",
+            "64"
+          ],
+          [
+            "2020",
+            "61",
+            "45"
+          ],
+          [
+            "2021",
+            "58",
+            "43"
+          ],
+          [
+            "2022",
+            "55",
+            "41"
+          ],
+          [
+            "2023",
+            "54",
+            "40"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-A08",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "A botanical garden manager compared weekly visitor numbers with the number of plant species in bloom during the spring. She notes that visitor numbers generally rose as more species bloomed, but that week 6 did not fit this pattern because heavy rain fell that week.",
+      "stem": "Which choice best describes data from the table that support the manager’s statement about week 6?",
+      "choices": [
+        "In week 4, 41 species were in bloom and the garden had 2,310 visitors.",
+        "The number of species in bloom more than tripled from week 1 to week 4.",
+        "In week 6, 44 species were in bloom — nearly as many as in week 5 — yet visitors fell from 2,280 to 1,350.",
+        "Week 5 had the most species in bloom, 46."
+      ],
+      "answer": 2,
+      "explanation": "The general pattern links more blooms with more visitors. In week 6 the number in bloom stayed high (44, compared with 46 in week 5), but visitors dropped sharply (2,280 → 1,350). Choice C shows that week 6 broke the pattern.",
+      "distractors": {
+        "A": "Accurate, but it describes week 4, which fits the pattern.",
+        "B": "Accurate (12 → 41), but it concerns the general pattern, not week 6.",
+        "D": "Accurate, but it does not show week 6 breaking the pattern."
+      },
+      "strategy": "To support a claim about an exception, show that the usual cause was present but the usual effect was not.",
+      "evidence": [
+        "week 6 did not fit this pattern"
+      ],
+      "table": {
+        "caption": "Species in bloom and weekly visitors at a botanical garden (illustrative data)",
+        "headers": [
+          "Week",
+          "Species in bloom",
+          "Visitors"
+        ],
+        "rows": [
+          [
+            "1",
+            "12",
+            "840"
+          ],
+          [
+            "2",
+            "18",
+            "1,020"
+          ],
+          [
+            "3",
+            "27",
+            "1,460"
+          ],
+          [
+            "4",
+            "41",
+            "2,310"
+          ],
+          [
+            "5",
+            "46",
+            "2,280"
+          ],
+          [
+            "6",
+            "44",
+            "1,350"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-A09",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "A researcher compared the percentage of survey respondents who said they trust each of four sources of science information “a great deal” in 2014 and 2024. She claims that, of the sources shown, trust declined only in news media, and that this decline was larger than any increase.",
+      "stem": "Which choice most effectively uses data from the graph to support the researcher’s claim?",
+      "choices": [
+        "Trust in scientists rose from 58% to 61%, remaining the highest of any source.",
+        "Trust in social media rose by 3 percentage points, the same increase as trust in scientists.",
+        "Trust in news media fell to 19% in 2024.",
+        "Trust in news media fell by 12 percentage points (from 31% to 19%), while trust in every other source rose by 3 points or less."
+      ],
+      "answer": 3,
+      "explanation": "Changes: scientists +3, teachers +1, news media −12, social media +3. Choice D shows that news media is the only decline and that its 12-point drop exceeds every increase.",
+      "distractors": {
+        "A": "Accurate, but it does not address the decline in news media.",
+        "B": "Accurate, but it concerns increases only.",
+        "C": "This gives the 2024 value without the change or any comparison."
+      },
+      "strategy": "For claims with “only” and “larger than any,” the evidence must account for every category.",
+      "evidence": [
+        "trust declined only in news media, and that this decline was larger than any increase"
+      ],
+      "chart": {
+        "type": "bar",
+        "title": "Respondents Who Trust Each Source “a Great Deal”",
+        "categories": [
+          "Scientists",
+          "Teachers",
+          "News media",
+          "Social media"
+        ],
+        "series": [
+          {
+            "name": "2014",
+            "values": [
+              58,
+              49,
+              31,
+              12
+            ]
+          },
+          {
+            "name": "2024",
+            "values": [
+              61,
+              50,
+              19,
+              15
+            ]
+          }
+        ],
+        "unit": "%",
+        "yMax": 80,
+        "yStep": 20,
+        "yLabel": "Respondents (%)",
+        "note": "Illustrative data created for practice; not real survey or research results."
+      },
+      "chartHighlight": [
+        "News media"
+      ]
+    },
+    {
+      "id": "SAT-W3-A10",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "A student studied average monthly household spending on public transport and on fuel in a city, grouping households by their distance from the city center.",
+      "stem": "Which choice is best supported by the data in the table?",
+      "choices": [
+        "Households farther from the city center spent more on fuel and less on public transport than households closer to it.",
+        "Living far from the city center causes households to spend more money overall.",
+        "Households within 5 kilometers of the city center do not own cars.",
+        "Households 5–15 kilometers from the city center spent more on public transport than on fuel."
+      ],
+      "answer": 0,
+      "explanation": "As distance increases, fuel spending rises (220 → 410 → 690) and public transport spending falls (180 → 140 → 60). Choice A describes both patterns.",
+      "distractors": {
+        "B": "Total spending does rise (400, 550, 750), but the table cannot show that distance causes this, and it covers only two kinds of spending.",
+        "C": "Households under 5 km spend 220 riyals a month on fuel, so many of them must use vehicles.",
+        "D": "Inaccurate: they spent 140 riyals on public transport and 410 on fuel."
+      },
+      "strategy": "The best-supported conclusion describes what the data show without adding causes or claims the data cannot prove.",
+      "evidence": [],
+      "table": {
+        "caption": "Average monthly household spending (riyals), by distance from the city center (illustrative data)",
+        "headers": [
+          "Distance from city center",
+          "Public transport",
+          "Fuel"
+        ],
+        "rows": [
+          [
+            "Under 5 km",
+            "180",
+            "220"
+          ],
+          [
+            "5–15 km",
+            "140",
+            "410"
+          ],
+          [
+            "Over 15 km",
+            "60",
+            "690"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "SAT-W3-X01",
+      "exam": "SAT",
+      "week": 3,
+      "bank": "exit",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A transport researcher surveyed commuters about the average time their journey to work takes. She notes that commuters who use the metro have shorter average travel times than those who drive.",
+      "stem": "Which choice most effectively uses data from the table to support the researcher’s statement?",
+      "choices": [
+        "Metro commuters averaged 29 minutes, compared with 34 minutes for those who traveled by car.",
+        "Bus commuters had the longest average travel time, at 46 minutes.",
+        "Commuters who walked averaged 18 minutes, the shortest of all methods.",
+        "Car commuters averaged 34 minutes, compared with 22 minutes for cyclists."
+      ],
+      "answer": 0,
+      "explanation": "The statement compares metro users with drivers: 29 minutes vs. 34 minutes. Choice A makes exactly that comparison.",
+      "distractors": {
+        "B": "Accurate, but it concerns buses.",
+        "C": "Accurate, but it concerns walking.",
+        "D": "Accurate, but it compares cars with bicycles, not with the metro."
+      },
+      "strategy": "Identify the two groups the claim compares, and choose the evidence about those groups.",
+      "evidence": [
+        "commuters who use the metro have shorter average travel times than those who drive"
+      ],
+      "table": {
+        "caption": "Average commute time by travel method (illustrative data)",
+        "headers": [
+          "Travel method",
+          "Average time (minutes)"
+        ],
+        "rows": [
+          [
+            "Car",
+            "34"
+          ],
+          [
+            "Bus",
+            "46"
+          ],
+          [
+            "Metro",
+            "29"
+          ],
+          [
+            "Bicycle",
+            "22"
+          ],
+          [
+            "Walking",
+            "18"
+          ]
+        ]
+      }
+    }
+  ]
+}

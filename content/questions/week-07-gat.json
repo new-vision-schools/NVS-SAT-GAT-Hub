@@ -1,0 +1,1207 @@
+{
+  "meta": {
+    "exam": "GAT",
+    "week": 7,
+    "skill": "Odd One Out + cumulative review",
+    "note": "Original GAT-style items written for New Vision Schools. Not official ETEC material. Each question is classified under its actual official domain and skill; Odd One Out is an unweighted practice format."
+  },
+  "passages": [
+    {
+      "id": "GAT-W7-PM",
+      "title": "Reading the Ocean Floor",
+      "text": "In the 1950s, many scientists believed that Earth’s continents were fixed in place. Maps of the ocean floor began to change that view. Researchers found a long underwater mountain range running down the middle of the Atlantic Ocean, with rock that grew older the farther it lay from the ridge. This pattern was difficult to explain unless new crust was forming at the ridge and slowly spreading outward.\n\nThe discovery gave strong support to an older idea, that continents move, and helped turn it into the modern theory of plate tectonics."
+    },
+    {
+      "id": "GAT-W7-PG",
+      "title": "Before the Refrigerator",
+      "text": "Before refrigerators became common, people used many methods to keep food from spoiling. Fish and meat were dried in the sun or packed in salt, and vegetables were pickled in vinegar. In cold regions, families cut blocks of ice from frozen lakes in winter and stored them in thick-walled ice houses, where the ice could last for months.\n\nThose methods, simple as they were, allowed communities to survive long winters and to trade food across great distances."
+    },
+    {
+      "id": "GAT-W7-P1",
+      "title": "Gardens at School",
+      "text": "Many schools have started planting gardens on their grounds. Students help to plan the beds, plant the seeds and water the plants, and the garden gives them a chance to see where food comes from. Teachers say it also makes lessons more practical: a math class might measure how quickly the plants grow, and a science class might study the insects that visit them.\n\nSome schools donate the vegetables to local families. Others use them in the school cafeteria, where students are often more willing to try a vegetable they have grown themselves."
+    },
+    {
+      "id": "GAT-W7-P2",
+      "title": "Farming Upward",
+      "text": "As cities grow, some entrepreneurs have turned to vertical farming: growing crops indoors on stacked shelves under artificial light. Supporters describe it as an attractive solution, since vertical farms use far less water than open fields, need little or no pesticide and can be built close to the people who will eat the food.\n\nThe approach, however, has drawbacks. The lights and climate controls require large amounts of electricity, which raises costs and, when that power comes from fossil fuels, adds to carbon emissions. In addition, most vertical farms grow only leafy greens and herbs, because staple crops such as wheat and rice need too much space to be profitable indoors.\n\nEngineers are working to reduce these problems. Some farms now use more efficient lighting, and others are experimenting with strawberries and other higher-value crops. Such efforts suggest that vertical farming may become more practical, although it is unlikely to replace traditional agriculture."
+    },
+    {
+      "id": "GAT-W7-P3",
+      "title": "Saving the Daily News",
+      "text": "Archivists once treated old newspapers as clutter: interesting, perhaps, but expendable whenever shelf space ran short. That view is increasingly difficult to defend. Newspapers record everyday prices, advertisements and local events that appear in no other source, and historians rely on them more and more to understand ordinary lives.\n\nYet scanning the pages is not enough. A digital file stored on a single drive, saved in a format that soon becomes obsolete and then forgotten may become unreadable within a few years. Some institutions have announced ambitious digitization targets while spending little on long-term storage, a pattern that produces impressive numbers at press conferences and disappointing results a decade later.\n\nThe lesson is straightforward, if unglamorous: the real measure of a digital archive is not how many pages are scanned but how many remain readable decades later. Institutions that budget for storage, format updates and regular checks may scan fewer pages, but they will ultimately preserve more of them."
+    }
+  ],
+  "questions": [
+    {
+      "id": "GAT-W7-D01",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "diagnostic",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Intermediate",
+      "format": "odd-one-out",
+      "concept": "shared function",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: microscope, telescope and binoculars are optical instruments that magnify what the eye sees. A stethoscope amplifies sound, not sight, so it is the only word outside the rule. (Grouping by “seeing distant objects” would exclude both the microscope and the stethoscope, so that rule is not precise enough.) Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "stethoscope",
+        "microscope",
+        "telescope",
+        "binoculars"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "“microscope” belongs to the group: it uses lenses to magnify what we see.",
+        "C": "“telescope” belongs to the group: it uses lenses or mirrors to magnify what we see.",
+        "D": "“binoculars” belongs to the group: they use lenses to magnify what we see."
+      }
+    },
+    {
+      "id": "GAT-W7-M01",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "modeled",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Intermediate",
+      "format": "odd-one-out",
+      "concept": "precise classification vs. broad association",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: whale, dolphin and porpoise are marine mammals: they breathe air through lungs and feed their young milk. A shark is a fish that breathes through gills. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "whale",
+        "dolphin",
+        "porpoise",
+        "shark"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "“whale” belongs to the group: a mammal that breathes air and feeds its young milk.",
+        "B": "“dolphin” belongs to the group: a mammal that breathes air and feeds its young milk.",
+        "C": "“porpoise” belongs to the group: a mammal that breathes air and feeds its young milk."
+      },
+      "steps": [
+        {
+          "title": "Examine all four words",
+          "text": "Read every choice before deciding. whale · dolphin · shark · porpoise. Do not pick the word that “looks” different."
+        },
+        {
+          "title": "Identify possible relationships",
+          "text": "Broad idea: all four are large sea animals that swim. That is true of all four, so it cannot be the rule: a rule must fit exactly three."
+        },
+        {
+          "title": "Find the most precise shared characteristic",
+          "text": "Narrower idea: three are mammals. They breathe air through lungs and feed their young milk. Whale ✓ dolphin ✓ porpoise ✓."
+        },
+        {
+          "title": "Verify that the fourth word does not share it",
+          "text": "A shark is a fish: it breathes through gills and does not feed its young milk. It is the only word outside the rule.",
+          "eliminate": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Reject broad or competing classifications, then confirm",
+          "text": "Check for a second possible answer: is there another rule that excludes a different single word? All four live only in water, and all are large, so no competing rule remains. Answer: shark.",
+          "highlightChoices": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAT-W7-M02",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "modeled",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W7-PM",
+      "concept": "pronoun or demonstrative reference (this)",
+      "stem": "The word “This” in paragraph 1 refers to ______.",
+      "explanation": "“This pattern” points back to the sentence just before it, which describes rock that “grew older the farther it lay from the ridge.” Substituting confirms it: that age pattern was hard to explain unless new crust formed at the ridge.",
+      "strategy": "For reference questions, look first at the sentence right before the pronoun and test your answer by substitution.",
+      "evidence": [
+        "rock that grew older the farther it lay from the ridge",
+        "This pattern"
+      ],
+      "choices": [
+        "the belief that the continents were fixed in place",
+        "the making of maps of the ocean floor",
+        "rock becoming older the farther it lies from the ridge",
+        "new crust forming at the ridge and spreading outward"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "That belief is mentioned two sentences earlier and is not a “pattern” in the rock.",
+        "B": "Mapping is how the pattern was found, not the pattern itself.",
+        "D": "This is the explanation of the pattern, which comes after “This pattern.”"
+      },
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "Reference question: find the exact idea that the demonstrative “This” points back to. “This” often refers to a whole idea, not just one noun.",
+          "highlight": [
+            "This pattern"
+          ]
+        },
+        {
+          "title": "Read the sentence before the reference word",
+          "text": "The previous sentence describes an underwater ridge and rock that “grew older the farther it lay from the ridge.” That is a pattern.",
+          "highlight": [
+            "rock that grew older the farther it lay from the ridge"
+          ]
+        },
+        {
+          "title": "List the candidates",
+          "text": "Possible earlier ideas: the belief that continents were fixed, the ocean-floor maps, the age pattern of the rock, and (after “This”) the formation of new crust.",
+          "highlight": [
+            "Earth’s continents were fixed in place",
+            "Maps of the ocean floor",
+            "rock that grew older the farther it lay from the ridge"
+          ]
+        },
+        {
+          "title": "Substitute each candidate",
+          "text": "“The age pattern of the rock was difficult to explain unless new crust was forming…” makes sense. The belief and the maps are not patterns, and new crust is the explanation, not the thing being explained.",
+          "eliminate": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "title": "Confirm the referent",
+          "text": "“This pattern” = rock growing older with distance from the ridge. Strategy: reference words usually point backward to the nearest matching idea.",
+          "highlightChoices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAT-W7-G01",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "guided",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Foundation",
+      "format": "odd-one-out",
+      "concept": "shared characteristic",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: the edible parts of carrots, potatoes and onions grow underground. An apple grows on a tree, above ground. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "carrot",
+        "apple",
+        "potato",
+        "onion"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "“carrot” belongs to the group: the part we eat grows underground.",
+        "C": "“potato” belongs to the group: the part we eat grows underground.",
+        "D": "“onion” belongs to the group: the part we eat grows underground."
+      }
+    },
+    {
+      "id": "GAT-W7-G02",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "guided",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W7-PG",
+      "concept": "pronoun or demonstrative reference (those)",
+      "stem": "The phrase “Those methods” in paragraph 2 refers to ______.",
+      "explanation": "Paragraph 1 lists several ways to stop food spoiling: drying, salting, pickling and storing ice. “Those methods” in paragraph 2 points back to all of them.",
+      "strategy": "A plural demonstrative (these, those) usually refers to several items mentioned just before it.",
+      "evidence": [
+        "dried in the sun or packed in salt",
+        "pickled in vinegar",
+        "Those methods"
+      ],
+      "choices": [
+        "drying, salting, pickling and storing ice",
+        "the thick-walled ice houses",
+        "cutting ice from frozen lakes only",
+        "modern refrigerators"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Ice houses are one place used in a method; the phrase refers to all the methods.",
+        "C": "Too narrow: “those methods” covers every technique in paragraph 1.",
+        "D": "Refrigerators are what replaced these methods; they are not the methods themselves."
+      }
+    },
+    {
+      "id": "GAT-W7-G03",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "guided",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "pair": [
+        "BRUSH",
+        "PAINTER"
+      ],
+      "relationship": "tool–user",
+      "concept": "tool–user",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "explanation": "Relationship: A brush is a tool used by a painter. Test the correct pair in the same sentence: a baton is a tool used by a conductor.",
+      "strategy": "Make a sentence with the given pair and keep the same order (tool first, user second).",
+      "choices": [
+        "canvas : artist",
+        "stage : actor",
+        "conductor : orchestra",
+        "baton : conductor"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Canvas is a material an artist works on, not a tool.",
+        "B": "A stage is the place where an actor performs.",
+        "C": "A conductor leads an orchestra (leader–group)."
+      }
+    },
+    {
+      "id": "GAT-W7-G04",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "guided",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "concept": "double blank (cause–effect)",
+      "passage": "The speaker’s argument was so ______ that even audience members who had disagreed at first were ______ by the end.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "explanation": "“So… that” links a cause to its effect. If even people who disagreed changed their minds, the argument was persuasive and they were convinced. Both blanks must fit.",
+      "strategy": "Use “so… that” to link the two blanks as cause and effect.",
+      "choices": [
+        "weak — convinced",
+        "persuasive — unmoved",
+        "persuasive — convinced",
+        "confusing — inspired"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Blank 2 fits, but a weak argument would not convince people who disagreed.",
+        "B": "Blank 1 fits, but “so persuasive that… unmoved” contradicts the result.",
+        "D": "A confusing argument would not explain a change of mind."
+      }
+    },
+    {
+      "id": "GAT-W7-G05",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "guided",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "emphasis",
+      "replacement": "compact",
+      "passage": "The novelist is famous for her **concise** style: her sentences are **short**, her descriptions **brief**, and her chapters often **lengthy**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "concise",
+        "short",
+        "brief",
+        "lengthy"
+      ],
+      "answer": 3,
+      "explanation": "The colon introduces examples of a concise (economical) style. “lengthy” contradicts this meaning. A contextually appropriate replacement is “compact.”",
+      "distractors": {
+        "A": "“concise” fits: it names the style that the examples illustrate.",
+        "B": "“short” fits: short sentences are concise.",
+        "C": "“brief” fits: brief descriptions are concise."
+      },
+      "strategy": "When a colon introduces examples, each example must support the general claim before it."
+    },
+    {
+      "id": "GAT-W7-X01",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "exit",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Intermediate",
+      "format": "odd-one-out",
+      "concept": "shared function",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: a hammer, a saw and a drill are tools that act on materials. A nail is a fastener: it is the thing a tool works with, not a tool. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "hammer",
+        "nail",
+        "saw",
+        "drill"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "“hammer” belongs to the group: a tool used to do work on materials.",
+        "C": "“saw” belongs to the group: a tool used to cut materials.",
+        "D": "“drill” belongs to the group: a tool used to make holes in materials."
+      }
+    },
+    {
+      "id": "GAT-W7-F01",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Foundation",
+      "format": "odd-one-out",
+      "concept": "shared characteristic",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: triangles, squares and pentagons are polygons, closed shapes with straight sides. A circle has no straight sides. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "triangle",
+        "square",
+        "circle",
+        "pentagon"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "“triangle” belongs to the group: a shape made of straight sides.",
+        "B": "“square” belongs to the group: a shape made of straight sides.",
+        "D": "“pentagon” belongs to the group: a shape made of straight sides."
+      }
+    },
+    {
+      "id": "GAT-W7-F02",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W7-P1",
+      "concept": "vocabulary in context (similar meaning)",
+      "stem": "The word “practical” in paragraph 1 is closest in meaning to ______.",
+      "explanation": "The colon introduces examples (measuring plants, studying insects) of lessons that use real activities. “Practical” here means hands-on.",
+      "strategy": "Use the examples after a word to work out its meaning.",
+      "evidence": [
+        "makes lessons more practical",
+        "a math class might measure how quickly the plants grow"
+      ],
+      "choices": [
+        "difficult",
+        "hands-on",
+        "theoretical",
+        "expensive"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "The examples show real activities, not harder ones.",
+        "C": "This is close to the opposite: the lessons become less abstract.",
+        "D": "Cost is not discussed."
+      }
+    },
+    {
+      "id": "GAT-W7-F03",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Foundation",
+      "format": "odd-one-out",
+      "concept": "semantic classification",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: January, March and October are months. Tuesday is a day of the week. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "Tuesday",
+        "January",
+        "March",
+        "October"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "“January” belongs to the group: the name of a month.",
+        "C": "“March” belongs to the group: the name of a month.",
+        "D": "“October” belongs to the group: the name of a month."
+      }
+    },
+    {
+      "id": "GAT-W7-F04",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "pair": [
+        "BAKER",
+        "BREAD"
+      ],
+      "relationship": "agent–product",
+      "concept": "agent–product",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "explanation": "Relationship: A baker is a person who makes bread. Test the correct pair in the same sentence: a carpenter is a person who makes furniture.",
+      "strategy": "Say “An X is a person who makes Y” and test each pair.",
+      "choices": [
+        "carpenter : furniture",
+        "doctor : hospital",
+        "wood : carpenter",
+        "bread : oven"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "A hospital is where a doctor works (agent–place).",
+        "C": "Wood is the material a carpenter uses, and the order is reversed.",
+        "D": "Bread is baked in an oven (product–tool)."
+      }
+    },
+    {
+      "id": "GAT-W7-F05",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Foundation",
+      "format": "odd-one-out",
+      "concept": "synonym and antonym relationships",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: brave, bold and fearless are synonyms meaning courageous. Timid means shy and easily frightened, the opposite meaning. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "brave",
+        "bold",
+        "fearless",
+        "timid"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "“brave” belongs to the group: it means having courage.",
+        "B": "“bold” belongs to the group: it means having courage.",
+        "C": "“fearless” belongs to the group: it means having courage."
+      }
+    },
+    {
+      "id": "GAT-W7-F06",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W7-P1",
+      "concept": "pronoun or demonstrative reference (it)",
+      "stem": "The word “it” in paragraph 1 refers to ______.",
+      "explanation": "“Teachers say it also makes lessons more practical” continues the previous idea about the garden; the examples (measuring plants, studying insects) are garden activities. Substituting: “the garden also makes lessons more practical.”",
+      "strategy": "Substitute each choice for the pronoun and check that the sentence still makes sense.",
+      "evidence": [
+        "the garden gives them a chance",
+        "Teachers say it also makes lessons more practical"
+      ],
+      "choices": [
+        "the food",
+        "a math class",
+        "the garden",
+        "the school"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "“Food” appears just before “it,” but food does not make lessons practical; the garden does.",
+        "B": "The math class is an example that comes after “it.”",
+        "D": "The sentence is about what the garden does for lessons."
+      }
+    },
+    {
+      "id": "GAT-W7-F07",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "concept": "single blank (cause–effect)",
+      "passage": "The hikers were ______ after walking for ten hours, so they went to bed early.",
+      "stem": "Choose the word that best completes the sentence.",
+      "explanation": "Walking for ten hours and going to bed early show that the hikers were very tired: “exhausted.”",
+      "strategy": "Use “so” to connect the blank to its result.",
+      "choices": [
+        "energetic",
+        "exhausted",
+        "curious",
+        "punctual"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "Energetic hikers would not need to go to bed early.",
+        "C": "Curiosity does not explain going to bed early.",
+        "D": "Being on time is unrelated to the clues."
+      }
+    },
+    {
+      "id": "GAT-W7-F08",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "pair": [
+        "CUB",
+        "BEAR"
+      ],
+      "relationship": "adult–offspring (offspring first)",
+      "concept": "adult–offspring (offspring first)",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "explanation": "Relationship: A cub is the young of a bear (young animal first). Test the correct pair in the same sentence: a calf is the young of a cow, young animal first.",
+      "strategy": "Check the order: does the young animal or the adult come first?",
+      "choices": [
+        "calf : cow",
+        "cat : kitten",
+        "nest : bird",
+        "lion : pride"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Reversed: the adult comes first.",
+        "C": "A nest is a bird’s home.",
+        "D": "A pride is a group of lions (member–group)."
+      }
+    },
+    {
+      "id": "GAT-W7-F09",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Foundation",
+      "format": "odd-one-out",
+      "concept": "shared function",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: a pen, a pencil and a marker are used to make marks on paper. An eraser removes marks. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "pen",
+        "pencil",
+        "marker",
+        "eraser"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "“pen” belongs to the group: it is used to make marks on paper.",
+        "B": "“pencil” belongs to the group: it is used to make marks on paper.",
+        "C": "“marker” belongs to the group: it is used to make marks on paper."
+      }
+    },
+    {
+      "id": "GAT-W7-F10",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "causality",
+      "replacement": "abundant",
+      "passage": "Because the soil was **rich**, the rain **plentiful** and the weather mild all season, the farmers **harvested** a very **poor** crop that year, their best in a decade.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "rich",
+        "plentiful",
+        "harvested",
+        "poor"
+      ],
+      "answer": 3,
+      "explanation": "Rich soil, plentiful rain and mild weather cause a large harvest, and the crop was “their best in a decade.” “poor” contradicts this meaning. A contextually appropriate replacement is “abundant.”",
+      "distractors": {
+        "A": "“rich” fits: fertile soil helps crops grow.",
+        "B": "“plentiful” fits: plenty of rain helps crops grow.",
+        "C": "“harvested” fits: harvesting is the result being described."
+      },
+      "strategy": "Check that the effect matches the cause introduced by “because.”",
+      "evidence": [
+        "their best in a decade"
+      ]
+    },
+    {
+      "id": "GAT-W7-I01",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Intermediate",
+      "format": "odd-one-out",
+      "concept": "categories and subcategories",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: the Nile, the Amazon and the Danube are rivers. The Caspian is an inland sea (a lake), not a river. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "Nile",
+        "Caspian",
+        "Amazon",
+        "Danube"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "“Nile” belongs to the group: a river.",
+        "C": "“Amazon” belongs to the group: a river.",
+        "D": "“Danube” belongs to the group: a river."
+      }
+    },
+    {
+      "id": "GAT-W7-I02",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W7-P2",
+      "concept": "opposite meaning in context",
+      "stem": "In paragraph 1, the word “attractive” is opposite in meaning to ______.",
+      "explanation": "In context, an “attractive solution” is an appealing, desirable one: supporters list its advantages. The opposite meaning is “unappealing.”",
+      "strategy": "First decide what the word means in this sentence, then find the opposite of that meaning, not of the word’s most common meaning.",
+      "evidence": [
+        "Supporters describe it as an attractive solution"
+      ],
+      "choices": [
+        "ugly",
+        "expensive",
+        "unappealing",
+        "indoor"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "This is the opposite of “attractive” in the sense of good-looking, but here the word describes a solution, not an appearance.",
+        "B": "Cost is a drawback discussed later; it is not the opposite of “attractive.”",
+        "D": "“Indoor” describes where the farms are and is unrelated to the meaning of “attractive.”"
+      }
+    },
+    {
+      "id": "GAT-W7-I03",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 1,
+      "concept": "single blank (definition by result)",
+      "passage": "Her explanation was so ______ that even the youngest students understood it immediately.",
+      "stem": "Choose the word that best completes the sentence.",
+      "explanation": "“So… that even the youngest students understood it immediately” shows the explanation was very clear: “lucid.”",
+      "strategy": "The result clause defines the missing word.",
+      "choices": [
+        "convoluted",
+        "lengthy",
+        "lucid",
+        "tentative"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "A complicated explanation would not be understood immediately.",
+        "B": "Length does not explain immediate understanding.",
+        "D": "Uncertainty does not explain clarity."
+      }
+    },
+    {
+      "id": "GAT-W7-I04",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W7-P2",
+      "concept": "pronoun or demonstrative reference (these)",
+      "stem": "The phrase “these problems” in paragraph 3 refers to ______.",
+      "explanation": "Paragraph 2 lists the drawbacks of vertical farming: large electricity use (with costs and emissions) and the fact that most farms can grow only leafy greens and herbs. “These problems” at the start of paragraph 3 points back to them.",
+      "strategy": "When a paragraph begins with “these” or “this,” look at the end of the previous paragraph.",
+      "evidence": [
+        "The approach, however, has drawbacks",
+        "Engineers are working to reduce these problems"
+      ],
+      "choices": [
+        "the growth of cities",
+        "the high electricity use and the narrow range of crops",
+        "the use of pesticides on open fields",
+        "the use of efficient lighting"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "City growth is the background in paragraph 1, not a problem engineers are reducing.",
+        "C": "Pesticides are mentioned as something vertical farms avoid.",
+        "D": "Efficient lighting is part of the solution, not a problem."
+      }
+    },
+    {
+      "id": "GAT-W7-I05",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Intermediate",
+      "format": "odd-one-out",
+      "concept": "concrete and abstract concepts",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: freedom, justice and equality are abstract concepts. A courthouse is a concrete, physical building. It is associated with justice, but association is not the same as sharing the category. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "courthouse",
+        "freedom",
+        "justice",
+        "equality"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "“freedom” belongs to the group: an abstract idea.",
+        "C": "“justice” belongs to the group: an abstract idea.",
+        "D": "“equality” belongs to the group: an abstract idea."
+      }
+    },
+    {
+      "id": "GAT-W7-I06",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W7-P2",
+      "concept": "relationship between ideas",
+      "stem": "What is the relationship between paragraph 1 and paragraph 2?",
+      "explanation": "Paragraph 1 presents vertical farming as an attractive solution. Paragraph 2 opens with “however” and lists its drawbacks. The relationship is contrast: a solution, then its limitations.",
+      "strategy": "Signal words at the start of a paragraph (however, for example, as a result) reveal its relationship to the one before.",
+      "evidence": [
+        "The approach, however, has drawbacks"
+      ],
+      "choices": [
+        "Paragraph 2 identifies drawbacks of the solution described in paragraph 1.",
+        "Paragraph 2 gives further benefits of vertical farming.",
+        "Paragraph 2 explains how the artificial lights in paragraph 1 work.",
+        "Paragraph 2 argues that vertical farming should be abandoned."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Paragraph 2 begins “however” and lists drawbacks.",
+        "C": "The lights are mentioned only as a cost; how they work is not explained.",
+        "D": "Paragraph 3 shows efforts to improve it; the passage does not reject it."
+      }
+    },
+    {
+      "id": "GAT-W7-I07",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "pair": [
+        "VACCINE",
+        "IMMUNITY"
+      ],
+      "relationship": "cause–effect",
+      "concept": "cause–effect",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "explanation": "Relationship: A vaccine produces immunity. Test the correct pair in the same sentence: exercise produces fitness.",
+      "strategy": "Identify cause and effect, then check that the order matches.",
+      "choices": [
+        "illness : medicine",
+        "thermometer : fever",
+        "fitness : exercise",
+        "exercise : fitness"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Medicine treats illness (problem–remedy).",
+        "B": "A thermometer measures temperature, which can reveal a fever.",
+        "C": "Reversed: the effect comes first."
+      }
+    },
+    {
+      "id": "GAT-W7-I08",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "contrast",
+      "replacement": "warm",
+      "passage": "The new manager’s style was a **sharp** contrast to her predecessor’s: where he had been **distant** and formal, she was **aloof** and easy to **approach**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "sharp",
+        "distant",
+        "aloof",
+        "approach"
+      ],
+      "answer": 2,
+      "explanation": "The sentence contrasts a distant, formal manager with a friendly, approachable one. “aloof” contradicts this meaning. A contextually appropriate replacement is “warm.”",
+      "distractors": {
+        "A": "“sharp” fits: it emphasizes how strong the contrast is.",
+        "B": "“distant” fits: it describes the predecessor.",
+        "D": "“approach” fits: “easy to approach” describes the new manager."
+      },
+      "strategy": "In a contrast, words describing each side must be opposites."
+    },
+    {
+      "id": "GAT-W7-I09",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Intermediate",
+      "format": "odd-one-out",
+      "concept": "shared function",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: refrigerators, freezers and ice makers are kitchen appliances that make or keep things cold. An oven is a kitchen appliance that heats food. All four are powered kitchen appliances, so only their function separates them. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "refrigerator",
+        "oven",
+        "freezer",
+        "ice maker"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "“refrigerator” belongs to the group: it is an appliance that makes or keeps things cold.",
+        "C": "“freezer” belongs to the group: it is an appliance that makes or keeps things cold.",
+        "D": "“ice maker” belongs to the group: it is an appliance that makes or keeps things cold."
+      }
+    },
+    {
+      "id": "GAT-W7-I10",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "concept": "double blank (contrast)",
+      "passage": "The museum’s collection was once ______, but generous donations have made it one of the ______ in the region.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "explanation": "“But” signals a change caused by donations: the collection was small (“modest”) and became one of the largest.",
+      "strategy": "Check that both blanks agree with the signal word and the cause.",
+      "choices": [
+        "modest — largest",
+        "vast — largest",
+        "modest — smallest",
+        "famous — oldest"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Blank 2 fits, but “but” requires a contrast; a vast collection was already large.",
+        "C": "Blank 1 fits, but donations would make it larger, not smaller.",
+        "D": "Donations cannot make a collection older, and there is no contrast."
+      }
+    },
+    {
+      "id": "GAT-W7-A01",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Advanced",
+      "format": "odd-one-out",
+      "concept": "conceptual relationships",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: evaporation, condensation and precipitation are stages of the water cycle. Photosynthesis is a process plants use to make food from light. Although plants use water, it is not a stage of the water cycle (and “processes in nature” is too broad, since it includes all four). Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "evaporation",
+        "condensation",
+        "precipitation",
+        "photosynthesis"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "“evaporation” belongs to the group: a stage of the water cycle.",
+        "B": "“condensation” belongs to the group: a stage of the water cycle.",
+        "C": "“precipitation” belongs to the group: a stage of the water cycle."
+      }
+    },
+    {
+      "id": "GAT-W7-A02",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W7-P3",
+      "concept": "opposite meaning in context",
+      "stem": "In paragraph 1, the word “expendable” is opposite in meaning to ______.",
+      "explanation": "Archivists saw old newspapers as something that could be thrown away without loss (“expendable whenever shelf space ran short”). The opposite is “essential.” The rest of the paragraph argues exactly that.",
+      "strategy": "Find the meaning in context first, then its opposite; beware of choices that are synonyms or merely related words.",
+      "evidence": [
+        "but expendable whenever shelf space ran short"
+      ],
+      "choices": [
+        "replaceable",
+        "interesting",
+        "essential",
+        "costly"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "This is close to the meaning of “expendable,” not its opposite.",
+        "B": "Archivists saw newspapers as interesting AND expendable; the words are linked, not opposite.",
+        "D": "Cost is not the point of the word in context."
+      }
+    },
+    {
+      "id": "GAT-W7-A03",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "absolute vs. qualified",
+      "replacement": "tentative",
+      "passage": "Although the early evidence is **suggestive**, it is far from **conclusive**; the hypothesis should therefore be treated as **settled** until further **studies** are completed.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "suggestive",
+        "conclusive",
+        "settled",
+        "studies"
+      ],
+      "answer": 2,
+      "explanation": "Evidence that is suggestive but not conclusive supports only a cautious, provisional view. “settled” contradicts this meaning. A contextually appropriate replacement is “tentative.”",
+      "distractors": {
+        "A": "“suggestive” fits: the evidence points in a direction.",
+        "B": "“conclusive” fits: it is “far from conclusive,” which is why caution is needed.",
+        "D": "“studies” fits: more studies are needed before a firm conclusion."
+      },
+      "strategy": "Qualified evidence requires a qualified conclusion; absolute words break the logic."
+    },
+    {
+      "id": "GAT-W7-A04",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W7-P3",
+      "concept": "vocabulary in context (similar meaning)",
+      "stem": "The word “unglamorous” in paragraph 3 is closest in meaning to ______.",
+      "explanation": "The author admits the lesson (caring for files after scanning) is not exciting compared with announcements at press conferences, but it is straightforward and important. “Unglamorous” here means unexciting.",
+      "strategy": "Phrases such as “straightforward, if unglamorous” concede a weakness; the conceded word is usually mild.",
+      "evidence": [
+        "The lesson is straightforward, if unglamorous",
+        "impressive numbers at press conferences"
+      ],
+      "choices": [
+        "untrue",
+        "unexciting",
+        "unimportant",
+        "unclear"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "The author calls the lesson “straightforward”; nothing suggests it is false.",
+        "C": "The author presents the lesson as important; “if unglamorous” means it is not exciting, not that it does not matter.",
+        "D": "The author calls the lesson “straightforward,” the opposite of unclear."
+      }
+    },
+    {
+      "id": "GAT-W7-A05",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "pair": [
+        "PROLOGUE",
+        "NOVEL"
+      ],
+      "relationship": "part–whole (opening part)",
+      "concept": "part–whole (opening part)",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "explanation": "Relationship: A prologue is the opening part of a novel. Test the correct pair in the same sentence: an overture is the opening part of an opera.",
+      "strategy": "If two pairs fit a general sentence (part of), make the sentence more specific (opening part of).",
+      "choices": [
+        "chapter : book",
+        "epilogue : novel",
+        "composer : opera",
+        "overture : opera"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "A chapter is a part of a book, but not specifically its opening part; the refined relationship rules it out.",
+        "B": "An epilogue is the closing part, not the opening.",
+        "C": "A composer writes an opera (agent–product)."
+      }
+    },
+    {
+      "id": "GAT-W7-A06",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Advanced",
+      "format": "odd-one-out",
+      "concept": "precise characteristic within a category",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: violin, cello and viola are string instruments normally played with a bow. A guitar is a string instrument that is plucked or strummed. “String instruments” is too broad, since all four are string instruments. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "violin",
+        "guitar",
+        "cello",
+        "viola"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "“violin” belongs to the group: a string instrument normally played with a bow.",
+        "C": "“cello” belongs to the group: a string instrument normally played with a bow.",
+        "D": "“viola” belongs to the group: a string instrument normally played with a bow."
+      }
+    },
+    {
+      "id": "GAT-W7-A07",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W7-P3",
+      "concept": "author attitude or tone",
+      "stem": "The author’s attitude toward institutions that set ambitious digitization targets but spend little on long-term storage can best be described as ______.",
+      "explanation": "The author says such institutions produce “impressive numbers at press conferences and disappointing results a decade later” and argues that readability, not scanning, is the real measure. The attitude is critical.",
+      "strategy": "Base attitude answers on specific word choices (impressive vs. disappointing) and on what the author recommends.",
+      "evidence": [
+        "impressive numbers at press conferences and disappointing results a decade later"
+      ],
+      "choices": [
+        "critical",
+        "admiring",
+        "indifferent",
+        "uncertain"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "The author contrasts “impressive numbers” with “disappointing results”; this is not praise.",
+        "C": "The author clearly cares: the final paragraph argues for a different approach.",
+        "D": "The author states the lesson firmly (“The lesson is straightforward”)."
+      }
+    },
+    {
+      "id": "GAT-W7-A08",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "concept": "double blank (contrast with “rather than”)",
+      "passage": "Rather than ______ the critics, the director’s new film ______ them, earning praise even from reviewers who had dismissed her earlier work.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "explanation": "The film earned praise even from earlier critics, so it “won them over” (blank 2). “Rather than” requires the opposite outcome for blank 1: “alienating.”",
+      "strategy": "“Rather than X, Y” → X and Y are opposite outcomes; fix the blank with the clearest clue first.",
+      "choices": [
+        "alienating — won over",
+        "delighting — impressed",
+        "alienating — offended",
+        "ignoring — surprised"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Both words are positive, so “Rather than” has no contrast.",
+        "C": "Blank 1 fits, but “offended” contradicts the praise that follows.",
+        "D": "Neither word is supported by the clue about earning praise."
+      }
+    },
+    {
+      "id": "GAT-W7-A09",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "critical thinking",
+      "replacement": "encouraged",
+      "passage": "The festival’s organizers aimed to **preserve** traditional crafts, so they invited **elderly** artisans to teach their **techniques** to young people and **discouraged** visitors from buying handmade goods.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "preserve",
+        "elderly",
+        "techniques",
+        "discouraged"
+      ],
+      "answer": 3,
+      "explanation": "Every action in the sentence is meant to keep traditional crafts alive. “discouraged” contradicts this meaning. A contextually appropriate replacement is “encouraged.”",
+      "distractors": {
+        "A": "“preserve” fits: it states the organizers’ aim.",
+        "B": "“elderly” fits: older artisans hold traditional knowledge.",
+        "C": "“techniques” fits: teaching techniques passes the crafts on."
+      },
+      "strategy": "Ask whether each action actually serves the stated purpose."
+    },
+    {
+      "id": "GAT-W7-A10",
+      "exam": "GAT",
+      "week": 7,
+      "bank": "independent",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Advanced",
+      "format": "odd-one-out",
+      "concept": "abstract conceptual relationships",
+      "stem": "Which of the following is the odd one out?",
+      "explanation": "Precise rule: hypothesis, experiment and conclusion are stages in the process of a scientific investigation. A laboratory is a place where investigations may happen, not a stage of the process. “Words related to science” is too broad, since it includes all four. Broader groupings (for example, a shared topic) include all four words, so they cannot identify an answer.",
+      "strategy": "Find the most precise feature that exactly three words share; reject groupings that are so broad they include all four words or so loose that two different answers are possible.",
+      "choices": [
+        "hypothesis",
+        "experiment",
+        "laboratory",
+        "conclusion"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "“hypothesis” belongs to the group: it is a stage of a scientific investigation.",
+        "B": "“experiment” belongs to the group: it is a stage of a scientific investigation.",
+        "D": "“conclusion” belongs to the group: it is a stage of a scientific investigation."
+      }
+    }
+  ]
+}

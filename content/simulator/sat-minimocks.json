@@ -1,0 +1,2005 @@
+{
+  "meta": {
+    "exam": "SAT",
+    "set": "Final SAT mini-mocks",
+    "note": "Original, unofficial Digital SAT-style practice. Not official College Board material and not adaptive."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "SAT-SIM-M1-01",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Foundation",
+      "passage": "Ibrahim was ______ about the experiment: he repeated each measurement three times before recording it and checked every calculation twice.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "explanation": "The colon explains the blank: he repeated measurements and double-checked calculations. That describes great care: meticulous.",
+      "strategy": "Use the explanation after a colon to define the missing word.",
+      "choices": [
+        "meticulous",
+        "indifferent",
+        "hasty",
+        "boastful"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Someone indifferent would not repeat measurements and check calculations.",
+        "C": "Repeating and double-checking is the opposite of hasty.",
+        "D": "Nothing in the text concerns bragging."
+      },
+      "evidence": [
+        "repeated each measurement three times",
+        "checked every calculation twice"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-02",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Intermediate",
+      "passage": "From the top of the old fortress, visitors command a view of the entire harbor and the mountains beyond.",
+      "stem": "As used in the text, what does the word “command” most nearly mean?",
+      "explanation": "To “command a view” is to have a view from a high position. The visitors have a view of the harbor.",
+      "strategy": "Test the most familiar meaning first, then reject it if the subject cannot perform that action.",
+      "choices": [
+        "order",
+        "have",
+        "lead",
+        "request"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "One cannot order a view; this is the military sense.",
+        "C": "Visitors do not lead a view.",
+        "D": "The view is simply available from the fortress."
+      },
+      "evidence": [
+        "visitors command a view of the entire harbor"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-03",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Advanced",
+      "passage": "The historian’s account of the treaty negotiations is notably ______: she presents both nations’ arguments at length, quotes their diplomats directly and avoids judging either side.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "explanation": "Presenting both sides at length and avoiding judgment describes a fair, balanced account: evenhanded.",
+      "strategy": "Choose the word that matches every detail, not just one.",
+      "choices": [
+        "partisan",
+        "evenhanded",
+        "cursory",
+        "speculative"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "Partisan means favoring one side, the opposite of avoiding judgment.",
+        "C": "Presenting arguments “at length” is not cursory.",
+        "D": "Quoting diplomats directly is evidence-based, not speculative."
+      },
+      "evidence": [
+        "presents both nations’ arguments at length",
+        "avoids judging either side"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-04",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "For centuries, sailors used the positions of the stars to navigate. __But stars cannot be seen on cloudy nights, and determining a ship’s east–west position from the stars alone was extremely difficult.__ These limitations pushed eighteenth-century inventors to develop instruments, such as the marine chronometer, that allowed sailors to calculate their longitude more reliably.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "explanation": "The underlined sentence lists limitations of star navigation; the next sentence says “These limitations pushed… inventors” to create new instruments. Its function is to set up that motivation.",
+      "strategy": "Separate what the sentence says from what it does in the whole text.",
+      "choices": [
+        "It describes the techniques sailors used to read the stars.",
+        "It explains how the marine chronometer works.",
+        "It argues that sailors should no longer use the stars.",
+        "It identifies drawbacks of a method that motivated the development of new instruments."
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "The underlined sentence names problems, not techniques.",
+        "B": "The chronometer appears in the next sentence and is not explained.",
+        "C": "No such argument is made."
+      },
+      "evidence": [
+        "These limitations pushed eighteenth-century inventors"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-05",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "The new lighthouse keeper arrived in October, determined to modernize everything. He replaced the brass lamps with electric ones, packed the old logbooks into boxes and threw out the cracked telescope that had hung by the door for sixty years. By February, alone through the long storms, he had begun reading the old logbooks at night, and in March he wrote to the harbor office asking whether anyone knew where the telescope had gone.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "explanation": "First the keeper discards old objects (dismissal of the past); later he reads the logbooks and tries to recover the telescope (attachment).",
+      "strategy": "Label each part of a narrative by its function, then match the order.",
+      "passageTitle": "The following text is from an original short story.",
+      "choices": [
+        "It describes a character’s initial dismissal of the past and then shows his growing attachment to it.",
+        "It describes a storm and then explains how it damaged the lighthouse.",
+        "It contrasts the methods of two different lighthouse keepers.",
+        "It narrates how a lighthouse was modernized and then praised by the harbor office."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "The storms are background; no damage is described.",
+        "C": "Only one keeper appears.",
+        "D": "The office is asked a question; it gives no praise."
+      },
+      "evidence": [
+        "determined to modernize everything",
+        "had begun reading the old logbooks at night",
+        "asking whether anyone knew where the telescope had gone"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-06",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Intermediate",
+      "passage": "Text 1: Several cities have converted unused elevated railway lines into public parks. Supporters argue that these parks raise nearby property values and benefit the whole surrounding community.\n\nText 2: Rising property values near new elevated parks have pushed up rents, and some longtime residents and small shops have been forced to move away. A park that raises property values can also push out the people it was meant to serve.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to the supporters’ argument in Text 1?",
+      "explanation": "Text 2 accepts the rise in property values but argues it can displace residents, challenging the claim that the parks benefit the whole community.",
+      "strategy": "Find the exact claim in Text 1 that Text 2 addresses.",
+      "choices": [
+        "By noting that higher property values may harm some existing residents rather than benefiting the whole community",
+        "By denying that property values rise near the parks",
+        "By arguing that elevated parks should be built only in wealthy areas",
+        "By agreeing that the parks benefit every nearby resident"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Text 2 accepts that values rise.",
+        "C": "Text 2 makes no such proposal.",
+        "D": "Text 2 describes residents being forced to move."
+      },
+      "evidence": [
+        "benefit the whole surrounding community",
+        "push out the people it was meant to serve"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-07",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Information and Ideas",
+      "skill": "Central Ideas and Details",
+      "difficulty": "Foundation",
+      "passage": "Polar bears hunt seals mainly from sea ice, waiting at breathing holes or along the ice edge. As Arctic temperatures rise, sea ice in many regions forms later in autumn and melts earlier in spring, leaving bears less time to hunt. Scientists have observed that in some areas bears now spend longer periods on land, where food is scarce, and are thinner on average than bears were several decades ago.",
+      "stem": "Which choice best states the main idea of the text?",
+      "explanation": "The text explains that bears hunt from ice, that ice seasons are shorter, and that bears spend more time on land and are thinner. The main idea connects all three.",
+      "strategy": "The main idea must cover every sentence, not just one detail.",
+      "choices": [
+        "Polar bears prefer hunting on land to hunting on ice.",
+        "Seals are becoming more common in the Arctic.",
+        "Scientists have developed new ways to weigh polar bears.",
+        "Shrinking sea ice is reducing the time polar bears have to hunt, with effects on their condition."
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "The text says food on land is scarce.",
+        "B": "Seal numbers are not discussed.",
+        "C": "Measurement methods are not discussed."
+      },
+      "evidence": [
+        "leaving bears less time to hunt",
+        "are thinner on average"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-08",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "A biologist hypothesizes that songbirds in cities sing at a higher pitch than songbirds of the same species in rural areas because higher-pitched songs are easier to hear over the low-frequency rumble of traffic.",
+      "stem": "Which finding, if true, would most directly support the biologist’s hypothesis?",
+      "explanation": "The hypothesis links higher pitch to traffic noise. A finding that pitch is higher where traffic is heavier, within one city, directly supports that link.",
+      "strategy": "The best support tests both parts of the hypothesis: the behavior and its proposed cause.",
+      "choices": [
+        "Within the same city, birds living near busy roads sing at a higher pitch than birds of the same species in quiet parks.",
+        "Urban songbirds sing more often in the morning than rural songbirds do.",
+        "Rural songbirds defend larger territories than urban songbirds do.",
+        "Traffic noise in cities is loudest in the middle of the day."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Timing of song does not test pitch or traffic noise.",
+        "C": "Territory size is unrelated to the hypothesis.",
+        "D": "This describes noise, not the birds’ songs."
+      },
+      "evidence": [
+        "because higher-pitched songs are easier to hear over the low-frequency rumble of traffic"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-09",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "After four towns introduced water-saving programs, a researcher compared average daily water use per person in 2020 and 2024. She noted that use fell in three of the four towns, with the largest decrease in ______",
+      "stem": "Which choice most effectively uses data from the table to complete the statement?",
+      "explanation": "Decreases: Alder 180→160 = 20 liters; Cedar 210→170 = 40 liters; Dune 140→138 = 2 liters; Birch rose by 5. The largest decrease is Cedar’s 40 liters.",
+      "strategy": "Calculate every change the claim refers to before choosing; the largest value is not always the largest change.",
+      "table": {
+        "caption": "Average Daily Water Use per Person (liters), Fictional Towns",
+        "headers": [
+          "Town",
+          "2020",
+          "2024"
+        ],
+        "rows": [
+          [
+            "Alder",
+            "180",
+            "160"
+          ],
+          [
+            "Birch",
+            "150",
+            "155"
+          ],
+          [
+            "Cedar",
+            "210",
+            "170"
+          ],
+          [
+            "Dune",
+            "140",
+            "138"
+          ]
+        ]
+      },
+      "passageTitle": "The data in this text are fictional and are provided for practice.",
+      "choices": [
+        "Alder, where use fell from 180 to 160 liters.",
+        "Birch, where use rose from 150 to 155 liters.",
+        "Dune, where use fell from 140 to 138 liters.",
+        "Cedar, where use fell from 210 to 170 liters."
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Alder’s decrease was 20 liters, half of Cedar’s 40.",
+        "B": "Birch’s use rose, so it was not a decrease.",
+        "C": "Dune’s decrease was only 2 liters."
+      },
+      "evidence": []
+    },
+    {
+      "id": "SAT-SIM-M1-10",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Intermediate",
+      "passage": "Archaeologists studying an ancient settlement found that its oldest houses each contained a pit for storing grain, while houses built about two centuries later had none. During the same period, a large building with many storage rooms was constructed at the center of the settlement. These findings suggest that ______",
+      "stem": "Which choice most logically completes the text?",
+      "explanation": "Household storage pits disappeared at the same time a central building with storage rooms appeared. The logical inference is a shift in where grain was stored.",
+      "strategy": "Connect changes that happen at the same time, and keep the conclusion modest (may have).",
+      "passageTitle": "The settlement described in this text is fictional.",
+      "choices": [
+        "residents stopped growing grain during those two centuries.",
+        "the newer houses were built by a different group of people.",
+        "grain storage may have shifted from individual households to a shared central building.",
+        "the central building was used as a royal palace."
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Storage moved; nothing suggests grain production stopped.",
+        "B": "The text offers no evidence about who built them.",
+        "D": "The text describes storage rooms, not a palace."
+      },
+      "evidence": [
+        "houses built about two centuries later had none",
+        "a large building with many storage rooms"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-11",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Advanced",
+      "passage": "A literary scholar observes that a poet’s early works refer constantly to her childhood village by name. Her later works, written after she moved to the capital, rarely name the village but frequently describe rivers, olive groves and low stone walls, all features of the village’s landscape. The scholar concludes that the village ______",
+      "stem": "Which choice most logically completes the text?",
+      "explanation": "The village stops being named but its landscape keeps appearing. The scholar’s logical conclusion is that the village still influenced the later poems.",
+      "strategy": "Look for evidence that seems to point two ways (fewer names, same landscape) and find the conclusion that explains both.",
+      "choices": [
+        "disappeared from the poet’s imagination after she moved.",
+        "inspired the poet to move to the capital.",
+        "continued to shape the poet’s later work even though she seldom named it.",
+        "mattered more to the poet than the capital in every respect."
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Its landscape still appears in the later works.",
+        "B": "No reason for the move is given.",
+        "D": "An extreme claim the evidence cannot support."
+      },
+      "evidence": [
+        "rarely name the village but frequently describe rivers, olive groves and low stone walls"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-12",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "passage": "The museum’s oldest painting was restored last ______ visitors can now see colors that had been hidden for centuries.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "“The museum’s oldest painting was restored last year” and “visitors can now see colors…” are independent clauses; join them with a comma before “and.”",
+      "strategy": "Comma + coordinating conjunction joins two independent clauses.",
+      "format": "conventions",
+      "concept": "comma with coordinating conjunction",
+      "choices": [
+        "year and,",
+        "year, and",
+        "year,",
+        "year and"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "The comma belongs before “and,” not after it.",
+        "C": "A comma alone between two independent clauses creates a comma splice.",
+        "D": "Two independent clauses joined by “and” need a comma before the conjunction."
+      },
+      "evidence": [
+        "The museum’s oldest painting was restored last"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-13",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "passage": "Marine iguanas, found only in the Galápagos ______ the only lizards in the world known to forage in the sea.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "“Found only in the Galápagos Islands” interrupts the subject “Marine iguanas” and its verb “are.” It opened with a comma, so it must close with a comma.",
+      "strategy": "Close interruptions the way they open.",
+      "format": "conventions",
+      "concept": "matching commas around a nonessential element",
+      "choices": [
+        "Islands are",
+        "Islands; are",
+        "Islands—are",
+        "Islands, are"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "The nonessential phrase opened with a comma after “iguanas” and must close with one.",
+        "B": "A semicolon separates the subject from its verb.",
+        "C": "A phrase opened with a comma cannot close with a dash."
+      },
+      "evidence": [
+        "Marine iguanas",
+        "the only lizards in the world known to forage in the sea"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-14",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "passage": "The architect’s proposal, which the city council had rejected ______ finally approved after she reduced the building’s height by four floors.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "Subject: “The architect’s proposal.” The “which” clause between commas is nonessential. Close it with a comma before the verb “was approved.”",
+      "strategy": "After a long nonessential clause, return to the subject and close the pair.",
+      "format": "conventions",
+      "concept": "matching commas around a nonessential clause",
+      "choices": [
+        "twice was",
+        "twice; was",
+        "twice—was",
+        "twice, was"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "The “which” clause opened with a comma and must close with one before the verb.",
+        "B": "A semicolon cannot separate the subject from its verb.",
+        "C": "A clause opened with a comma cannot close with a dash."
+      },
+      "evidence": [
+        "The architect’s proposal",
+        "finally approved after she reduced the building’s height"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-15",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "passage": "The number of students who participate in the school’s robotics club ______ doubled since the club began competing internationally.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "The subject is “The number” (singular), not “students.” With “since,” the present perfect “has doubled” is correct.",
+      "strategy": "The number of → singular; a number of → plural.",
+      "format": "conventions",
+      "concept": "subject–verb agreement (the number of)",
+      "choices": [
+        "have",
+        "are",
+        "has",
+        "were"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "“The number” is singular.",
+        "B": "Plural, and “are doubled” is the wrong verb form.",
+        "D": "Plural, and the past tense does not fit “since.”"
+      },
+      "evidence": [
+        "The number of students"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-16",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "passage": "The scientists published ______ findings in an online journal so that other researchers could repeat the experiment.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "The findings belong to the scientists (plural): “their.”",
+      "strategy": "Match the possessive pronoun to its antecedent.",
+      "format": "conventions",
+      "concept": "pronoun–antecedent agreement",
+      "choices": [
+        "its",
+        "their",
+        "there",
+        "they’re"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "“Scientists” is plural.",
+        "C": "“There” is a place word, not a possessive.",
+        "D": "“They’re” means “they are.”"
+      },
+      "evidence": [
+        "The scientists"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-17",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "explanation": "“Scale” requires a measure of size; only the first choice includes the 50 million trees.",
+      "strategy": "Translate the goal into the note it requires (scale → a number).",
+      "format": "research-notes",
+      "notes": [
+        "Wangari Maathai was a Kenyan environmental activist.",
+        "In 1977, she founded the Green Belt Movement.",
+        "The movement has planted more than 50 million trees in Kenya.",
+        "In 2004, she became the first African woman to receive the Nobel Peace Prize."
+      ],
+      "goal": "The student wants to emphasize the scale of the Green Belt Movement’s work.",
+      "choices": [
+        "Founded by Wangari Maathai in 1977, the Green Belt Movement has planted more than 50 million trees in Kenya.",
+        "Wangari Maathai, a Kenyan environmental activist, founded the Green Belt Movement in 1977.",
+        "In 2004, Wangari Maathai became the first African woman to receive the Nobel Peace Prize.",
+        "The Green Belt Movement was founded by an environmental activist."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "States who founded it but not the scale of its work.",
+        "C": "About an honor, not the movement’s scale.",
+        "D": "Gives no information about scale."
+      },
+      "evidence": [
+        "emphasize the scale",
+        "more than 50 million trees"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-18",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "explanation": "An explanation needs the reason: lenses sag because they are supported at the edge, while mirrors can be supported from behind.",
+      "strategy": "“Explain why” goals need a cause, not just the fact being explained.",
+      "format": "research-notes",
+      "notes": [
+        "Refracting telescopes use lenses to gather light; reflecting telescopes use mirrors.",
+        "A lens can be supported only around its edge, so very large lenses sag under their own weight.",
+        "A mirror can be supported across its entire back.",
+        "All of the largest optical telescopes in use today are reflecting telescopes."
+      ],
+      "goal": "The student wants to explain why the largest optical telescopes use mirrors rather than lenses.",
+      "choices": [
+        "Refracting telescopes use lenses, while reflecting telescopes use mirrors.",
+        "All of the largest optical telescopes in use today are reflecting telescopes.",
+        "Because mirrors, unlike lenses, can be supported across their entire back, they avoid the sagging that limits very large lenses.",
+        "A lens can be supported only around its edge."
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Describes the difference but gives no reason.",
+        "B": "States the fact to be explained without explaining it.",
+        "D": "Gives part of the reason but never mentions mirrors."
+      },
+      "evidence": [
+        "explain why",
+        "very large lenses sag under their own weight",
+        "supported across its entire back"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-19",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Foundation",
+      "passage": "The town’s first public library opened in 1890 with only two hundred books. ______ its collection had grown to more than ten thousand volumes.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "explanation": "The sentences describe the library at two points in time: sequence.",
+      "strategy": "Time markers signal sequence; check that the relationship is chronological.",
+      "choices": [
+        "For example,",
+        "In contrast,",
+        "By 1920,",
+        "Similarly,"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "The second sentence is not an example of the first.",
+        "B": "Growth over time is not a contrast here.",
+        "D": "The sentences are not parallel cases."
+      },
+      "evidence": [
+        "opened in 1890 with only two hundred books"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M1-20",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-1",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Intermediate",
+      "passage": "Some deep-sea fish produce their own light to attract prey. ______ the anglerfish dangles a glowing lure in front of its mouth to draw smaller fish within reach.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "explanation": "The anglerfish is a specific example of deep-sea fish that produce light to attract prey: exemplification.",
+      "strategy": "General claim → specific case = example transition.",
+      "choices": [
+        "However,",
+        "For instance,",
+        "As a result,",
+        "Likewise,"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "There is no contrast: the anglerfish illustrates the claim.",
+        "C": "The anglerfish’s lure is not a result of other fish producing light.",
+        "D": "The anglerfish is one of the fish described, not a separate parallel case."
+      },
+      "evidence": [
+        "produce their own light to attract prey"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-01",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Foundation",
+      "passage": "The children’s museum is designed to be ______: visitors are encouraged to touch the exhibits, build models and operate small machines.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "explanation": "Touching, building and operating describe hands-on participation: interactive.",
+      "strategy": "Let the examples after the colon define the word.",
+      "choices": [
+        "interactive",
+        "silent",
+        "outdated",
+        "exclusive"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Building models and operating machines are hands-on, not quiet, activities.",
+        "C": "Nothing suggests the museum is old-fashioned.",
+        "D": "Visitors are encouraged to take part, not kept out."
+      },
+      "evidence": [
+        "encouraged to touch the exhibits, build models and operate small machines"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-02",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Intermediate",
+      "passage": "Because the scientist’s initial findings were ______, she repeated the experiment with a much larger sample before announcing any conclusions.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "explanation": "She repeated the work before announcing conclusions, so the first findings were early and provisional: preliminary.",
+      "strategy": "Use the action the person takes as evidence of what the blank means.",
+      "choices": [
+        "conclusive",
+        "fabricated",
+        "celebrated",
+        "preliminary"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "If the findings were conclusive, she would not need to repeat the experiment first.",
+        "B": "Nothing suggests dishonesty.",
+        "C": "She has not yet announced them."
+      },
+      "evidence": [
+        "repeated the experiment with a much larger sample before announcing any conclusions"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-03",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Advanced",
+      "passage": "The author tempers her praise for the new transit policy by noting that its benefits have so far reached only a few neighborhoods.",
+      "stem": "As used in the text, what does the word “tempers” most nearly mean?",
+      "explanation": "Noting a limitation softens the praise: to temper praise is to moderate it.",
+      "strategy": "Use what follows (“by noting…”) to see whether the word intensifies or softens.",
+      "choices": [
+        "angers",
+        "moderates",
+        "strengthens",
+        "mixes"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "“Temper” can mean anger, but praise cannot be angered.",
+        "C": "Noting limited benefits weakens, not strengthens, the praise.",
+        "D": "This is the cooking sense of tempering, which does not fit."
+      },
+      "evidence": [
+        "by noting that its benefits have so far reached only a few neighborhoods"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-04",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "The old town of Ghadames, in western Libya, is known for its covered alleyways and whitewashed walls, which keep the streets shaded and cool in the desert heat. Traditionally, the town’s rooftops formed a separate network of walkways used by women, linking houses above the streets.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "explanation": "Both sentences describe how the town is built: shaded alleyways for the heat and rooftop paths connected to local customs.",
+      "strategy": "A purpose answer must account for every sentence.",
+      "choices": [
+        "To argue that other desert towns should copy Ghadames",
+        "To explain the political history of Libya",
+        "To describe features of a town’s design that suit its climate and customs",
+        "To compare Ghadames with modern cities"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "No argument is made.",
+        "B": "Politics is not mentioned.",
+        "D": "No comparison is made."
+      },
+      "evidence": [
+        "keep the streets shaded and cool",
+        "rooftops formed a separate network of walkways"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-05",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "Many people believe that the Great Wall of China can be seen with the naked eye from the Moon. __In fact, astronauts have reported that the wall is very difficult to see even from low Earth orbit, because it is narrow and similar in color to the surrounding land.__ The belief persists largely because it is repeated in books and classrooms.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "explanation": "“In fact” introduces evidence that contradicts the popular belief.",
+      "strategy": "Signal words such as “in fact” often mark a correction.",
+      "choices": [
+        "It corrects the common belief described in the first sentence.",
+        "It explains why the Great Wall was built.",
+        "It describes how astronauts train for missions.",
+        "It explains why the belief continues to spread."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "The wall’s purpose is not discussed.",
+        "C": "Training is not discussed.",
+        "D": "That is the function of the last sentence."
+      },
+      "evidence": [
+        "Many people believe",
+        "In fact"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-06",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Advanced",
+      "passage": "Text 1: Four-day school weeks save districts money on transportation, heating and cleaning, and many teachers welcome the longer weekend.\n\nText 2: Analyses of districts that adopted four-day weeks have generally found the savings to be modest, often a small percentage of a district’s budget. Several studies have also reported small declines in student achievement after the switch.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim presented in Text 1?",
+      "explanation": "Text 1 presents savings as a benefit. Text 2 says the savings are small and adds evidence of possible academic costs.",
+      "strategy": "Look for both a qualification (modest) and a new consideration (achievement).",
+      "passageTitle": "The research described in these texts is presented for practice and is summarized in general terms.",
+      "choices": [
+        "By suggesting that the financial benefits may be modest and should be weighed against possible effects on learning",
+        "By agreeing that four-day weeks save districts large sums",
+        "By arguing that teachers dislike the four-day schedule",
+        "By claiming that four-day weeks always improve achievement"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Text 2 calls the savings modest.",
+        "C": "Teachers’ views are not discussed in Text 2.",
+        "D": "Text 2 reports small declines."
+      },
+      "evidence": [
+        "save districts money",
+        "savings to be modest",
+        "small declines in student achievement"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-07",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Information and Ideas",
+      "skill": "Central Ideas and Details",
+      "difficulty": "Intermediate",
+      "passage": "For years, Samir had driven past the abandoned cinema on his way to work without a second glance. Then one morning he noticed that someone had swept its steps and placed a pot of geraniums beside the door. The next day there were two pots. By the end of the week, a hand-painted sign in the window read Opening Soon, and Samir found himself leaving home ten minutes early so that he could drive past slowly.",
+      "stem": "Which choice best states the main idea of the text?",
+      "explanation": "From ignoring the cinema to leaving early to see it, Samir is drawn in by small, growing changes.",
+      "strategy": "In fiction, the main idea often traces a change in a character.",
+      "passageTitle": "The following text is from an original short story.",
+      "choices": [
+        "Samir decides to reopen the cinema himself.",
+        "Samir is annoyed by the changes to his route.",
+        "A series of small changes to a neglected building gradually captures a character’s attention and curiosity.",
+        "The cinema has been popular with residents for years."
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Someone else is making the changes.",
+        "B": "He chooses to leave early to look; he is curious, not annoyed.",
+        "D": "It was abandoned."
+      },
+      "evidence": [
+        "without a second glance",
+        "leaving home ten minutes early so that he could drive past slowly"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-08",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "“Late Orchard” is a poem written for this practice set. In the poem, the speaker suggests that time passes faster than she can appreciate it.",
+      "stem": "Which quotation from “Late Orchard” most effectively illustrates the claim?",
+      "explanation": "The claim is that time passes faster than the speaker can appreciate it. “The summer slips away before I’ve named it” shows exactly that.",
+      "strategy": "Restate the claim, then find the quotation that expresses the same idea, not just the same topic.",
+      "choices": [
+        "“The orchard keeps its patient count of rings,”",
+        "“The swallows trace the river’s easy bends,”",
+        "“And still the summer slips away before I’ve named it,”",
+        "“The stones along the path are warm and still,”"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "This describes slow, patient time, not time passing too quickly.",
+        "B": "A description of birds, unrelated to time.",
+        "D": "A still image, unrelated to time passing quickly."
+      },
+      "evidence": []
+    },
+    {
+      "id": "SAT-SIM-M2-09",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "In a survey of 400 commuters in a city, residents reported their main way of traveling to work in 2015 and 2025. A city planner claims that the increase in cycling over this period was greater than the combined increase in bus travel and walking.",
+      "stem": "Which choice most effectively uses data from the table to support the planner’s claim?",
+      "explanation": "Cycling: 6 → 15 = +9 points. Bus: 20 → 24 = +4. Walking: 12 → 13 = +1. Bus + walking = +5, which is less than +9.",
+      "strategy": "When a claim combines categories, compute the combined change.",
+      "table": {
+        "caption": "Main Mode of Travel to Work (% of surveyed commuters), Fictional City",
+        "headers": [
+          "Mode",
+          "2015",
+          "2025"
+        ],
+        "rows": [
+          [
+            "Car",
+            "62",
+            "48"
+          ],
+          [
+            "Bus",
+            "20",
+            "24"
+          ],
+          [
+            "Bicycle",
+            "6",
+            "15"
+          ],
+          [
+            "Walking",
+            "12",
+            "13"
+          ]
+        ]
+      },
+      "passageTitle": "The data in this text are fictional and are provided for practice.",
+      "choices": [
+        "Car travel fell from 62 percent to 48 percent.",
+        "Cycling rose by 9 percentage points, while bus travel and walking together rose by 5 percentage points.",
+        "Cycling rose from 6 percent to 15 percent, while bus travel rose from 20 percent to 24 percent.",
+        "In 2025, more commuters walked (13 percent) than cycled (15 percent)."
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "True, but it does not compare cycling with bus travel and walking.",
+        "C": "Omits walking, so it does not address the combined increase.",
+        "D": "Inaccurate: 13 percent is less than 15 percent."
+      },
+      "evidence": []
+    },
+    {
+      "id": "SAT-SIM-M2-10",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Intermediate",
+      "passage": "When a bakery chain reduced the size of its loaves by 5 percent without changing the price, sales stayed almost the same. When it later reduced the size again, this time by 20 percent, sales fell sharply, even though the price was still unchanged. This pattern suggests that customers ______",
+      "stem": "Which choice most logically completes the text?",
+      "explanation": "A small cut barely affected sales; a large cut caused a sharp drop. The difference suggests customers responded once the change was noticeable.",
+      "strategy": "Compare the two situations and identify what differs.",
+      "passageTitle": "The business described in this text is fictional.",
+      "choices": [
+        "prefer smaller loaves to larger ones.",
+        "did not notice either reduction.",
+        "were reacting to an increase in price.",
+        "may accept a small reduction but react strongly once a change becomes easy to notice."
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Sales fell after the larger reduction.",
+        "B": "The sharp fall suggests they noticed the second one.",
+        "C": "The price never changed."
+      },
+      "evidence": [
+        "by 5 percent",
+        "by 20 percent, sales fell sharply"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-11",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Intermediate",
+      "passage": "Rock paintings in the Sahara, made several thousand years ago, show herds of cattle, giraffes and even people swimming. Ancient lake sediments from the same region contain pollen from grasses and trees. Together, this evidence suggests that ______",
+      "stem": "Which choice most logically completes the text?",
+      "explanation": "Cattle, giraffes, swimmers, lakes, grass and tree pollen all point to a much wetter past environment.",
+      "strategy": "Find the conclusion that explains all the pieces of evidence together.",
+      "choices": [
+        "giraffes once lived only in the Sahara.",
+        "the region once had a wetter climate that supported grasslands and open water.",
+        "rock painting was invented in the Sahara.",
+        "the Sahara will soon become green again."
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "The evidence does not compare the Sahara with other regions.",
+        "C": "Nothing concerns where painting began.",
+        "D": "The evidence is about the past, not the future."
+      },
+      "evidence": [
+        "people swimming",
+        "pollen from grasses and trees"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-12",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "passage": "Some of the oldest known maps were carved into clay tablets in ancient ______ tablet shows the world as a flat disk surrounded by water.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "Both clauses are independent; a semicolon joins them.",
+      "strategy": "Semicolon = period strength: complete sentence on each side.",
+      "format": "conventions",
+      "concept": "semicolon between independent clauses",
+      "choices": [
+        "Mesopotamia, one",
+        "Mesopotamia one",
+        "Mesopotamia; one",
+        "Mesopotamia; and one"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Comma splice.",
+        "B": "Run-on sentence.",
+        "D": "A semicolon followed by “and” is incorrect here."
+      },
+      "evidence": [
+        "Some of the oldest known maps were carved into clay tablets"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-13",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "passage": "______ must sign in at the front office before going to class.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "The clause identifies which students must sign in, so it is essential and takes no commas.",
+      "strategy": "Essential clauses narrow down who; they take no commas.",
+      "format": "conventions",
+      "concept": "essential relative clause",
+      "choices": [
+        "Students, who arrive after 8:00 a.m.,",
+        "Students who arrive after 8:00 a.m.,",
+        "Students who arrive after 8:00 a.m.",
+        "Students, who arrive after 8:00 a.m."
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Commas would make the clause nonessential, implying that all students must sign in.",
+        "B": "A comma separates the subject from its verb.",
+        "D": "An unclosed comma splits the subject from its verb."
+      },
+      "evidence": [
+        "must sign in at the front office"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-14",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Intermediate",
+      "passage": "The bridge’s designers, inspired by traditional rope bridges in the Andes, ______ a structure that sways slightly in strong winds rather than resisting them rigidly.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "The subject “The bridge’s designers” needs a finite verb: “created.”",
+      "strategy": "Every sentence needs a finite main verb.",
+      "format": "conventions",
+      "concept": "finite verb",
+      "choices": [
+        "creating",
+        "created",
+        "to create",
+        "having created"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "An -ing form cannot be the main verb.",
+        "C": "An infinitive cannot be the main verb.",
+        "D": "A participle leaves the sentence without a main verb."
+      },
+      "evidence": [
+        "The bridge’s designers"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-15",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "passage": "The coastline of Norway, with its thousands of deep fjords and islands, is many times longer than ______",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "The comparison is between two coastlines: “that of a country” means “the coastline of a country.” The pronoun must be singular because it replaces “coastline.”",
+      "strategy": "Compare like with like: coastline with coastline, singular with singular.",
+      "format": "conventions",
+      "concept": "logical comparison",
+      "choices": [
+        "a country of similar size with a straight, smooth shore.",
+        "those of a country of similar size with a straight, smooth shore.",
+        "this of a country of similar size with a straight, smooth shore.",
+        "that of a country of similar size with a straight, smooth shore."
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "This compares a coastline with a country.",
+        "B": "“Those” is plural, but it replaces the singular “coastline,” and a country with one straight shore has one coastline.",
+        "C": "“This of” is not standard; a pronoun that stands for a noun in a comparison is “that of.”"
+      },
+      "evidence": [
+        "The coastline of Norway"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-16",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "passage": "Each of the volunteers ______ a bright yellow vest during yesterday’s beach cleanup.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "“Each” is singular and “yesterday” sets the past tense: “wore.”",
+      "strategy": "Each → singular; time words → tense.",
+      "format": "conventions",
+      "concept": "subject–verb agreement and tense",
+      "choices": [
+        "wear",
+        "were wearing",
+        "have worn",
+        "wore"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Present tense does not fit “yesterday,” and “each” is singular.",
+        "B": "“Each” is singular.",
+        "C": "Plural and the wrong tense."
+      },
+      "evidence": [
+        "Each of the volunteers"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-17",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "explanation": "The goal needs both an achievement and the obstacle; only the first choice combines them with “Although.”",
+      "strategy": "Goals with “despite” need a contrast between two notes.",
+      "format": "research-notes",
+      "notes": [
+        "Mary Anning (1799–1847) was a British fossil collector.",
+        "As a girl of about twelve, she helped uncover the first ichthyosaur skeleton to be correctly identified.",
+        "In 1823, she discovered the first complete plesiosaur skeleton.",
+        "As a woman, she was not allowed to join the Geological Society of London."
+      ],
+      "goal": "The student wants to emphasize an obstacle Anning faced despite her achievements.",
+      "choices": [
+        "Although Mary Anning discovered the first complete plesiosaur skeleton, she was not allowed to join the Geological Society of London.",
+        "Mary Anning was a British fossil collector who lived from 1799 to 1847.",
+        "In 1823, Mary Anning discovered the first complete plesiosaur skeleton.",
+        "Mary Anning helped uncover the first correctly identified ichthyosaur skeleton."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Background only; no obstacle.",
+        "C": "An achievement without the obstacle.",
+        "D": "An achievement without the obstacle."
+      },
+      "evidence": [
+        "an obstacle",
+        "not allowed to join the Geological Society of London"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-18",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "explanation": "The goal has two parts: the overall result (58 percent) and a group that differed (over 65: 39 percent).",
+      "strategy": "Check every number and quantity word (most, all) against the notes.",
+      "format": "research-notes",
+      "notes": [
+        "A city surveyed 500 residents about a proposed tram line.",
+        "Overall, 58 percent supported the tram.",
+        "Support was highest among residents under 30 (71 percent).",
+        "Support was lowest among residents over 65 (39 percent).",
+        "Residents over 65 most often named construction noise as their main concern."
+      ],
+      "goal": "The student wants to present the overall result while noting a group whose views differed.",
+      "passageTitle": "The people, places and data in these notes are fictional.",
+      "choices": [
+        "Support for the tram was highest among residents under 30, at 71 percent.",
+        "Most residents over 65 opposed the tram because of construction noise.",
+        "The city surveyed 500 residents about a proposed tram line.",
+        "Although 58 percent of surveyed residents supported the tram, only 39 percent of those over 65 did."
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Gives one group but not the overall result.",
+        "B": "Overstates the notes: 39 percent support does not show that most opposed, and noise was their most common concern, not everyone’s reason.",
+        "C": "Gives no result."
+      },
+      "evidence": [
+        "overall result",
+        "39 percent"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-19",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Foundation",
+      "passage": "Every January, the lake freezes so thickly that it can support the weight of a car. ______ residents use it as a winter shortcut between the two villages on its shores.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "explanation": "Thick ice (cause) allows residents to cross the lake (effect).",
+      "strategy": "Cause → effect = result transition.",
+      "choices": [
+        "In contrast,",
+        "As a result,",
+        "For example,",
+        "Similarly,"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "There is no contrast; the shortcut depends on the thick ice.",
+        "C": "The shortcut is a consequence, not an example of freezing.",
+        "D": "The two sentences are not parallel cases."
+      },
+      "evidence": [
+        "freezes so thickly that it can support the weight of a car"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M2-20",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-2",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Intermediate",
+      "passage": "Early bicycles had a very large front wheel and a small rear wheel, which made them fast but difficult to mount and dangerous to ride. ______ by the 1890s, the “safety bicycle,” with two wheels of equal size and a chain drive, had replaced them in most countries.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "explanation": "The danger of early bicycles explains why safer designs replaced them: cause and effect.",
+      "strategy": "Ask whether the second sentence happens because of the first.",
+      "choices": [
+        "Consequently,",
+        "For example,",
+        "Similarly,",
+        "In other words,"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "The safety bicycle is not an example of early bicycles.",
+        "C": "The safety bicycle was different, not similar.",
+        "D": "The second sentence does not restate the first."
+      },
+      "evidence": [
+        "difficult to mount and dangerous to ride"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-01",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Foundation",
+      "passage": "After months of drought, the farmers were ______ to see dark rain clouds gathering over the hills.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "explanation": "Rain ends a drought, so the farmers feel relief.",
+      "strategy": "Ask how the people in the sentence would logically feel.",
+      "choices": [
+        "bored",
+        "relieved",
+        "reluctant",
+        "indifferent"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "Rain after a drought would not bore farmers.",
+        "C": "Reluctance does not fit welcome rain.",
+        "D": "Farmers in a drought would care about rain."
+      },
+      "evidence": [
+        "After months of drought"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-02",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Intermediate",
+      "passage": "The report noted a sharp increase in visitors to the national park, from 80,000 in one year to more than 200,000 the next.",
+      "stem": "As used in the text, what does the word “sharp” most nearly mean?",
+      "explanation": "A jump from 80,000 to 200,000 in one year is abrupt: “sharp” means sudden.",
+      "strategy": "Check the numbers or examples that follow the word.",
+      "choices": [
+        "pointed",
+        "intelligent",
+        "sudden",
+        "painful"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "The physical meaning does not fit an increase.",
+        "B": "This meaning applies to people, not numbers.",
+        "D": "Nothing suggests pain."
+      },
+      "evidence": [
+        "from 80,000 in one year to more than 200,000 the next"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-03",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Intermediate",
+      "passage": "Because the assembly instructions were ______, every team built the model in a slightly different way.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "explanation": "Different results from the same instructions mean the instructions could be read in more than one way: ambiguous.",
+      "strategy": "Use the result clause to infer the cause.",
+      "choices": [
+        "precise",
+        "ambiguous",
+        "colorful",
+        "printed"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "Precise instructions would produce the same model.",
+        "C": "Color would not cause different interpretations.",
+        "D": "Being printed does not explain the differences."
+      },
+      "evidence": [
+        "every team built the model in a slightly different way"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-04",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "Mohenjo-daro, a city of the Indus Valley Civilization in present-day Pakistan, had covered drains running along many of its streets. A large public bath was built of brick sealed with a waterproof layer, and many houses had their own bathing areas connected to the street drains.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "explanation": "Every detail (drains, public bath, household bathing areas) concerns water and drainage.",
+      "strategy": "Find the common thread running through all the details.",
+      "choices": [
+        "To argue that modern cities should copy Mohenjo-daro’s design",
+        "To explain why the Indus Valley Civilization declined",
+        "To describe evidence of an advanced water and drainage system in an ancient city",
+        "To compare Mohenjo-daro with other ancient cities"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "No argument is made.",
+        "B": "Decline is not discussed.",
+        "D": "No other city is mentioned."
+      },
+      "evidence": [
+        "covered drains",
+        "connected to the street drains"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-05",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "Nadia’s father had kept the shop open through two wars and a flood. He opened it at seven every morning, even on the day the street was underwater. __So when he announced, at seventy-eight, that he would close the shop for a single afternoon to attend her graduation, Nadia understood exactly what he was telling her.__",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "explanation": "The earlier sentences establish that he never closed; “So” signals that closing for her graduation therefore carries great meaning.",
+      "strategy": "Notice how a final sentence uses earlier details to create meaning.",
+      "passageTitle": "The following text is from an original short story.",
+      "choices": [
+        "It explains why the shop closed permanently.",
+        "It describes the details of Nadia’s graduation ceremony.",
+        "It reveals the significance of the father’s decision by connecting it to his long refusal to close the shop.",
+        "It shows that Nadia misunderstood her father’s intentions."
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "He closes it for one afternoon only.",
+        "B": "The ceremony is not described.",
+        "D": "She “understood exactly.”"
+      },
+      "evidence": [
+        "kept the shop open through two wars and a flood",
+        "So when he announced"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-06",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Intermediate",
+      "passage": "Text 1: Some ancient Roman harbor structures, built with a special concrete, have survived two thousand years in seawater. Some engineers argue that modern builders should adopt the Roman recipe.\n\nText 2: Roman marine concrete is remarkably durable in seawater, but it hardened slowly over months and is weaker under compression than modern concrete. It may be useful for some coastal structures, but it could not support a modern skyscraper.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim presented in Text 1?",
+      "explanation": "Text 2 accepts the durability but limits where the recipe would be useful.",
+      "strategy": "Look for “but” and “may be useful for some” as signs of a limited agreement.",
+      "passageTitle": "The research described in these texts is presented for practice and is summarized in general terms.",
+      "choices": [
+        "By rejecting the claim that Roman concrete has lasted in seawater",
+        "By arguing that modern concrete lasts longer in seawater",
+        "By recommending Roman concrete for modern skyscrapers",
+        "By agreeing that the Roman recipe has strengths while arguing that it suits only certain uses"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Text 2 calls it “remarkably durable.”",
+        "B": "Text 2 does not make this comparison.",
+        "C": "Text 2 says it could not support one."
+      },
+      "evidence": [
+        "modern builders should adopt the Roman recipe",
+        "It may be useful for some coastal structures"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-07",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Information and Ideas",
+      "skill": "Central Ideas and Details",
+      "difficulty": "Advanced",
+      "passage": "Economists have long observed that people often value an object more highly simply because they own it. In well-known experiments, people who were given a mug asked for a much higher price to sell it than other people were willing to pay to buy the same mug. Some researchers have since argued that the effect is weaker among people who trade goods regularly, since experienced traders seem less attached to the items they handle.",
+      "stem": "Which choice best states the main idea of the text?",
+      "explanation": "The text presents an effect (owners value items more) and a qualification (weaker among experienced traders). The main idea includes both.",
+      "strategy": "When a text ends with a qualification, include it in the main idea.",
+      "choices": [
+        "People tend to value things more when they own them, though this tendency may weaken with trading experience.",
+        "Experienced traders value mugs more highly than other people do.",
+        "The price of mugs rose during the experiments.",
+        "Economists disagree about whether people own objects."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "The text suggests the opposite.",
+        "C": "Prices were stated by participants; nothing rose.",
+        "D": "The disagreement concerns the strength of an effect, not ownership."
+      },
+      "evidence": [
+        "value an object more highly simply because they own it",
+        "the effect is weaker among people who trade goods regularly"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-08",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passage": "Researchers hypothesize that sleep helps the brain strengthen memories formed during the day.",
+      "stem": "Which finding, if true, would most directly support the researchers’ hypothesis?",
+      "explanation": "The hypothesis links sleep to memory. Comparing sleepers with non-sleepers over the same time directly tests it.",
+      "strategy": "Good support compares groups that differ only in the factor named in the hypothesis.",
+      "choices": [
+        "Students who slept after learning a list of words remembered more of them the next day than students who stayed awake for the same length of time.",
+        "Students who slept longer reported feeling more rested.",
+        "Students remembered more words in the morning than in the evening, regardless of sleep.",
+        "Students who studied in a quiet room remembered more words."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Feeling rested does not show stronger memories.",
+        "C": "“Regardless of sleep” means sleep is not the factor.",
+        "D": "Tests noise, not sleep."
+      },
+      "evidence": [
+        "sleep helps the brain strengthen memories"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-09",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Intermediate",
+      "passage": "A tourism official claims that the Harbor Museum’s visitor numbers increased every year from 2021 to 2024, while those of the River Museum did not.",
+      "stem": "Which choice most effectively uses data from the graph to support the official’s claim?",
+      "explanation": "Harbor: 40 → 55 → 70 → 90 (increases each year). River: 30 → 45 → 44 → 60 (falls from 2022 to 2023). Only the first choice addresses both parts of the claim.",
+      "strategy": "“Every year” claims need every step checked, not just the endpoints.",
+      "chart": {
+        "type": "line",
+        "title": "Annual Visitors to Three Museums",
+        "categories": [
+          "2021",
+          "2022",
+          "2023",
+          "2024"
+        ],
+        "series": [
+          {
+            "name": "Harbor Museum",
+            "values": [
+              40,
+              55,
+              70,
+              90
+            ]
+          },
+          {
+            "name": "Hill Gallery",
+            "values": [
+              60,
+              62,
+              61,
+              63
+            ]
+          },
+          {
+            "name": "River Museum",
+            "values": [
+              30,
+              45,
+              44,
+              60
+            ]
+          }
+        ],
+        "unit": "",
+        "yMin": 0,
+        "yMax": 100,
+        "yStep": 20,
+        "yLabel": "Visitors (thousands)",
+        "showValues": true,
+        "note": "Illustrative data created for practice."
+      },
+      "passageTitle": "The data in this text are fictional and are provided for practice.",
+      "choices": [
+        "The Hill Gallery had more visitors than the Harbor Museum in 2021 and 2022.",
+        "The Harbor Museum’s visitors rose each year, from 40,000 to 90,000, while the River Museum’s fell from 45,000 in 2022 to 44,000 in 2023.",
+        "The River Museum’s visitors doubled from 30,000 in 2021 to 60,000 in 2024.",
+        "The Harbor Museum had 90,000 visitors in 2024, more than any other museum that year."
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "True, but about the wrong museums.",
+        "C": "True, but it does not show the year in which River Museum numbers did not increase.",
+        "D": "True, but it does not address change over every year."
+      },
+      "evidence": []
+    },
+    {
+      "id": "SAT-SIM-M3-10",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Foundation",
+      "passage": "Sea otters eat sea urchins, and sea urchins feed on kelp. Along coastlines where sea otters disappeared because of hunting, sea urchin populations grew and large areas of kelp forest were destroyed. When sea otters returned to some of these coastlines, ______",
+      "stem": "Which choice most logically completes the text?",
+      "explanation": "Otters → fewer urchins → less grazing → kelp recovers. The text’s chain reverses when otters return.",
+      "strategy": "Follow the food chain one link at a time.",
+      "choices": [
+        "sea urchins became more common.",
+        "kelp forests began to recover as urchin numbers fell.",
+        "kelp forests disappeared completely.",
+        "sea otters began to feed mainly on kelp."
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "Otters eat urchins, so urchins would decline.",
+        "C": "The opposite of the expected effect.",
+        "D": "The text says otters eat urchins."
+      },
+      "evidence": [
+        "Sea otters eat sea urchins, and sea urchins feed on kelp"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-11",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Advanced",
+      "passage": "A city council member argues that because the number of reported bicycle accidents rose after the city built new bike lanes, the lanes made cycling more dangerous. However, city counts show that the number of people cycling tripled during the same period. The council member’s conclusion is therefore ______",
+      "stem": "Which choice most logically completes the text?",
+      "explanation": "A total can rise simply because more people ride. Without a rate per cyclist, the data do not show that cycling became more dangerous.",
+      "strategy": "Distinguish totals from rates when a group’s size changes.",
+      "choices": [
+        "questionable, since more accidents could reflect more cyclists rather than a higher risk for each cyclist.",
+        "correct, since the total number of accidents increased.",
+        "proven, because new bike lanes are always dangerous.",
+        "irrelevant, because bicycles are not vehicles."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Ignores the tripling of cyclists.",
+        "C": "An unsupported generalization.",
+        "D": "Nonsensical and unsupported."
+      },
+      "evidence": [
+        "the number of people cycling tripled"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-12",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "passage": "The research team had a single goal for the ______ to collect ice cores old enough to record the climate of the last ice age.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "“The research team had a single goal for the expedition” is a complete clause that announces something; a colon introduces it.",
+      "strategy": "A colon follows a complete clause and introduces what it announces.",
+      "format": "conventions",
+      "concept": "colon introducing an explanation",
+      "choices": [
+        "expedition, it was",
+        "expedition; which was",
+        "expedition:",
+        "expedition, that was"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Comma splice: “it was to collect…” is an independent clause.",
+        "B": "A semicolon must be followed by an independent clause.",
+        "D": "This creates an ungrammatical clause after the comma."
+      },
+      "evidence": [
+        "The research team had a single goal for the"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-13",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "passage": "Al-Andalus—the Muslim-ruled regions of the Iberian Peninsula during the Middle ______ produced major works of philosophy, medicine and astronomy.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "The main clause is “Al-Andalus… produced major works.” The appositive opened with a dash, so it must close with one.",
+      "strategy": "Close interruptions with the same mark that opened them.",
+      "format": "conventions",
+      "concept": "matching dashes around a nonessential element",
+      "choices": [
+        "Ages,",
+        "Ages",
+        "Ages;",
+        "Ages—"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "An interruption that opens with a dash must close with a dash.",
+        "B": "The interruption is never closed, so it runs into the verb “produced.”",
+        "C": "A semicolon separates the subject from its verb."
+      },
+      "evidence": [
+        "Al-Andalus",
+        "produced major works of philosophy, medicine and astronomy"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-14",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "passage": "The Dead Sea lies more than 400 meters below sea level, lower than any other lake on ______ water is so salty that swimmers float on its surface with little effort.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "Two independent clauses: end the first with a period and capitalize the second.",
+      "strategy": "Period + capital letter between independent clauses.",
+      "format": "conventions",
+      "concept": "period between independent clauses (capitalization)",
+      "choices": [
+        "Earth. Its",
+        "Earth, its",
+        "Earth its",
+        "Earth. its"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Comma splice.",
+        "C": "Run-on sentence.",
+        "D": "A new sentence must begin with a capital letter."
+      },
+      "evidence": [
+        "The Dead Sea lies more than 400 meters below sea level",
+        "water is so salty"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-15",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Foundation",
+      "passage": "The orchestra’s musicians ______ for three hours before last night’s concert.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "“Last night’s concert” sets the past; “rehearsed.”",
+      "strategy": "Time markers decide the tense.",
+      "format": "conventions",
+      "concept": "verb tense",
+      "choices": [
+        "rehearsed",
+        "rehearse",
+        "rehearses",
+        "will rehearse"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Present tense does not fit “last night.”",
+        "C": "Singular and present.",
+        "D": "Future tense contradicts “last night.”"
+      },
+      "evidence": [
+        "before last night’s concert"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-16",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Standard English Conventions",
+      "skill": "Form, Structure, and Sense",
+      "difficulty": "Advanced",
+      "passage": "Written in the early eleventh century by the court writer Murasaki Shikibu, ______",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "explanation": "The introductory modifier describes something written by Murasaki Shikibu, so The Tale of Genji must follow the comma.",
+      "strategy": "Put the noun the introductory phrase describes right after the comma.",
+      "format": "conventions",
+      "concept": "dangling modifier",
+      "choices": [
+        "many scholars describe The Tale of Genji as one of the world’s first novels.",
+        "the description of The Tale of Genji as one of the world’s first novels is common.",
+        "The Tale of Genji is often described as one of the world’s first novels.",
+        "readers today still enjoy The Tale of Genji."
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "This says the scholars were written in the eleventh century.",
+        "B": "This says the description was written by Murasaki Shikibu.",
+        "D": "This says the readers were written in the eleventh century."
+      },
+      "evidence": [
+        "Written in the early eleventh century by the court writer Murasaki Shikibu"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-17",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "explanation": "“How it is made” requires the process: weaving strips, then sewing them together.",
+      "strategy": "“How” goals need a process or method.",
+      "format": "research-notes",
+      "notes": [
+        "Kente is a woven cloth from Ghana.",
+        "It is made of narrow strips woven on a loom.",
+        "The strips are then sewn together to form a larger cloth.",
+        "Traditional kente patterns have names and meanings."
+      ],
+      "goal": "The student wants to explain how kente is made.",
+      "choices": [
+        "Kente is a woven cloth from Ghana.",
+        "Traditional kente patterns have names and meanings.",
+        "Kente, which comes from Ghana, has patterns with names.",
+        "Kente is made by weaving narrow strips on a loom and then sewing the strips together."
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Says what kente is, not how it is made.",
+        "B": "About patterns, not the making process.",
+        "C": "Does not describe how it is made."
+      },
+      "evidence": [
+        "explain how kente is made",
+        "narrow strips woven on a loom"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-18",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "explanation": "The goal requires both volcanoes, their slopes and the reason (lava type).",
+      "strategy": "Contrast-and-explain goals need both items and the cause of the difference.",
+      "format": "research-notes",
+      "notes": [
+        "Mauna Loa in Hawaii is a shield volcano.",
+        "Shield volcanoes have gentle slopes built by runny lava that flows long distances.",
+        "Mount Fuji in Japan is a stratovolcano.",
+        "Stratovolcanoes have steep slopes built from layers of thick lava and ash."
+      ],
+      "goal": "The student wants to contrast the slopes of the two volcanoes and explain why they differ.",
+      "choices": [
+        "Mauna Loa is a shield volcano, and Mount Fuji is a stratovolcano.",
+        "Stratovolcanoes such as Mount Fuji have steep slopes.",
+        "Shield volcanoes have gentle slopes built by runny lava.",
+        "Mauna Loa’s gentle slopes were built by runny lava, whereas Mount Fuji’s steep slopes were built from layers of thick lava and ash."
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Names the types but does not describe or explain the slopes.",
+        "B": "Describes only one volcano.",
+        "C": "Describes only one volcano and does not name either volcano."
+      },
+      "evidence": [
+        "contrast the slopes of the two volcanoes and explain why they differ"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-19",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Intermediate",
+      "passage": "The human brain uses about 20 percent of the body’s energy, even though it makes up only about 2 percent of body weight. ______ a small organ consumes a remarkably large share of the body’s fuel.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "explanation": "The second sentence restates the numbers in plain terms: clarification.",
+      "strategy": "Restatement → “in other words.”",
+      "choices": [
+        "For example,",
+        "In other words,",
+        "In contrast,",
+        "Similarly,"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "The second sentence restates the first; it is not an example.",
+        "C": "There is no contrast between the sentences.",
+        "D": "The second sentence is not a parallel case."
+      },
+      "evidence": [
+        "uses about 20 percent of the body’s energy"
+      ]
+    },
+    {
+      "id": "SAT-SIM-M3-20",
+      "exam": "SAT",
+      "bank": "simulator",
+      "assessment": "SAT-MOCK-3",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Intermediate",
+      "passage": "Solar panels produce no emissions while they generate electricity. ______ manufacturing them requires energy and raw materials, so their overall environmental impact is not zero.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "explanation": "Sentence 1 states a benefit; sentence 2 adds a contrasting cost: contrast.",
+      "strategy": "Benefit then drawback = contrast.",
+      "choices": [
+        "Therefore,",
+        "For example,",
+        "Likewise,",
+        "However,"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "The manufacturing impact is not a result of zero emissions.",
+        "B": "Manufacturing is not an example of emission-free operation.",
+        "C": "The second sentence contrasts with the first."
+      },
+      "evidence": [
+        "produce no emissions while they generate electricity",
+        "overall environmental impact is not zero"
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "SAT-MOCK-1",
+      "exam": "SAT",
+      "title": "SAT Mini-Mock 1",
+      "description": "20 original Reading and Writing questions covering all four official domains and all eleven skills: Craft and Structure, Information and Ideas, Standard English Conventions, then Expression of Ideas.",
+      "defaultMinutes": 24,
+      "isDemo": false,
+      "status": "published",
+      "questionIds": [
+        "SAT-SIM-M1-01",
+        "SAT-SIM-M1-02",
+        "SAT-SIM-M1-03",
+        "SAT-SIM-M1-04",
+        "SAT-SIM-M1-05",
+        "SAT-SIM-M1-06",
+        "SAT-SIM-M1-07",
+        "SAT-SIM-M1-08",
+        "SAT-SIM-M1-09",
+        "SAT-SIM-M1-10",
+        "SAT-SIM-M1-11",
+        "SAT-SIM-M1-12",
+        "SAT-SIM-M1-13",
+        "SAT-SIM-M1-14",
+        "SAT-SIM-M1-15",
+        "SAT-SIM-M1-16",
+        "SAT-SIM-M1-17",
+        "SAT-SIM-M1-18",
+        "SAT-SIM-M1-19",
+        "SAT-SIM-M1-20"
+      ],
+      "distributionNote": "Platform mini-mock distribution (approximates official SAT domain emphasis; not an official blueprint): Information and Ideas 5 · Craft and Structure 6 · Expression of Ideas 4 · Standard English Conventions 5."
+    },
+    {
+      "id": "SAT-MOCK-2",
+      "exam": "SAT",
+      "title": "SAT Mini-Mock 2",
+      "description": "20 original Reading and Writing questions covering all four official domains and all eleven skills: Craft and Structure, Information and Ideas, Standard English Conventions, then Expression of Ideas.",
+      "defaultMinutes": 24,
+      "isDemo": false,
+      "status": "published",
+      "questionIds": [
+        "SAT-SIM-M2-01",
+        "SAT-SIM-M2-02",
+        "SAT-SIM-M2-03",
+        "SAT-SIM-M2-04",
+        "SAT-SIM-M2-05",
+        "SAT-SIM-M2-06",
+        "SAT-SIM-M2-07",
+        "SAT-SIM-M2-08",
+        "SAT-SIM-M2-09",
+        "SAT-SIM-M2-10",
+        "SAT-SIM-M2-11",
+        "SAT-SIM-M2-12",
+        "SAT-SIM-M2-13",
+        "SAT-SIM-M2-14",
+        "SAT-SIM-M2-15",
+        "SAT-SIM-M2-16",
+        "SAT-SIM-M2-17",
+        "SAT-SIM-M2-18",
+        "SAT-SIM-M2-19",
+        "SAT-SIM-M2-20"
+      ],
+      "distributionNote": "Platform mini-mock distribution (approximates official SAT domain emphasis; not an official blueprint): Information and Ideas 5 · Craft and Structure 6 · Expression of Ideas 4 · Standard English Conventions 5."
+    },
+    {
+      "id": "SAT-MOCK-3",
+      "exam": "SAT",
+      "title": "SAT Mini-Mock 3",
+      "description": "20 original Reading and Writing questions covering all four official domains and all eleven skills: Craft and Structure, Information and Ideas, Standard English Conventions, then Expression of Ideas.",
+      "defaultMinutes": 24,
+      "isDemo": false,
+      "status": "published",
+      "questionIds": [
+        "SAT-SIM-M3-01",
+        "SAT-SIM-M3-02",
+        "SAT-SIM-M3-03",
+        "SAT-SIM-M3-04",
+        "SAT-SIM-M3-05",
+        "SAT-SIM-M3-06",
+        "SAT-SIM-M3-07",
+        "SAT-SIM-M3-08",
+        "SAT-SIM-M3-09",
+        "SAT-SIM-M3-10",
+        "SAT-SIM-M3-11",
+        "SAT-SIM-M3-12",
+        "SAT-SIM-M3-13",
+        "SAT-SIM-M3-14",
+        "SAT-SIM-M3-15",
+        "SAT-SIM-M3-16",
+        "SAT-SIM-M3-17",
+        "SAT-SIM-M3-18",
+        "SAT-SIM-M3-19",
+        "SAT-SIM-M3-20"
+      ],
+      "distributionNote": "Platform mini-mock distribution (approximates official SAT domain emphasis; not an official blueprint): Information and Ideas 5 · Craft and Structure 6 · Expression of Ideas 4 · Standard English Conventions 5."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "term": "Semester 2",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Finding the Central Idea",
+      "status": "ready",
+      "sat": {
+        "domain": "Information and Ideas",
+        "skill": "Central Ideas and Details",
+        "focus": "Central Ideas and Details"
+      },
+      "gat": {
+        "domain": "Reading Comprehension",
+        "skill": "Main Ideas and Supporting Details",
+        "focus": "Main Ideas and Supporting Details"
+      }
+    },
+    {
+      "week": 2,
+      "title": "Evidence and Inference",
+      "status": "ready",
+      "sat": {
+        "domain": "Information and Ideas",
+        "skill": "Command of Evidence: Textual",
+        "focus": "Command of Textual Evidence"
+      },
+      "gat": {
+        "domain": "Reading Comprehension",
+        "skill": "Inference",
+        "focus": "Reading Inference"
+      }
+    },
+    {
+      "week": 3,
+      "title": "Reading Data and Dense Texts",
+      "status": "ready",
+      "sat": {
+        "domain": "Information and Ideas",
+        "skill": "Command of Evidence: Quantitative",
+        "focus": "Command of Quantitative Evidence"
+      },
+      "gat": {
+        "domain": "Reading Comprehension",
+        "skill": "Reading Comprehension",
+        "focus": "Advanced Reading Comprehension"
+      }
+    },
+    {
+      "week": 4,
+      "title": "Structure and Relationships",
+      "status": "ready",
+      "sat": {
+        "domain": "Craft and Structure",
+        "skill": "Text Structure and Purpose",
+        "focus": "Text Structure and Purpose"
+      },
+      "gat": {
+        "domain": "Verbal Analogies",
+        "skill": "Verbal Analogy",
+        "focus": "Advanced Verbal Analogies"
+      }
+    },
+    {
+      "week": 5,
+      "title": "Purposeful Writing and Completion",
+      "status": "ready",
+      "sat": {
+        "domain": "Expression of Ideas",
+        "skill": "Rhetorical Synthesis",
+        "focus": "Rhetorical Synthesis"
+      },
+      "gat": {
+        "domain": "Sentence Completion",
+        "skill": "Sentence Completion",
+        "focus": "Advanced Sentence Completion"
+      }
+    },
+    {
+      "week": 6,
+      "title": "Sentence Boundaries and Errors in Context",
+      "status": "ready",
+      "sat": {
+        "domain": "Standard English Conventions",
+        "skill": "Boundaries",
+        "focus": "Boundaries and Sentence Structure"
+      },
+      "gat": {
+        "domain": "Contextual Error",
+        "skill": "Contextual Errors",
+        "focus": "Contextual Errors"
+      }
+    },
+    {
+      "week": 7,
+      "title": "Grammar Precision and Mixed Reasoning",
+      "status": "ready",
+      "sat": {
+        "domain": "Standard English Conventions",
+        "skill": "Form, Structure, and Sense",
+        "focus": "Form, Structure and Sense"
+      },
+      "gat": {
+        "domain": "Additional Practice Formats",
+        "skill": "Odd One Out",
+        "focus": "Odd One Out and Mixed Verbal Reasoning",
+        "alsoSkills": [
+          "Mixed Verbal Reasoning"
+        ]
+      }
+    }
+  ]
+}

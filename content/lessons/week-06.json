@@ -1,0 +1,217 @@
+{
+  "week": 6,
+  "title": "Sentence Boundaries and Errors in Context",
+  "status": "ready",
+  "sat": {
+    "domain": "Standard English Conventions",
+    "skill": "Boundaries"
+  },
+  "gat": {
+    "domain": "Contextual Error",
+    "skill": "Contextual Errors"
+  },
+  "objectives": [
+    "Identify independent and dependent clauses and choose the punctuation that correctly joins or separates them.",
+    "Punctuate introductory, supplementary, essential and nonessential elements correctly.",
+    "Identify the one boldfaced word that is inconsistent with a sentence’s overall meaning and confirm it with a replacement."
+  ],
+  "diagnostic": {
+    "sat": "SAT-W6-D01",
+    "gat": "GAT-W6-D01"
+  },
+  "instruction": {
+    "sat": {
+      "title": "Boundaries",
+      "summary": "Boundaries questions show a short text with a blank. Every choice contains the same words with different punctuation, so the question is not about meaning: it is about sentence structure. Decide what kind of grammatical unit sits on each side of the blank (an independent clause, a dependent clause or a phrase), then choose the punctuation that structure requires.",
+      "stems": [
+        "Which choice completes the text so that it conforms to the conventions of Standard English?"
+      ],
+      "strategy": [
+        {
+          "step": "Mark the structures around the blank",
+          "detail": "Find the subject and finite verb on each side. Independent clause = subject + finite verb + complete thought. Dependent clause = begins with a word such as because, although, when, which or that. A phrase has no subject–verb pair."
+        },
+        {
+          "step": "Two independent clauses",
+          "detail": "Join them with a period, a semicolon, a comma + coordinating conjunction (for, and, nor, but, or, yet, so), or a colon if the second explains the first. A comma alone = comma splice; nothing = run-on."
+        },
+        {
+          "step": "Transitions are not conjunctions",
+          "detail": "However, therefore, consequently and as a result need a semicolon or period before them when they begin a new clause, and a comma after them."
+        },
+        {
+          "step": "Interruptions come in matching pairs",
+          "detail": "Nonessential information is enclosed by two commas, two dashes or two parentheses. Essential information (it identifies which one) takes no punctuation."
+        },
+        {
+          "step": "Introductions and colons",
+          "detail": "Introductory phrases and dependent clauses take a comma. A colon follows only a complete independent clause. Never separate a subject from its verb, or a verb from its object, with a single mark."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Comma splice",
+          "desc": "Two independent clauses joined by a comma alone, or by a comma + however."
+        },
+        {
+          "name": "Fragment",
+          "desc": "A period or semicolon after a dependent clause or phrase leaves it unable to stand alone."
+        },
+        {
+          "name": "Mismatched pair",
+          "desc": "An interruption opened with a dash and closed with a comma (or not closed at all)."
+        },
+        {
+          "name": "Colon after an incomplete clause",
+          "desc": "Colons after including, such as, are or a verb in the middle of a sentence."
+        },
+        {
+          "name": "Lone comma between subject and verb",
+          "desc": "Long subjects tempt a comma before the verb; it is always wrong."
+        }
+      ]
+    },
+    "gat": {
+      "title": "Contextual Error",
+      "summary": "Contextual Error is one of the four official GAT verbal domains (10% of the full test). A sentence contains exactly four boldfaced words; one of them does not fit the sentence’s overall meaning. The error is always about meaning, never spelling, grammar or punctuation, so you must understand the logic of the whole sentence.",
+      "stems": [
+        "Which of the four boldfaced words is inconsistent with the overall meaning?"
+      ],
+      "strategy": [
+        {
+          "step": "Read the entire sentence first",
+          "detail": "Do not judge a bold word in isolation; its meaning depends on the whole sentence."
+        },
+        {
+          "step": "State the intended message",
+          "detail": "Summarize what the sentence is trying to say in a few words."
+        },
+        {
+          "step": "Identify the logical relationship",
+          "detail": "Cause and effect, contrast, sequence, continuation, emphasis, complementarity, general vs. specific, absolute vs. qualified."
+        },
+        {
+          "step": "Evaluate each candidate",
+          "detail": "Ask whether each bold word supports the message and the relationship. Three will; one will clash."
+        },
+        {
+          "step": "Confirm with a replacement",
+          "detail": "Think of a word that would fit in place of your answer. If a natural replacement exists and the sentence now makes sense, your answer is confirmed."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Judging words alone",
+          "desc": "A word can be perfectly correct English and still be wrong in this sentence."
+        },
+        {
+          "name": "Looking for grammar errors",
+          "desc": "All four words are grammatically correct; only one is wrong in meaning."
+        },
+        {
+          "name": "Choosing the anchor",
+          "desc": "Some bold words anchor the meaning (careful, preliminary). They are rarely the error; check the word that contradicts them."
+        },
+        {
+          "name": "Absolute words in cautious sentences",
+          "desc": "Proved, every, certain, settled often clash with qualified evidence."
+        }
+      ]
+    }
+  },
+  "modeled": {
+    "sat": [
+      "SAT-W6-M01",
+      "SAT-W6-M02"
+    ],
+    "gat": [
+      "GAT-W6-M01",
+      "GAT-W6-M02"
+    ]
+  },
+  "guided": {
+    "sat": [
+      "SAT-W6-G01",
+      "SAT-W6-G02",
+      "SAT-W6-G03",
+      "SAT-W6-G04",
+      "SAT-W6-G05"
+    ],
+    "gat": [
+      "GAT-W6-G01",
+      "GAT-W6-G02",
+      "GAT-W6-G03",
+      "GAT-W6-G04",
+      "GAT-W6-G05"
+    ],
+    "defaultSelection": [
+      "SAT-W6-G01",
+      "SAT-W6-G03",
+      "GAT-W6-G02",
+      "GAT-W6-G03",
+      "GAT-W6-G05"
+    ]
+  },
+  "independent": {
+    "note": "Each pathway contains 30 questions (10 Foundation, 10 Intermediate, 10 Advanced). Students complete what they can in class and continue at home; progress is saved on their own browser."
+  },
+  "review": {
+    "recap": [
+      "Mark the structure around the blank before looking at the punctuation.",
+      "Independent + independent → period, semicolon, comma + FANBOYS, or colon if the second explains the first.",
+      "Interruptions come in matching pairs; essential information takes no commas.",
+      "Contextual errors are about meaning: find the relationship, then the word that breaks it, and confirm with a replacement."
+    ],
+    "misconceptions": [
+      {
+        "myth": "A comma goes wherever you would pause.",
+        "fix": "Punctuation follows structure, not breathing. Long subjects still take no comma before the verb."
+      },
+      {
+        "myth": "“However” can join two sentences with commas.",
+        "fix": "However is a transition; it needs a semicolon or period before it when it starts a new clause."
+      },
+      {
+        "myth": "A semicolon is a stronger comma.",
+        "fix": "A semicolon works like a period: both sides must be independent clauses (except in complex lists)."
+      },
+      {
+        "myth": "The contextual error is the hardest word.",
+        "fix": "The error is the word that contradicts the sentence’s logic; it is often a simple word such as dried, opened or every."
+      }
+    ],
+    "exit": {
+      "sat": "SAT-W6-X01",
+      "gat": "GAT-W6-X01"
+    }
+  },
+  "teacher": {
+    "stages": [
+      {
+        "stage": "Diagnostic & Objectives",
+        "minutes": 5,
+        "notes": "Display the SAT diagnostic (coral reefs). Ask students to find the subject and verb on each side of the blank before voting. Run the GAT diagnostic (heavy rain) as a quick vote. Read the objectives aloud."
+      },
+      {
+        "stage": "Expert Modeling",
+        "minutes": 10,
+        "notes": "SAT M01: reveal the clause annotations (blue labels) one step at a time; ask “Can clause 2 stand alone?” before step 3. SAT M02: students point to the subject and verb across the long interruption. GAT M01: insist on stating the message in a phrase before evaluating any bold word. GAT M02: ask which words make the sentence cautious."
+      },
+      {
+        "stage": "Guided Practice",
+        "minutes": 10,
+        "notes": "Choose 3–5 questions in the Teacher Panel. SAT G03 (colon) and G04 (essential appositive) generate good discussion; GAT G02 (sequence) and G05 (complementarity) go beyond simple antonyms. Ask for a replacement word every time."
+      },
+      {
+        "stage": "Independent Practice",
+        "minutes": 15,
+        "notes": "Students choose a path (Question Bank → Week 6) or use printed worksheets; bold candidate words print in bold. Suggest 6–8 questions in class."
+      },
+      {
+        "stage": "Performance Review",
+        "minutes": 5,
+        "notes": "Review the recap and misconceptions. Students complete the exit challenges individually; for the GAT exit, collect the replacement word as a check."
+      }
+    ]
+  }
+}

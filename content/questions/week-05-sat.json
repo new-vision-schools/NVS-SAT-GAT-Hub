@@ -1,0 +1,1579 @@
+{
+  "meta": {
+    "exam": "SAT",
+    "week": 5,
+    "skill": "Rhetorical Synthesis",
+    "note": "Original SAT-style practice items written for New Vision Schools. Historical and scientific notes reflect generally reported facts; scenarios marked as fictional are invented for practice. Not official College Board material."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "SAT-W5-D01",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "diagnostic",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Zaha Hadid was an Iraqi-British architect.",
+        "She was known for buildings with curving, flowing forms.",
+        "In 2004, she received the Pritzker Architecture Prize, often described as architecture’s highest honor.",
+        "She was the first woman to win the prize.",
+        "Her designs include the London Aquatics Centre, built for the 2012 Olympic Games."
+      ],
+      "goal": "The student wants to emphasize the historic significance of Hadid’s 2004 award.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Zaha Hadid, an Iraqi-British architect, designed the London Aquatics Centre for the 2012 Olympic Games.",
+        "Known for curving, flowing forms, Zaha Hadid designed buildings such as the London Aquatics Centre.",
+        "In 2004, Hadid became the first woman to receive the Pritzker Prize, often called architecture’s highest honor.",
+        "Zaha Hadid received many honors during her career, including an award in 2004."
+      ],
+      "answer": 2,
+      "explanation": "The goal is the historic significance of the 2004 award. C names the award, its prestige (“architecture’s highest honor”) and why it was historic: Hadid was the first woman to win it.",
+      "distractors": {
+        "A": "Accurate, but it is about a building, not the award.",
+        "B": "Describes her style and a building; the award is not mentioned.",
+        "D": "Mentions a 2004 award but gives no information about why it was significant."
+      },
+      "strategy": "Underline the goal’s key words first (here: “historic significance” and “2004 award”), then find the notes that match them.",
+      "evidence": [
+        "historic significance of Hadid’s 2004 award",
+        "She was the first woman to win the prize."
+      ]
+    },
+    {
+      "id": "SAT-W5-M01",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "modeled",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Ibn al-Haytham was a scholar born in Basra around 965 CE.",
+        "He wrote the Book of Optics, a seven-volume study of light and vision.",
+        "He argued that vision occurs when light enters the eye, not when rays leave the eye, as some earlier thinkers believed.",
+        "He tested his ideas through careful experiments.",
+        "The Book of Optics was later translated into Latin and studied by European scholars."
+      ],
+      "goal": "The student wants to introduce Ibn al-Haytham and his work to an audience unfamiliar with him.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Ibn al-Haytham, a scholar born in Basra around 965 CE, wrote the Book of Optics, a seven-volume study of light and vision.",
+        "The Book of Optics was later translated into Latin and studied by European scholars.",
+        "Vision occurs when light enters the eye, as Ibn al-Haytham argued against earlier thinkers who believed that rays leave the eye instead.",
+        "Ibn al-Haytham tested his ideas through careful experiments."
+      ],
+      "answer": 0,
+      "explanation": "An unfamiliar audience needs to know who the person was and what he did. A identifies Ibn al-Haytham (a scholar from Basra, about 965 CE) and his work (the Book of Optics, a study of light and vision).",
+      "distractors": {
+        "B": "Names the book but never says who wrote it.",
+        "C": "Uses his name as if readers already know him and explains only one of his arguments; it does not say who he was.",
+        "D": "Describes his method but not who he was or what he wrote."
+      },
+      "strategy": "“Introduce to an unfamiliar audience” means: who the person is + what the person is known for.",
+      "evidence": [
+        "introduce Ibn al-Haytham and his work to an audience unfamiliar with him",
+        "Ibn al-Haytham was a scholar born in Basra around 965 CE.",
+        "He wrote the Book of Optics"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "This is rhetorical synthesis. Every choice may be accurate; the correct choice is the one that accomplishes the stated goal. Read the goal BEFORE the notes.",
+          "highlight": []
+        },
+        {
+          "title": "Highlight the goal’s key words",
+          "text": "Key words: “introduce,” “his work,” “unfamiliar.” An unfamiliar audience needs two things: who he was and what work he produced.",
+          "highlight": [
+            "introduce Ibn al-Haytham and his work to an audience unfamiliar with him"
+          ]
+        },
+        {
+          "title": "Select only the notes the goal needs",
+          "text": "Note 1 says who he was; note 2 names his main work and what it studied. Notes 3–5 are accurate details, but they are not needed to introduce him.",
+          "highlight": [
+            "Ibn al-Haytham was a scholar born in Basra around 965 CE.",
+            "He wrote the Book of Optics, a seven-volume study of light and vision."
+          ]
+        },
+        {
+          "title": "Eliminate accurate choices that miss the goal",
+          "text": "Cross out choices that use the wrong notes, use only part of what the goal requires or add information the notes do not support.",
+          "eliminate": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "A gives identity + work, which is exactly what the goal asks for. C is the longest choice but assumes readers already know him. Strategy: decide what the goal requires before you judge any choice by its length or detail.",
+          "highlightChoices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W5-M02",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "modeled",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Honeybees and bumblebees are both important pollinators.",
+        "In a honeybee colony, thousands of workers survive the winter together, clustering to stay warm and eating stored honey.",
+        "In most bumblebee species, the colony dies at the end of summer.",
+        "Only newly mated bumblebee queens survive the winter, hibernating alone underground.",
+        "In spring, each surviving bumblebee queen starts a new colony."
+      ],
+      "goal": "The student wants to emphasize a difference in how honeybees and bumblebees survive the winter.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Honeybees and bumblebees are both important pollinators that live in colonies.",
+        "In spring, each bumblebee queen that has survived the winter underground starts a new colony of her own.",
+        "Honeybee workers cluster together to stay warm in winter, eating the honey they stored during the warmer months.",
+        "Thousands of honeybee workers survive the winter together, but in most bumblebee species only new queens survive, hibernating alone."
+      ],
+      "answer": 3,
+      "explanation": "A difference needs both kinds of bee in the same sentence, with a contrast about winter. D contrasts thousands of honeybee workers surviving together with bumblebee queens surviving alone.",
+      "distractors": {
+        "A": "States a similarity, not a difference.",
+        "B": "Describes bumblebees only, and in spring rather than winter.",
+        "C": "Describes honeybees only, so there is no contrast."
+      },
+      "strategy": "For “difference” or “contrast” goals, the correct choice must mention both things and show how they differ.",
+      "evidence": [
+        "emphasize a difference in how honeybees and bumblebees survive the winter",
+        "thousands of workers survive the winter together",
+        "Only newly mated bumblebee queens survive the winter"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "This is rhetorical synthesis. Every choice may be accurate; the correct choice is the one that accomplishes the stated goal. Read the goal BEFORE the notes.",
+          "highlight": []
+        },
+        {
+          "title": "Highlight the goal’s key words",
+          "text": "Key words: “difference,” “honeybees AND bumblebees,” “winter.” A correct answer must name both insects and contrast their winter survival.",
+          "highlight": [
+            "emphasize a difference in how honeybees and bumblebees survive the winter"
+          ]
+        },
+        {
+          "title": "Select only the notes the goal needs",
+          "text": "Note 2 gives the honeybee winter strategy; notes 3–4 give the bumblebee strategy. Notes 1 and 5 are about pollination and spring, so they are not needed.",
+          "highlight": [
+            "thousands of workers survive the winter together",
+            "Only newly mated bumblebee queens survive the winter, hibernating alone underground."
+          ]
+        },
+        {
+          "title": "Eliminate accurate choices that miss the goal",
+          "text": "Cross out choices that use the wrong notes, use only part of what the goal requires or add information the notes do not support.",
+          "eliminate": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "D includes both insects and a clear contrast (workers together vs. queens alone). Strategy: for comparison goals, first reject every choice that mentions only one of the two things.",
+          "highlightChoices": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W5-G01",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "guided",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Cedar Hill Secondary surveyed 120 of its students about their reading habits.",
+        "72 of the students said they read for pleasure at least once a week.",
+        "The most popular genre was mystery.",
+        "The survey was conducted by the school’s student council."
+      ],
+      "goal": "The student wants to present the survey’s main finding about how often students read for pleasure.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The student council at Cedar Hill Secondary conducted a survey about students’ reading habits.",
+        "In a survey of 120 Cedar Hill Secondary students, 72 said they read for pleasure at least once a week.",
+        "Mystery was the most popular genre among the students surveyed at Cedar Hill Secondary.",
+        "Cedar Hill Secondary students were surveyed about reading, and most of them answered every question about their favorite genres."
+      ],
+      "answer": 1,
+      "explanation": "The goal is how often students read for pleasure. B gives that finding with the numbers: 72 of 120 read for pleasure at least weekly.",
+      "distractors": {
+        "A": "Says who ran the survey, not what it found.",
+        "C": "A finding, but about genre rather than frequency.",
+        "D": "The notes do not say how many students answered the genre questions."
+      },
+      "strategy": "Match the exact topic of the goal (“how often”), not just the general subject (reading).",
+      "evidence": [
+        "how often students read for pleasure",
+        "72 of the students said they read for pleasure at least once a week."
+      ],
+      "passageTitle": "The people, places and data in these notes are fictional."
+    },
+    {
+      "id": "SAT-W5-G02",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "guided",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The Great Pyramid of Giza was built around 2560 BCE.",
+        "It was built for the pharaoh Khufu.",
+        "It originally stood about 146 meters tall.",
+        "It was the tallest human-made structure in the world for more than 3,800 years.",
+        "Today it is about 139 meters tall, because its outer casing stones have been lost."
+      ],
+      "goal": "The student wants to emphasize how long the Great Pyramid held a record.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The Great Pyramid of Giza, which was built for the pharaoh Khufu, originally stood about 146 meters tall.",
+        "Built around 2560 BCE, the Great Pyramid of Giza now stands about 139 meters tall.",
+        "The Great Pyramid of Giza has lost its outer casing stones.",
+        "For more than 3,800 years, the Great Pyramid was the tallest human-made structure in the world."
+      ],
+      "answer": 3,
+      "explanation": "The goal is how long the pyramid held a record. Only D states the record (tallest human-made structure) and its length (more than 3,800 years).",
+      "distractors": {
+        "A": "Gives the original height but no record or length of time.",
+        "B": "Gives a date and current height, not a record.",
+        "C": "Explains a loss of height, not a record."
+      },
+      "strategy": "When a goal says “how long,” look for a length of time in the choice.",
+      "evidence": [
+        "how long the Great Pyramid held a record",
+        "tallest human-made structure in the world for more than 3,800 years"
+      ]
+    },
+    {
+      "id": "SAT-W5-G03",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "guided",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "A repair café is an event where volunteers help people fix broken items for free.",
+        "The first repair café was held in Amsterdam in 2009.",
+        "Common items brought include lamps, clothing, bicycles and small appliances.",
+        "Repairing an item instead of replacing it can reduce the waste sent to landfills.",
+        "Repair cafés can be organized by community groups, libraries or schools."
+      ],
+      "goal": "The student wants to persuade the school principal that a repair café would benefit the environment.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "A repair café at our school would let students fix items such as lamps and bicycles instead of throwing them away, reducing landfill waste.",
+        "The first repair café was held in Amsterdam in 2009, and the idea has inspired similar events.",
+        "At a repair café, volunteers help people fix broken lamps, clothing, bicycles and small appliances for free.",
+        "Repair cafés have become extremely popular in schools and cities all around the world since 2009."
+      ],
+      "answer": 0,
+      "explanation": "The goal has two parts: persuade the principal (propose it for our school) and show an environmental benefit. A does both: it proposes a school repair café and links repair to less landfill waste.",
+      "distractors": {
+        "B": "History, with no proposal and no environmental benefit; “inspired similar events” is also not in the notes.",
+        "C": "Explains what happens at a repair café but gives no environmental benefit.",
+        "D": "The notes say nothing about popularity in schools around the world."
+      },
+      "strategy": "Persuasive goals need a clear recommendation plus the specific benefit the goal names.",
+      "evidence": [
+        "benefit the environment",
+        "can reduce the waste sent to landfills"
+      ]
+    },
+    {
+      "id": "SAT-W5-G04",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "guided",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Al-Mutanabbi was a tenth-century Arab poet.",
+        "William Shakespeare was an English playwright and poet who lived from 1564 to 1616.",
+        "Lines by al-Mutanabbi are still quoted in everyday conversation in the Arab world.",
+        "Many phrases from Shakespeare’s plays, such as “break the ice,” are still used in everyday English.",
+        "Al-Mutanabbi wrote mainly poetry; Shakespeare is best known for his plays."
+      ],
+      "goal": "The student wants to emphasize a similarity between the two writers.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Al-Mutanabbi wrote mainly poetry, while Shakespeare is best known for his plays.",
+        "Al-Mutanabbi lived in the tenth century, centuries before Shakespeare was born in 1564.",
+        "Both writers produced lines that are still used in everyday speech today.",
+        "Phrases from Shakespeare’s plays, such as “break the ice,” are still used in everyday English."
+      ],
+      "answer": 2,
+      "explanation": "A similarity must apply to both writers. Notes 3 and 4 show that both writers’ words are still used in everyday speech; C combines them with “Both.”",
+      "distractors": {
+        "A": "States a difference (poetry vs. plays).",
+        "B": "States a difference in time period.",
+        "D": "Describes only Shakespeare."
+      },
+      "strategy": "For similarity goals, look for “both,” “like” or “similarly,” and check that the shared point is true of each.",
+      "evidence": [
+        "emphasize a similarity between the two writers",
+        "still quoted in everyday conversation",
+        "still used in everyday English"
+      ]
+    },
+    {
+      "id": "SAT-W5-G05",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "guided",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The Svalbard Global Seed Vault is located on a Norwegian island in the Arctic.",
+        "It stores backup copies of seed samples from gene banks around the world.",
+        "The vault holds more than one million seed samples.",
+        "In 2015, researchers from ICARDA, an agricultural research center that had left Aleppo, Syria, because of war, withdrew seeds from the vault to rebuild their collection.",
+        "It was the first withdrawal in the vault’s history."
+      ],
+      "goal": "The student wants to support the claim that the seed vault can help protect crops when a gene bank is disrupted.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Located on a Norwegian island in the Arctic, the Svalbard Global Seed Vault holds more than one million seed samples.",
+        "In 2015, researchers whose gene bank had been disrupted by war in Syria withdrew seeds from the vault to rebuild their collection.",
+        "The vault, which stores backup seeds from around the world, made the first withdrawal in its history in 2015.",
+        "Seed samples from gene banks around the world are stored in a vault on a Norwegian island."
+      ],
+      "answer": 1,
+      "explanation": "To support the claim, the student needs an example of a disrupted gene bank being helped. B gives exactly that: war disrupted ICARDA’s gene bank, and seeds from the vault helped rebuild the collection.",
+      "distractors": {
+        "A": "Describes the vault’s location and size but gives no example of it helping.",
+        "C": "Mentions the withdrawal but not that a gene bank had been disrupted, so it does not show the claim.",
+        "D": "Describes storage, not protection after a disruption."
+      },
+      "strategy": "Claim-support goals need evidence that shows the claim in action, not just background facts.",
+      "evidence": [
+        "help protect crops when a gene bank is disrupted",
+        "withdrew seeds from the vault to rebuild their collection"
+      ]
+    },
+    {
+      "id": "SAT-W5-X01",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "exit",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Season of Migration to the North is a novel by the Sudanese writer Tayeb Salih.",
+        "It was first published in Arabic in 1966.",
+        "The narrator returns to his village on the Nile after studying in Europe.",
+        "There he meets a mysterious stranger, Mustafa Sa’eed.",
+        "The novel explores the relationship between Africa and Europe after colonialism."
+      ],
+      "goal": "The student wants to introduce the novel to an audience unfamiliar with it.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Mustafa Sa’eed is a mysterious stranger whom the narrator meets in his village on the Nile.",
+        "Season of Migration to the North, a 1966 novel by the Sudanese writer Tayeb Salih, explores relations between Africa and Europe after colonialism.",
+        "Tayeb Salih’s novel was first published in Arabic in 1966.",
+        "After years of study in Europe, the narrator of Tayeb Salih’s novel returns to his village and meets Mustafa Sa’eed, a mysterious and unsettling stranger."
+      ],
+      "answer": 1,
+      "explanation": "An unfamiliar audience needs the title, the author and what the book is about. B gives all three.",
+      "distractors": {
+        "A": "Names a character but not the novel or the author.",
+        "C": "Omits the title and what the novel is about.",
+        "D": "Summarizes the plot but never names the novel, so readers would not know which book it is."
+      },
+      "strategy": "To introduce a work: title + creator + what it is about.",
+      "evidence": [
+        "introduce the novel to an audience unfamiliar with it",
+        "Season of Migration to the North is a novel by the Sudanese writer Tayeb Salih."
+      ]
+    },
+    {
+      "id": "SAT-W5-F01",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The Burj Khalifa is a skyscraper in Dubai, United Arab Emirates.",
+        "It opened in January 2010.",
+        "It is about 828 meters tall.",
+        "It has more than 160 floors."
+      ],
+      "goal": "The student wants to state when the Burj Khalifa opened.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The Burj Khalifa, in Dubai, is about 828 meters tall.",
+        "The Burj Khalifa has more than 160 floors.",
+        "The Burj Khalifa is a skyscraper located in Dubai, United Arab Emirates.",
+        "The Burj Khalifa opened in January 2010."
+      ],
+      "answer": 3,
+      "explanation": "Only D gives the opening date.",
+      "distractors": {
+        "A": "Height, not date.",
+        "B": "Number of floors, not date.",
+        "C": "Location, not date."
+      },
+      "strategy": "A “when” goal needs a time.",
+      "evidence": [
+        "when the Burj Khalifa opened",
+        "It opened in January 2010."
+      ]
+    },
+    {
+      "id": "SAT-W5-F02",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The Nile is a major river in northeastern Africa.",
+        "It flows north.",
+        "Its two main branches are the White Nile and the Blue Nile.",
+        "The two branches meet in Khartoum, Sudan.",
+        "The Nile empties into the Mediterranean Sea."
+      ],
+      "goal": "The student wants to explain where the Nile ends.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The Nile is a major river in northeastern Africa.",
+        "The Nile flows north and empties into the Mediterranean Sea.",
+        "The White Nile and the Blue Nile meet in Khartoum, Sudan.",
+        "The Nile has two main branches, the White Nile and the Blue Nile."
+      ],
+      "answer": 1,
+      "explanation": "A river ends where it empties. B says the Nile empties into the Mediterranean Sea.",
+      "distractors": {
+        "A": "Location, not the end point.",
+        "C": "Where the branches meet, not where the river ends.",
+        "D": "Describes the branches."
+      },
+      "strategy": "Translate the goal into the note you need: “where it ends” = “empties into.”",
+      "evidence": [
+        "where the Nile ends",
+        "The Nile empties into the Mediterranean Sea."
+      ]
+    },
+    {
+      "id": "SAT-W5-F03",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Aluminum cans can be recycled.",
+        "Used cans are collected and shredded.",
+        "The shredded aluminum is melted in a furnace.",
+        "The melted aluminum is formed into sheets.",
+        "The sheets are used to make new cans."
+      ],
+      "goal": "The student wants to explain what happens to the aluminum after it is shredded.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Aluminum cans can be recycled many times.",
+        "Used aluminum cans are collected and then shredded.",
+        "After being shredded, the aluminum is melted in a furnace and formed into sheets.",
+        "Aluminum sheets can be used to make new cans."
+      ],
+      "answer": 2,
+      "explanation": "The goal asks what happens after shredding. C gives the next steps: melting and forming sheets.",
+      "distractors": {
+        "A": "General, and “many times” is not in the notes.",
+        "B": "Describes what happens before and during shredding.",
+        "D": "Describes the final step only, skipping what happens right after shredding."
+      },
+      "strategy": "Process goals often name a specific point in the sequence; find that point in the notes.",
+      "evidence": [
+        "after it is shredded",
+        "The shredded aluminum is melted in a furnace."
+      ]
+    },
+    {
+      "id": "SAT-W5-F04",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Mariam al-Ijliya was a tenth-century astrolabe maker.",
+        "She lived in Aleppo, in what is now Syria.",
+        "Astrolabes were instruments used to measure the positions of stars.",
+        "She worked for the ruler Sayf al-Dawla.",
+        "An asteroid discovered in 1990 was later named after her."
+      ],
+      "goal": "The student wants to explain what an astrolabe was used for.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Astrolabes were instruments used to measure the positions of stars.",
+        "Mariam al-Ijliya, a tenth-century astrolabe maker, lived in Aleppo.",
+        "An asteroid discovered in 1990 was later named after the astrolabe maker Mariam al-Ijliya.",
+        "Mariam al-Ijliya made astrolabes for the ruler Sayf al-Dawla."
+      ],
+      "answer": 0,
+      "explanation": "The goal is the use of an astrolabe; A states it: measuring the positions of stars.",
+      "distractors": {
+        "B": "About the maker, not the instrument’s use.",
+        "C": "About an asteroid named after her.",
+        "D": "Says who she made astrolabes for, not what they did."
+      },
+      "strategy": "Ignore interesting details that do not answer the goal’s question.",
+      "evidence": [
+        "what an astrolabe was used for",
+        "Astrolabes were instruments used to measure the positions of stars."
+      ]
+    },
+    {
+      "id": "SAT-W5-F05",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Cheetahs are the fastest land animals, reaching speeds of about 100 kilometers per hour.",
+        "Greyhounds are among the fastest dog breeds.",
+        "Both animals have flexible spines.",
+        "A flexible spine lets an animal stretch its body farther with each stride.",
+        "Cheetahs are wild cats; greyhounds are domesticated dogs."
+      ],
+      "goal": "The student wants to emphasize a similarity between cheetahs and greyhounds.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Cheetahs are wild cats, while greyhounds are domesticated dogs.",
+        "Cheetahs can reach speeds of about 100 kilometers per hour.",
+        "Both cheetahs and greyhounds have flexible spines.",
+        "A flexible spine lets an animal stretch its body farther with each stride."
+      ],
+      "answer": 2,
+      "explanation": "C names both animals and a shared feature.",
+      "distractors": {
+        "A": "A difference.",
+        "B": "About cheetahs only.",
+        "D": "Explains spines in general without naming either animal."
+      },
+      "strategy": "A similarity must name both things.",
+      "evidence": [
+        "similarity between cheetahs and greyhounds",
+        "Both animals have flexible spines."
+      ]
+    },
+    {
+      "id": "SAT-W5-F06",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Lina planted radish seeds in two groups of pots for a science project.",
+        "One group was watered with plain water.",
+        "The other group was watered with salt water.",
+        "After two weeks, 18 of 20 seeds watered with plain water had sprouted.",
+        "Only 5 of 20 seeds watered with salt water had sprouted."
+      ],
+      "goal": "The student wants to present the results of the experiment.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "After two weeks, 18 of 20 plain-water seeds had sprouted, compared with only 5 of 20 salt-water seeds.",
+        "Lina watered one group of radish seeds with plain water and a second group with salt water for two weeks.",
+        "Lina planted radish seeds in two groups of pots for her science project.",
+        "Lina’s experiment proved that salt water prevents all kinds of seeds from growing."
+      ],
+      "answer": 0,
+      "explanation": "Results are what happened: A compares the sprouting numbers for both groups.",
+      "distractors": {
+        "B": "Describes the method, not the results.",
+        "C": "Describes the setup.",
+        "D": "Overgeneralizes: one experiment with radishes cannot prove this about all seeds, and 5 salt-water seeds did sprout."
+      },
+      "strategy": "Results = outcomes (numbers, observations), not methods.",
+      "evidence": [
+        "present the results of the experiment",
+        "18 of 20 seeds watered with plain water had sprouted"
+      ],
+      "passageTitle": "The people, places and data in these notes are fictional."
+    },
+    {
+      "id": "SAT-W5-F07",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Braille is a writing system of raised dots.",
+        "It was developed by Louis Braille in France in the 1820s.",
+        "Louis Braille lost his sight as a child.",
+        "Each Braille character is made of up to six dots.",
+        "Braille allows people who are blind or have low vision to read by touch."
+      ],
+      "goal": "The student wants to explain the purpose of Braille.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Braille was developed by Louis Braille in France in the 1820s.",
+        "Each Braille character is made of up to six raised dots arranged in a small cell.",
+        "Louis Braille, who developed the writing system, lost his sight as a child.",
+        "Braille allows people who are blind or have low vision to read by touch."
+      ],
+      "answer": 3,
+      "explanation": "Purpose = what it is for. D explains that Braille lets people who are blind or have low vision read by touch.",
+      "distractors": {
+        "A": "History, not purpose.",
+        "B": "Structure, not purpose; “arranged in a small cell” is also not in the notes.",
+        "C": "Biography, not purpose."
+      },
+      "strategy": "A purpose goal asks “What is it for?”",
+      "evidence": [
+        "the purpose of Braille",
+        "allows people who are blind or have low vision to read by touch"
+      ]
+    },
+    {
+      "id": "SAT-W5-F08",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Venus is the second planet from the Sun; Earth is the third.",
+        "Venus and Earth are similar in size.",
+        "The average surface temperature on Venus is about 465°C.",
+        "The average surface temperature on Earth is about 15°C.",
+        "Venus has a thick carbon dioxide atmosphere that traps heat."
+      ],
+      "goal": "The student wants to contrast the surface temperatures of Venus and Earth.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Venus and Earth are similar in size.",
+        "The average surface temperature is about 465°C on Venus but only about 15°C on Earth.",
+        "Venus has a thick atmosphere of carbon dioxide that traps heat near the planet’s surface.",
+        "Venus is the second planet from the Sun, and Earth is the third."
+      ],
+      "answer": 1,
+      "explanation": "B gives both temperatures and contrasts them (“but only”).",
+      "distractors": {
+        "A": "A similarity in size.",
+        "C": "Explains Venus’s heat without contrasting it with Earth.",
+        "D": "Contrasts position, not temperature."
+      },
+      "strategy": "Contrast goals need both items and the specific feature named in the goal.",
+      "evidence": [
+        "contrast the surface temperatures of Venus and Earth",
+        "about 465°C",
+        "about 15°C"
+      ]
+    },
+    {
+      "id": "SAT-W5-F09",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Petra is an ancient city in southern Jordan.",
+        "It was the capital of the Nabataean kingdom.",
+        "Many of its buildings were carved directly into rose-colored sandstone cliffs.",
+        "Its most famous building is known as Al-Khazneh, or the Treasury.",
+        "Petra was named a UNESCO World Heritage Site in 1985."
+      ],
+      "goal": "The student wants to describe how many of Petra’s buildings were made.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Petra was the capital of the Nabataean kingdom.",
+        "Petra was named a UNESCO World Heritage Site in 1985.",
+        "Al-Khazneh, also known as the Treasury, is the most famous building in the ancient city of Petra.",
+        "Many of Petra’s buildings were carved directly into sandstone cliffs."
+      ],
+      "answer": 3,
+      "explanation": "“How the buildings were made” is answered by D: they were carved into sandstone cliffs.",
+      "distractors": {
+        "A": "Political role, not construction.",
+        "B": "A modern designation.",
+        "C": "Names a building but not how it was made."
+      },
+      "strategy": "“How” goals need a method or process.",
+      "evidence": [
+        "how many of Petra’s buildings were made",
+        "carved directly into rose-colored sandstone cliffs"
+      ]
+    },
+    {
+      "id": "SAT-W5-F10",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Foundation",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The Al Waha Library of Things lends items to community members.",
+        "Instead of books, it lends tools, camping gear and kitchen equipment.",
+        "Members can borrow up to three items at a time.",
+        "Items can be kept for one week.",
+        "Membership is free for residents."
+      ],
+      "goal": "The student wants to explain what the library lends.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The Al Waha Library of Things lends tools, camping gear and kitchen equipment.",
+        "Members of the Al Waha Library of Things can borrow up to three items at a time for one week.",
+        "Membership in the Al Waha Library of Things is free for all residents.",
+        "Items from the library can be kept for one week."
+      ],
+      "answer": 0,
+      "explanation": "A lists what the library lends.",
+      "distractors": {
+        "B": "Borrowing rules, not what is lent.",
+        "C": "Cost of membership.",
+        "D": "Loan period."
+      },
+      "strategy": "Match the goal’s question word (“what”) to the note that answers it.",
+      "evidence": [
+        "what the library lends",
+        "it lends tools, camping gear and kitchen equipment"
+      ],
+      "passageTitle": "The people, places and data in these notes are fictional."
+    },
+    {
+      "id": "SAT-W5-I01",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Edwin Hubble was an American astronomer.",
+        "In the 1920s, he measured the distances to several galaxies.",
+        "In 1929, he reported that more distant galaxies appear to be moving away from us faster.",
+        "This finding provided key evidence that the universe is expanding.",
+        "The Hubble Space Telescope, launched in 1990, was named after him."
+      ],
+      "goal": "The student wants to emphasize the significance of Hubble’s 1929 finding.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Hubble’s 1929 finding provided key evidence that the universe is expanding.",
+        "In 1929, the American astronomer Edwin Hubble reported that more distant galaxies appear to be moving away from us faster.",
+        "The Hubble Space Telescope, launched in 1990, was named after the astronomer Edwin Hubble.",
+        "In the 1920s, the American astronomer Edwin Hubble measured the distances to several galaxies."
+      ],
+      "answer": 0,
+      "explanation": "Significance = why it mattered. A states that the finding provided key evidence of an expanding universe.",
+      "distractors": {
+        "B": "States the finding but not why it was important.",
+        "C": "An honor named after him, not the significance of the finding.",
+        "D": "Earlier work, not the 1929 finding."
+      },
+      "strategy": "“Significance” asks why something matters; a description of the finding alone is not enough.",
+      "evidence": [
+        "significance of Hubble’s 1929 finding",
+        "provided key evidence that the universe is expanding"
+      ]
+    },
+    {
+      "id": "SAT-W5-I02",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Kufic and Naskh are two styles of Arabic script.",
+        "Kufic is one of the oldest styles.",
+        "Kufic letters are angular, with straight lines and sharp corners.",
+        "Naskh letters are rounded and flowing.",
+        "Naskh became widely used for copying books because it is easy to read."
+      ],
+      "goal": "The student wants to contrast the appearance of the two scripts.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Kufic, one of the oldest styles of Arabic script, is still admired by calligraphers today.",
+        "Naskh became widely used for copying books because it is easy to read.",
+        "Kufic letters are angular, while Naskh letters are rounded and flowing.",
+        "Kufic and Naskh are both well-known styles of Arabic script."
+      ],
+      "answer": 2,
+      "explanation": "Appearance + contrast: C describes how each script looks and sets them against each other.",
+      "distractors": {
+        "A": "“Still admired by calligraphers” is not in the notes, and Naskh is not mentioned.",
+        "B": "About Naskh’s use, not a contrast in appearance.",
+        "D": "A similarity."
+      },
+      "strategy": "Check that a contrast is about the feature the goal names (appearance), not another feature (age or use).",
+      "evidence": [
+        "contrast the appearance of the two scripts",
+        "Kufic letters are angular",
+        "Naskh letters are rounded and flowing."
+      ]
+    },
+    {
+      "id": "SAT-W5-I03",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Farmers in Wadi Sahel tested drip irrigation on half of their fields.",
+        "Drip irrigation delivers water directly to plant roots through small tubes.",
+        "Fields using drip irrigation used 40 percent less water than fields using flood irrigation.",
+        "Crop yields were about the same in both types of fields.",
+        "Installing drip systems required an upfront cost."
+      ],
+      "goal": "The student wants to argue that drip irrigation can save water without reducing harvests.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Drip irrigation delivers water directly to the roots of plants through a network of small tubes.",
+        "Farmers in Wadi Sahel found that installing drip irrigation required an upfront cost.",
+        "In Wadi Sahel, fields that used drip irrigation needed 40 percent less water than other fields.",
+        "In Wadi Sahel, drip irrigation used 40 percent less water than flood irrigation with about the same crop yields."
+      ],
+      "answer": 3,
+      "explanation": "The goal has two parts: saves water AND does not reduce harvests. D includes both: 40 percent less water and about the same yields.",
+      "distractors": {
+        "A": "Explains how drip irrigation works, not its results.",
+        "B": "A cost, which does not support the argument.",
+        "C": "Covers water savings but not harvests, so only half the goal is met."
+      },
+      "strategy": "Count the parts of the goal; the correct choice must satisfy every part.",
+      "evidence": [
+        "save water without reducing harvests",
+        "40 percent less water",
+        "Crop yields were about the same"
+      ],
+      "passageTitle": "The people, places and data in these notes are fictional."
+    },
+    {
+      "id": "SAT-W5-I04",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The astrolabe, the magnetic compass and the sextant are navigation instruments.",
+        "The astrolabe measured the height of stars above the horizon.",
+        "The compass shows direction using a magnetized needle.",
+        "The sextant measured the angle between a star or the Sun and the horizon.",
+        "All three helped sailors find their way at sea."
+      ],
+      "goal": "The student wants to emphasize what the three instruments have in common.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The compass shows direction using a magnetized needle, unlike the astrolabe and the sextant.",
+        "The astrolabe, compass and sextant all helped sailors find their way at sea.",
+        "The sextant measured the angle between a star or the Sun and the horizon.",
+        "While the astrolabe measured the height of stars, the compass used a magnetized needle to show direction."
+      ],
+      "answer": 1,
+      "explanation": "B names all three instruments and their shared function.",
+      "distractors": {
+        "A": "Emphasizes how the compass differs.",
+        "C": "Describes only one instrument.",
+        "D": "Contrasts two instruments."
+      },
+      "strategy": "“In common” = a feature shared by all items named in the goal.",
+      "evidence": [
+        "what the three instruments have in common",
+        "All three helped sailors find their way at sea."
+      ]
+    },
+    {
+      "id": "SAT-W5-I05",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Biomimicry is the practice of designing products based on structures found in nature.",
+        "In 1941, Swiss engineer George de Mestral noticed burrs sticking to his dog’s fur.",
+        "Under a microscope, he saw that burrs have tiny hooks that catch on loops of fur.",
+        "He used this idea to invent Velcro, a hook-and-loop fastener.",
+        "Velcro was patented in the 1950s."
+      ],
+      "goal": "The student wants to define biomimicry and give an example of it.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Biomimicry, designing products based on structures in nature, can be seen in Velcro, which imitates burrs’ tiny hooks.",
+        "In 1941, George de Mestral, a Swiss engineer, invented Velcro after noticing burrs sticking to his dog’s fur during a walk.",
+        "Biomimicry is the practice of designing products based on structures found in nature.",
+        "Velcro, a hook-and-loop fastener, was patented in the 1950s."
+      ],
+      "answer": 0,
+      "explanation": "The goal has two parts, a definition and an example. A defines biomimicry and gives Velcro as an example.",
+      "distractors": {
+        "B": "An example without a definition (and “during a walk” is not in the notes).",
+        "C": "A definition without an example.",
+        "D": "Neither a definition nor an explanation of why Velcro is an example."
+      },
+      "strategy": "“Define and give an example” = two required parts.",
+      "evidence": [
+        "define biomimicry and give an example",
+        "designing products based on structures found in nature"
+      ]
+    },
+    {
+      "id": "SAT-W5-I06",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Voyager 1 is a space probe launched by NASA in 1977.",
+        "It flew past Jupiter in 1979 and Saturn in 1980.",
+        "In 2012, it became the first human-made object to enter interstellar space.",
+        "Interstellar space is the region beyond the heliosphere, the bubble of solar wind around the Sun.",
+        "It continued to send data to Earth decades after launch."
+      ],
+      "goal": "The student wants to emphasize Voyager 1’s achievement in 2012.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Voyager 1, launched by NASA in 1977, flew past Jupiter in 1979 and Saturn in 1980.",
+        "Interstellar space is the region beyond the heliosphere, the bubble of solar wind that surrounds the Sun.",
+        "Voyager 1 continued to send data back to Earth decades after its launch.",
+        "In 2012, Voyager 1 became the first human-made object to enter interstellar space."
+      ],
+      "answer": 3,
+      "explanation": "D states the 2012 achievement: first human-made object in interstellar space.",
+      "distractors": {
+        "A": "Earlier achievements (1979–1980).",
+        "B": "Defines a term without mentioning the probe.",
+        "C": "Longevity, not the 2012 achievement."
+      },
+      "strategy": "Match the date in the goal.",
+      "evidence": [
+        "achievement in 2012",
+        "first human-made object to enter interstellar space"
+      ]
+    },
+    {
+      "id": "SAT-W5-I07",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The Harbor Science Museum surveyed visitors about a new interactive exhibit.",
+        "85 percent of visitors who completed the survey rated the exhibit “excellent.”",
+        "Only visitors who chose to stop at a survey kiosk completed the survey.",
+        "About 300 visitors completed the survey."
+      ],
+      "goal": "The student wants to present the survey result while acknowledging a limitation of the survey.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "About 300 visitors completed a survey about the Harbor Science Museum’s new interactive exhibit.",
+        "The Harbor Science Museum’s new exhibit was rated “excellent” by 85 percent of all of its visitors.",
+        "Of the visitors who chose to stop at a kiosk and take the survey, 85 percent rated the exhibit “excellent.”",
+        "Visitors who stopped at a kiosk at the Harbor Science Museum completed a survey about its new interactive exhibit."
+      ],
+      "answer": 2,
+      "explanation": "C gives the result (85 percent rated it excellent) and the limitation (only visitors who chose to stop at the kiosk took part).",
+      "distractors": {
+        "A": "Gives the sample size but not the result.",
+        "B": "Overstates the result as “all of its visitors” and ignores the limitation.",
+        "D": "Describes the method without the result."
+      },
+      "strategy": "When a goal mentions a limitation, check whether a choice overstates who the data represent.",
+      "evidence": [
+        "acknowledging a limitation of the survey",
+        "Only visitors who chose to stop at a survey kiosk completed the survey."
+      ],
+      "passageTitle": "The people, places and data in these notes are fictional."
+    },
+    {
+      "id": "SAT-W5-I08",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The Aral Sea is located between Kazakhstan and Uzbekistan.",
+        "It was once one of the four largest lakes in the world.",
+        "Beginning in the 1960s, the rivers that fed it were diverted to irrigate cotton fields.",
+        "With less water flowing in, the sea shrank dramatically.",
+        "Fishing communities that depended on the sea suffered."
+      ],
+      "goal": "The student wants to explain the main cause of the Aral Sea’s shrinking.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The Aral Sea, between Kazakhstan and Uzbekistan, was once one of the four largest lakes in the world.",
+        "The Aral Sea shrank after the rivers feeding it were diverted to irrigate cotton fields.",
+        "Fishing communities suffered as the Aral Sea shrank dramatically.",
+        "Beginning in the 1960s, cotton fields were irrigated in the region around the Aral Sea."
+      ],
+      "answer": 1,
+      "explanation": "B links the cause (river diversion) to the effect (shrinking).",
+      "distractors": {
+        "A": "Background on size and location.",
+        "C": "An effect of the shrinking, not its cause.",
+        "D": "Mentions irrigation but does not connect it to the sea’s water supply or shrinking."
+      },
+      "strategy": "Cause goals need the cause–effect link, not just the cause or the effect alone.",
+      "evidence": [
+        "the main cause of the Aral Sea’s shrinking",
+        "the rivers that fed it were diverted"
+      ]
+    },
+    {
+      "id": "SAT-W5-I09",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The Doppler effect is a change in the frequency of a wave caused by the motion of its source.",
+        "When a sound source moves toward a listener, the pitch seems higher.",
+        "When the source moves away, the pitch seems lower.",
+        "The effect is named after the Austrian physicist Christian Doppler.",
+        "A passing ambulance siren is a common example."
+      ],
+      "goal": "The student wants to explain the Doppler effect using a familiar example.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The Doppler effect is named after Christian Doppler, an Austrian physicist.",
+        "The Doppler effect is a change in the frequency of a wave that is caused by the motion of the wave’s source.",
+        "A siren sounds higher as an ambulance approaches and lower as it moves away: the Doppler effect.",
+        "Ambulance sirens are among the most familiar sounds heard on city streets."
+      ],
+      "answer": 2,
+      "explanation": "C explains the effect (higher pitch approaching, lower pitch leaving) through a familiar example, the ambulance siren.",
+      "distractors": {
+        "A": "Names the scientist, but does not explain the effect.",
+        "B": "A definition without a familiar example.",
+        "D": "Mentions sirens but does not explain the Doppler effect; “most familiar sounds” is not in the notes."
+      },
+      "strategy": "“Using an example” means the example must actually illustrate the concept.",
+      "evidence": [
+        "using a familiar example",
+        "A passing ambulance siren is a common example."
+      ]
+    },
+    {
+      "id": "SAT-W5-I10",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Intermediate",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "One Thousand and One Nights is a collection of Middle Eastern stories.",
+        "In it, Shahrazad tells stories night after night to King Shahryar.",
+        "The Canterbury Tales was written by Geoffrey Chaucer in the late 1300s.",
+        "In it, pilgrims traveling to Canterbury take turns telling stories.",
+        "Both works use a frame story: a main story that contains other stories."
+      ],
+      "goal": "The student wants to emphasize a structural similarity between the two works.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The Canterbury Tales, written by Geoffrey Chaucer in the late 1300s, features pilgrims traveling to Canterbury.",
+        "One Thousand and One Nights and The Canterbury Tales both use a frame story containing other stories.",
+        "One Thousand and One Nights is a Middle Eastern collection, while The Canterbury Tales is an English work.",
+        "In One Thousand and One Nights, Shahrazad tells stories night after night to King Shahryar."
+      ],
+      "answer": 1,
+      "explanation": "Structure = how a work is organized. B names both works and their shared frame-story structure.",
+      "distractors": {
+        "A": "Describes one work only.",
+        "C": "A difference in origin.",
+        "D": "Describes one work’s plot."
+      },
+      "strategy": "“Structural” refers to organization, not plot or origin.",
+      "evidence": [
+        "structural similarity between the two works",
+        "Both works use a frame story"
+      ]
+    },
+    {
+      "id": "SAT-W5-A01",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Greenland sharks live in the cold, deep waters of the North Atlantic and Arctic.",
+        "Scientists cannot determine their age using growth rings, as they do for some fish.",
+        "In a 2016 study, researchers instead used radiocarbon dating on proteins in the sharks’ eye lenses, which form before birth.",
+        "The study estimated that the largest shark examined was at least 272 years old.",
+        "Greenland sharks may be the longest-living vertebrates known."
+      ],
+      "goal": "The student wants to explain how researchers estimated the sharks’ ages.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Greenland sharks, which live in the cold waters of the North Atlantic and Arctic, may be the longest-living vertebrates known.",
+        "One Greenland shark examined in a 2016 study was estimated to be at least 272 years old.",
+        "Researchers radiocarbon-dated proteins in the sharks’ eye lenses, which form before birth.",
+        "Unlike some fish, Greenland sharks cannot be aged by counting growth rings."
+      ],
+      "answer": 2,
+      "explanation": "“How” asks for the method: C describes radiocarbon dating of eye-lens proteins.",
+      "distractors": {
+        "A": "A conclusion about lifespan, not the method.",
+        "B": "A result, not the method.",
+        "D": "Says what could not be used, not what was used."
+      },
+      "strategy": "Distinguish method (how), result (what was found) and significance (why it matters).",
+      "evidence": [
+        "how researchers estimated the sharks’ ages",
+        "used radiocarbon dating on proteins in the sharks’ eye lenses"
+      ]
+    },
+    {
+      "id": "SAT-W5-A02",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The town of Riverbend tested a four-day work week for city employees.",
+        "Employee surveys showed higher job satisfaction.",
+        "Sick days decreased by 20 percent.",
+        "Some residents complained that city offices were closed on Fridays.",
+        "The town council will vote on whether to continue the program."
+      ],
+      "goal": "The student wants to present a benefit of Riverbend’s program as well as a concern about it.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Riverbend’s four-day week cut sick days by 20 percent, though some residents disliked Friday office closures.",
+        "Riverbend’s four-day week led to higher job satisfaction and 20 percent fewer sick days among city employees.",
+        "Some Riverbend residents complained that city offices were closed on Fridays, and the council will soon vote on the program.",
+        "Riverbend tested a four-day work week, which employees and residents both strongly supported."
+      ],
+      "answer": 0,
+      "explanation": "A includes one benefit (20 percent fewer sick days) and one concern (residents disliked Friday closures).",
+      "distractors": {
+        "B": "Two benefits and no concern.",
+        "C": "A concern and the upcoming vote, but no benefit.",
+        "D": "Contradicts the notes: some residents complained."
+      },
+      "strategy": "Balanced goals (benefit + concern) need one of each; two of the same kind is not enough.",
+      "evidence": [
+        "a benefit of Riverbend’s program as well as a concern",
+        "Sick days decreased by 20 percent.",
+        "Some residents complained"
+      ],
+      "passageTitle": "The people, places and data in these notes are fictional."
+    },
+    {
+      "id": "SAT-W5-A03",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Desert locusts usually live alone in a “solitary” phase.",
+        "After heavy rains, vegetation grows and locust numbers increase.",
+        "When locusts become crowded, they change behavior and color, entering a “gregarious” phase.",
+        "Gregarious locusts form swarms that can travel long distances and destroy crops.",
+        "A single swarm can contain millions of locusts."
+      ],
+      "goal": "The student wants to explain the sequence of events that can lead to a locust swarm.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Desert locust swarms can travel long distances, destroy crops and contain millions of insects.",
+        "Rains bring vegetation and more locusts; crowded locusts turn gregarious and form swarms.",
+        "Desert locusts change behavior and color when they become crowded, entering what is called a “gregarious” phase.",
+        "Desert locusts usually live alone, unlike the millions of insects that can be found in a single swarm."
+      ],
+      "answer": 1,
+      "explanation": "A sequence must show the steps in order: rain → more vegetation and locusts → crowding → gregarious phase → swarms. B gives that chain.",
+      "distractors": {
+        "A": "Describes swarms, not how they form.",
+        "C": "Gives one step of the sequence only.",
+        "D": "Contrasts solitary locusts with swarms but gives no sequence."
+      },
+      "strategy": "Sequence goals need multiple linked steps, in order.",
+      "evidence": [
+        "the sequence of events that can lead to a locust swarm",
+        "After heavy rains, vegetation grows and locust numbers increase."
+      ]
+    },
+    {
+      "id": "SAT-W5-A04",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The Old Port Memory Project is an oral history program.",
+        "It records interviews with older residents about life in the harbor district.",
+        "The project needs volunteers to transcribe recordings.",
+        "Volunteers can work from home for as little as two hours a month.",
+        "No previous experience is required; training is provided."
+      ],
+      "goal": "The student wants to encourage readers with busy schedules to volunteer.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The Old Port Memory Project records interviews with older residents about their memories of life in the harbor district.",
+        "The Old Port Memory Project needs volunteers to transcribe its recordings.",
+        "Volunteers for the Old Port Memory Project receive training, so no previous experience of any kind is required.",
+        "Busy? Help the Old Port Memory Project by transcribing from home for as little as two hours a month."
+      ],
+      "answer": 3,
+      "explanation": "Readers with busy schedules need to know the commitment is small and flexible. D speaks to busy readers and gives the relevant details: from home, as little as two hours a month.",
+      "distractors": {
+        "A": "Describes the project without encouraging anyone to volunteer.",
+        "B": "Makes a request but does not address busy schedules.",
+        "C": "Addresses lack of experience, not lack of time."
+      },
+      "strategy": "Identify the audience in the goal and choose the note that answers that audience’s main concern.",
+      "evidence": [
+        "readers with busy schedules",
+        "as little as two hours a month"
+      ],
+      "passageTitle": "The people, places and data in these notes are fictional."
+    },
+    {
+      "id": "SAT-W5-A05",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Wadi Noor opened protected bike lanes on its main avenue in 2024.",
+        "In 2023, residents made about 12,400 bike trips per month on the avenue.",
+        "In 2025, residents made about 18,600 bike trips per month on the avenue.",
+        "Car traffic on the avenue decreased slightly."
+      ],
+      "goal": "The student wants to describe the change in bike trips accurately.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "After protected lanes opened, monthly bike trips on Wadi Noor’s main avenue more than doubled within two years.",
+        "Monthly bike trips on Wadi Noor’s main avenue rose from about 12,400 in 2023 to about 18,600 in 2025.",
+        "Car traffic on Wadi Noor’s main avenue decreased slightly after protected bike lanes were opened in 2024.",
+        "Protected bike lanes led most residents of Wadi Noor to give up their cars entirely."
+      ],
+      "answer": 1,
+      "explanation": "B reports the change exactly: from about 12,400 to about 18,600 trips per month, an increase of about 6,200 (about 50 percent).",
+      "distractors": {
+        "A": "Inaccurate: doubling 12,400 would give 24,800, but trips reached only about 18,600.",
+        "C": "About car traffic, not bike trips.",
+        "D": "Unsupported: the notes say car traffic decreased only slightly."
+      },
+      "strategy": "When a goal says “accurately,” check every number and every comparison word (doubled, tripled, most) against the notes.",
+      "evidence": [
+        "describe the change in bike trips accurately",
+        "about 12,400 bike trips",
+        "about 18,600 bike trips"
+      ],
+      "passageTitle": "The people, places and data in these notes are fictional."
+    },
+    {
+      "id": "SAT-W5-A06",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "In 1968, Spencer Silver, a chemist at 3M, was trying to develop a very strong adhesive.",
+        "Instead, he created a weak adhesive that could stick to surfaces and be removed easily.",
+        "Years later, his colleague Art Fry used the adhesive to make bookmarks that would not fall out of his hymnbook.",
+        "The product was eventually sold as Post-it Notes."
+      ],
+      "goal": "The student wants to contrast what Silver set out to create with what he actually created.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Spencer Silver’s adhesive was eventually used to create the product sold as Post-it Notes.",
+        "Art Fry used Spencer Silver’s adhesive to make bookmarks that would not fall out of his hymnbook.",
+        "Silver set out to make a very strong adhesive but instead created a weak, easily removed one.",
+        "In 1968, Spencer Silver, a chemist at 3M, was trying to develop a very strong adhesive."
+      ],
+      "answer": 2,
+      "explanation": "C states both the intention (very strong adhesive) and the outcome (weak and easily removed), linked by “but instead.”",
+      "distractors": {
+        "A": "Describes a later product, not the contrast.",
+        "B": "Describes a colleague’s use of the adhesive.",
+        "D": "Gives the intention only."
+      },
+      "strategy": "Intended-vs-actual goals need both halves and a contrast word.",
+      "evidence": [
+        "contrast what Silver set out to create with what he actually created",
+        "Instead, he created a weak adhesive"
+      ]
+    },
+    {
+      "id": "SAT-W5-A07",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "The Moon does not produce its own light; it reflects sunlight.",
+        "At any time, half of the Moon is lit by the Sun.",
+        "As the Moon orbits Earth, we see different portions of its lit half.",
+        "This changing view produces the Moon’s phases.",
+        "A common misconception is that Earth’s shadow causes the phases."
+      ],
+      "goal": "The student wants to correct a common misconception about the cause of the Moon’s phases.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "The Moon’s phases are caused not by Earth’s shadow but by our changing view of its sunlit half.",
+        "Because the Moon reflects sunlight rather than producing its own light, half of the Moon is always lit by the Sun at any given time.",
+        "Many people mistakenly believe that Earth’s shadow is what causes the phases of the Moon.",
+        "As the Moon orbits Earth, we see different portions of it."
+      ],
+      "answer": 0,
+      "explanation": "Correcting a misconception requires naming the wrong idea and replacing it. A rejects “Earth’s shadow” and states the actual cause: our changing view of the sunlit half.",
+      "distractors": {
+        "B": "Accurate background, but it neither names the misconception nor explains the phases.",
+        "C": "Names the misconception but does not correct it.",
+        "D": "Gives part of the explanation without addressing the misconception."
+      },
+      "strategy": "“Correct a misconception” = wrong idea + right idea.",
+      "evidence": [
+        "correct a common misconception",
+        "A common misconception is that Earth’s shadow causes the phases."
+      ]
+    },
+    {
+      "id": "SAT-W5-A08",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Maple Valley moved its high school start time from 7:30 a.m. to 8:30 a.m.",
+        "In the following year, average attendance rose from 91 percent to 94 percent.",
+        "Students reported getting about 40 more minutes of sleep per night.",
+        "The district also hired new counselors that same year."
+      ],
+      "goal": "The student wants to cautiously suggest that other districts consider a later start time, acknowledging that the evidence is limited.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Maple Valley’s later start time caused attendance to rise from 91 to 94 percent, which proves that every district should adopt it.",
+        "Maple Valley moved its high school start time from 7:30 a.m. to 8:30 a.m.",
+        "After Maple Valley hired new counselors, average attendance rose from 91 percent to 94 percent.",
+        "Maple Valley’s later start was followed by more sleep and better attendance, though counselors were also hired; others may consider it."
+      ],
+      "answer": 3,
+      "explanation": "The goal requires a suggestion (“may consider it”), cautious wording (“was followed by,” not “caused”) and an acknowledgment of limited evidence (counselors were hired the same year, so the start time may not be the only cause). D does all three.",
+      "distractors": {
+        "A": "Not cautious: “caused” and “proves… every district” overstate one district’s results.",
+        "B": "Describes the change but makes no suggestion.",
+        "C": "Credits the counselors and makes no suggestion about start times."
+      },
+      "strategy": "Words such as “cautiously” and “acknowledging” are part of the goal; strong words like “proves” fail it.",
+      "evidence": [
+        "cautiously suggest",
+        "The district also hired new counselors that same year."
+      ],
+      "passageTitle": "The people, places and data in these notes are fictional."
+    },
+    {
+      "id": "SAT-W5-A09",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Al-Biruni was an eleventh-century scholar from Central Asia.",
+        "He estimated the radius of Earth.",
+        "Earlier estimates required measuring the Sun’s angle at two distant locations.",
+        "Al-Biruni instead used a single mountain: he measured its height and the angle down to the horizon from its peak.",
+        "His estimate was close to modern values."
+      ],
+      "goal": "The student wants to emphasize what was innovative about al-Biruni’s method.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Unlike earlier methods that needed measurements at two distant places, al-Biruni’s needed just one mountain.",
+        "Al-Biruni, an eleventh-century scholar, produced an estimate of Earth’s radius close to modern values.",
+        "Al-Biruni measured a mountain’s height and the angle down to the horizon from its peak, producing an estimate of Earth’s radius close to modern values.",
+        "Earlier estimates of Earth’s radius required measuring the Sun’s angle at two distant locations."
+      ],
+      "answer": 0,
+      "explanation": "Innovation means what was new compared with earlier work. A contrasts earlier methods (two distant locations) with al-Biruni’s (one mountain).",
+      "distractors": {
+        "B": "Gives the accuracy of the result, not what was new about the method.",
+        "C": "Describes the method in detail but does not show how it differed from earlier methods, so the innovation is not emphasized.",
+        "D": "Describes only the earlier methods."
+      },
+      "strategy": "“Innovative” implies a comparison with what came before; the longest, most detailed choice can still miss that comparison.",
+      "evidence": [
+        "what was innovative about al-Biruni’s method",
+        "Earlier estimates required measuring the Sun’s angle at two distant locations."
+      ]
+    },
+    {
+      "id": "SAT-W5-A10",
+      "exam": "SAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Expression of Ideas",
+      "skill": "Rhetorical Synthesis",
+      "difficulty": "Advanced",
+      "format": "research-notes",
+      "passage": "While researching a topic, a student has taken the following notes:",
+      "notes": [
+        "Weather describes atmospheric conditions, such as temperature and rainfall, at a particular time and place.",
+        "Weather can change from hour to hour.",
+        "Climate describes the average weather conditions in a region over a long period, usually 30 years or more.",
+        "A single cold day does not indicate a change in climate."
+      ],
+      "goal": "The student wants to explain how weather and climate differ in the time periods they describe.",
+      "stem": "Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "choices": [
+        "Weather describes atmospheric conditions, such as temperature and rainfall, at a particular time and place.",
+        "A single cold day does not indicate that the climate of a region has changed.",
+        "Both weather and climate describe atmospheric conditions such as temperature and rainfall.",
+        "Weather can change hourly, whereas climate reflects average conditions over 30 years or more."
+      ],
+      "answer": 3,
+      "explanation": "D contrasts the time scales: hours for weather, 30 years or more for climate.",
+      "distractors": {
+        "A": "Defines weather only.",
+        "B": "Implies a difference but does not state either time period.",
+        "C": "States a similarity."
+      },
+      "strategy": "A difference goal with a named feature (time periods) needs both items described on that feature.",
+      "evidence": [
+        "differ in the time periods they describe",
+        "usually 30 years or more"
+      ]
+    }
+  ]
+}

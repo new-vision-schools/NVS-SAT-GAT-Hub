@@ -1,0 +1,1345 @@
+{
+  "meta": {
+    "exam": "SAT",
+    "week": 6,
+    "skill": "Boundaries",
+    "note": "Original Digital SAT-style conventions items written for New Vision Schools. Not official College Board material."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "SAT-W6-D01",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "diagnostic",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "comma with coordinating conjunction",
+      "passage": "Coral reefs cover less than one percent of the ocean ______ support roughly a quarter of all known marine species.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "floor yet they",
+        "floor, they",
+        "floor, yet they",
+        "floor, yet, they"
+      ],
+      "answer": 2,
+      "explanation": "“Coral reefs cover less than one percent of the ocean floor” is an independent clause, and so is “they support roughly a quarter of all known marine species.” Two independent clauses can be joined with a comma plus a coordinating conjunction (for, and, nor, but, or, yet, so): “floor, yet they.”",
+      "distractors": {
+        "A": "Two independent clauses joined by “yet” need a comma before the conjunction; without it the sentence is a run-on.",
+        "B": "A comma alone cannot join two independent clauses (comma splice).",
+        "D": "No comma belongs after the conjunction “yet.”"
+      },
+      "strategy": "When a coordinating conjunction joins two independent clauses, put a comma before it and nothing after it.",
+      "evidence": [
+        "Coral reefs cover less than one percent of the ocean",
+        "support roughly a quarter of all known marine species"
+      ]
+    },
+    {
+      "id": "SAT-W6-M01",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "modeled",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "semicolon with conjunctive adverb",
+      "passage": "Satellites can now measure sea-surface temperatures across the entire ocean every ______ forecasters can detect the conditions that lead to tropical storms far earlier than before.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "day, as a result,",
+        "day; as a result,",
+        "day as a result,",
+        "day, as a result;"
+      ],
+      "answer": 1,
+      "explanation": "Before the blank: “Satellites can now measure sea-surface temperatures across the entire ocean every day” is an independent clause. After it: “forecasters can detect the conditions…” is another independent clause. “As a result” is a transitional phrase (a conjunctive adverb), not a coordinating conjunction, so the clauses need a semicolon (or period) before it and a comma after it.",
+      "distractors": {
+        "A": "Comma splice: “as a result” is not a conjunction, so a comma cannot join the two independent clauses.",
+        "C": "Run-on: nothing separates the two independent clauses.",
+        "D": "This attaches “as a result” to the first clause, which makes the cause-and-effect relationship illogical, and leaves the boundary in the wrong place."
+      },
+      "strategy": "Transitional words such as however, therefore, as a result and for example do not join clauses; put a semicolon or period before them.",
+      "evidence": [
+        "Satellites can now measure sea-surface temperatures across the entire ocean every",
+        "forecasters can detect the conditions that lead to tropical storms"
+      ],
+      "steps": [
+        {
+          "title": "Identify the structures around the blank",
+          "text": "Read the whole text with the blank. The choices differ only in punctuation around “as a result,” so this is a sentence-boundary question. Mark what comes before and after the blank.",
+          "highlight": [
+            {
+              "text": "Satellites can now measure sea-surface temperatures across the entire ocean every",
+              "kind": "ind",
+              "label": "clause 1"
+            },
+            {
+              "text": "forecasters can detect the conditions that lead to tropical storms far earlier than before",
+              "kind": "ind",
+              "label": "clause 2"
+            }
+          ]
+        },
+        {
+          "title": "Decide whether each clause is independent",
+          "text": "Clause 1 has a subject (Satellites) and a verb (can measure) and can stand alone. Clause 2 has a subject (forecasters) and a verb (can detect) and can also stand alone. Both are independent clauses.",
+          "highlight": [
+            {
+              "text": "Satellites",
+              "kind": "key",
+              "label": "subject"
+            },
+            {
+              "text": "can now measure",
+              "kind": "key",
+              "label": "verb"
+            },
+            {
+              "text": "forecasters",
+              "kind": "key",
+              "label": "subject"
+            },
+            {
+              "text": "can detect",
+              "kind": "key",
+              "label": "verb"
+            }
+          ]
+        },
+        {
+          "title": "Establish the required boundary",
+          "text": "Two independent clauses need a period, a semicolon, or a comma + coordinating conjunction. “As a result” is a transition, not a conjunction (for, and, nor, but, or, yet, so). So: semicolon before “as a result,” comma after it.",
+          "highlight": [
+            {
+              "text": "Satellites can now measure sea-surface temperatures across the entire ocean every",
+              "kind": "ind",
+              "label": "clause 1"
+            },
+            {
+              "text": "forecasters can detect the conditions that lead to tropical storms far earlier than before",
+              "kind": "ind",
+              "label": "clause 2"
+            }
+          ]
+        },
+        {
+          "title": "Eliminate choices that create errors",
+          "text": "A comma before “as a result” creates a comma splice. No punctuation creates a run-on. A semicolon after “as a result” puts the boundary in the wrong place and attaches the transition to the wrong clause.",
+          "eliminate": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and state the transferable rule",
+          "text": "“…across the entire ocean every day; as a result, forecasters can detect…” Rule: independent clause; transition, independent clause.",
+          "highlightChoices": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W6-M02",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "modeled",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "matching dashes around a nonessential element",
+      "passage": "The Atacama Desert in northern Chile—where some weather stations have never recorded measurable ______ attracts astronomers because its dry, clear skies are ideal for observing distant galaxies.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "rainfall—",
+        "rainfall,",
+        "rainfall",
+        "rainfall;"
+      ],
+      "answer": 0,
+      "explanation": "The main clause is “The Atacama Desert in northern Chile… attracts astronomers.” The words “where some weather stations have never recorded measurable rainfall” interrupt it. Because the interruption opens with a dash, it must close with a matching dash so the subject reconnects to its verb.",
+      "distractors": {
+        "B": "A nonessential element that opens with a dash must close with a dash, not a comma.",
+        "C": "Without a closing dash, the interrupting clause runs straight into the main verb “attracts.”",
+        "D": "A semicolon would separate the subject “The Atacama Desert” from its verb “attracts,” leaving two fragments."
+      },
+      "strategy": "Interrupting (nonessential) elements are enclosed by a matching pair: two commas, two dashes or two parentheses.",
+      "evidence": [
+        "The Atacama Desert in northern Chile",
+        "attracts astronomers"
+      ],
+      "steps": [
+        {
+          "title": "Identify the structures around the blank",
+          "text": "The blank comes at the end of a long interruption that began with a dash. Find the main clause first, then the interrupting element.",
+          "highlight": [
+            {
+              "text": "where some weather stations have never recorded measurable",
+              "kind": "dep",
+              "label": "interrupting clause"
+            }
+          ]
+        },
+        {
+          "title": "Find the main clause’s subject and verb",
+          "text": "Subject: “The Atacama Desert in northern Chile.” Verb: “attracts.” Everything between them is extra information that could be removed.",
+          "highlight": [
+            {
+              "text": "The Atacama Desert in northern Chile",
+              "kind": "key",
+              "label": "subject"
+            },
+            {
+              "text": "attracts",
+              "kind": "key",
+              "label": "verb"
+            },
+            {
+              "text": "where some weather stations have never recorded measurable",
+              "kind": "dep",
+              "label": "nonessential"
+            }
+          ]
+        },
+        {
+          "title": "Establish the required punctuation",
+          "text": "The interruption opened with a dash, so it must close with a dash. Test it: remove the interruption — “The Atacama Desert in northern Chile attracts astronomers…” — and the sentence still works.",
+          "highlight": [
+            {
+              "text": "The Atacama Desert in northern Chile",
+              "kind": "key",
+              "label": "subject"
+            },
+            {
+              "text": "attracts",
+              "kind": "key",
+              "label": "verb"
+            }
+          ]
+        },
+        {
+          "title": "Eliminate choices that create errors",
+          "text": "A comma mismatches the opening dash. No punctuation leaves the interruption open. A semicolon would split the subject from its verb.",
+          "eliminate": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and state the transferable rule",
+          "text": "“…never recorded measurable rainfall— attracts…” closes the pair. Rule: whatever opens an interruption must close it.",
+          "highlightChoices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W6-G01",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "guided",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "comma with coordinating conjunction",
+      "passage": "The first public libraries in the city opened in the ______ many residents still could not borrow books because membership fees were too high.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "1880s but,",
+        "1880s,",
+        "1880s but",
+        "1880s, but"
+      ],
+      "answer": 3,
+      "explanation": "“The first public libraries in the city opened in the 1880s” and “many residents still could not borrow books…” are both independent clauses. Join them with a comma + “but.”",
+      "distractors": {
+        "A": "The comma belongs before the conjunction, not after it.",
+        "B": "A comma alone between two independent clauses creates a comma splice.",
+        "C": "Without a comma before “but,” two independent clauses run together."
+      },
+      "strategy": "Independent clause, + conjunction + independent clause.",
+      "evidence": [
+        "The first public libraries in the city opened in the",
+        "many residents still could not borrow books"
+      ]
+    },
+    {
+      "id": "SAT-W6-G02",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "guided",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "comma after introductory dependent clause",
+      "passage": "Although the bridge had been designed to carry ______ engineers later strengthened it for heavy trucks.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "trains,",
+        "trains;",
+        "trains.",
+        "trains"
+      ],
+      "answer": 0,
+      "explanation": "“Although the bridge had been designed to carry trains” is a dependent clause (it begins with “although”). It introduces the independent clause “engineers later strengthened it…,” so a comma separates them.",
+      "distractors": {
+        "B": "A semicolon must join two independent clauses, but “Although… trains” is dependent.",
+        "C": "A period would leave “Although the bridge had been designed to carry trains” as a fragment.",
+        "D": "An introductory dependent clause is followed by a comma before the main clause."
+      },
+      "strategy": "Introductory dependent clause, + main clause. Never use a semicolon or period after a dependent clause.",
+      "evidence": [
+        "Although the bridge had been designed to carry",
+        "engineers later strengthened it for heavy trucks"
+      ]
+    },
+    {
+      "id": "SAT-W6-G03",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "guided",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "colon introducing an explanation",
+      "passage": "The museum’s new exhibit has a single, surprising ______ the history of salt and its role in trade, food preservation and politics.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "theme, it is",
+        "theme; which is",
+        "theme:",
+        "theme, and"
+      ],
+      "answer": 2,
+      "explanation": "The text before the blank is a complete independent clause that announces “a single, surprising theme.” What follows names that theme. A colon introduces an explanation or example after a complete clause.",
+      "distractors": {
+        "A": "Comma splice: “it is the history…” is an independent clause joined by a comma alone.",
+        "B": "A semicolon must be followed by an independent clause; “which is…” is dependent.",
+        "D": "“And” must join two clauses, but “the history of salt…” has no verb, so the sentence breaks down."
+      },
+      "strategy": "Use a colon only after a complete independent clause, to introduce what that clause promises (a list, an example, an explanation).",
+      "evidence": [
+        "The museum’s new exhibit has a single, surprising"
+      ]
+    },
+    {
+      "id": "SAT-W6-G04",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "guided",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "essential appositive (no commas)",
+      "passage": "The Palestinian ______ published more than twenty collections of poetry during his lifetime.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "poet Mahmoud Darwish,",
+        "poet Mahmoud Darwish",
+        "poet, Mahmoud Darwish,",
+        "poet, Mahmoud Darwish"
+      ],
+      "answer": 1,
+      "explanation": "“The Palestinian poet” could be many people; the name is needed to identify which one. An essential (restrictive) appositive takes no commas: “The Palestinian poet Mahmoud Darwish published…”",
+      "distractors": {
+        "A": "One comma separates the subject from its verb “published.”",
+        "C": "Commas would make the name nonessential, but “The Palestinian poet” alone does not identify which poet is meant.",
+        "D": "An opening comma with no closing comma splits the subject."
+      },
+      "strategy": "If removing the phrase leaves the sentence unclear about who or what is meant, the phrase is essential: no commas.",
+      "evidence": [
+        "The Palestinian",
+        "published more than twenty collections of poetry"
+      ]
+    },
+    {
+      "id": "SAT-W6-G05",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "guided",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "period between independent clauses (capitalization)",
+      "passage": "Some desert plants open their pores only at night, when cooler air reduces water ______ trick allows them to survive in places where daytime temperatures exceed 45°C.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "loss, this",
+        "loss this",
+        "loss. this",
+        "loss. This"
+      ],
+      "answer": 3,
+      "explanation": "The first sentence ends at “loss” (its last part, “when cooler air reduces water loss,” is a dependent clause attached to the main clause). “This trick allows them to survive…” is a new independent clause, so a period and a capital letter are needed.",
+      "distractors": {
+        "A": "Comma splice: “this trick allows them…” is an independent clause.",
+        "B": "Run-on sentence: no boundary between the two independent clauses.",
+        "C": "A new sentence must begin with a capital letter."
+      },
+      "strategy": "A period between independent clauses must be followed by a capital letter.",
+      "evidence": [
+        "Some desert plants open their pores only at night",
+        "trick allows them to survive"
+      ]
+    },
+    {
+      "id": "SAT-W6-X01",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "exit",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "semicolon with conjunctive adverb",
+      "passage": "Early electric cars were quiet and easy to ______ cheap gasoline and longer driving ranges soon made gasoline cars more popular.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "drive, however,",
+        "drive; however,",
+        "drive however",
+        "drive; however"
+      ],
+      "answer": 1,
+      "explanation": "Both “Early electric cars were quiet and easy to drive” and “cheap gasoline and longer driving ranges soon made gasoline cars more popular” are independent. “However” is a conjunctive adverb, so it needs a semicolon before it and a comma after it.",
+      "distractors": {
+        "A": "Comma splice: “however” is a transition, not a conjunction.",
+        "C": "Run-on: nothing separates the two independent clauses.",
+        "D": "A comma is needed after “however” when it begins a clause."
+      },
+      "strategy": "Independent clause; however, independent clause.",
+      "evidence": [
+        "Early electric cars were quiet and easy to",
+        "soon made gasoline cars more popular"
+      ]
+    },
+    {
+      "id": "SAT-W6-F01",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "semicolon between independent clauses",
+      "passage": "Sand dunes move slowly across the ______ shapes change as the wind carries grains of sand from one side to the other.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "desert; their",
+        "desert, their",
+        "desert their",
+        "desert; and their"
+      ],
+      "answer": 0,
+      "explanation": "“Sand dunes move slowly across the desert” and “their shapes change as the wind carries grains of sand…” are both independent clauses. A semicolon joins them.",
+      "distractors": {
+        "B": "Comma splice: two independent clauses cannot be joined with a comma alone.",
+        "C": "Run-on: the two clauses need a boundary.",
+        "D": "After a semicolon, the coordinating conjunction “and” is unnecessary and creates an error."
+      },
+      "strategy": "A semicolon works like a period: both sides must be complete sentences.",
+      "evidence": [
+        "Sand dunes move slowly across the",
+        "shapes change as the wind carries grains of sand"
+      ]
+    },
+    {
+      "id": "SAT-W6-F02",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "comma with coordinating conjunction",
+      "passage": "The volunteers planted two hundred trees along the ______ local students agreed to water them through the summer.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "riverbank and,",
+        "riverbank,",
+        "riverbank; and,",
+        "riverbank, and"
+      ],
+      "answer": 3,
+      "explanation": "Two independent clauses (“The volunteers planted…” and “local students agreed…”) are joined with a comma before “and.”",
+      "distractors": {
+        "A": "The comma goes before “and,” not after it.",
+        "B": "Comma splice between two independent clauses.",
+        "C": "This combines two boundaries and adds a comma after “and.”"
+      },
+      "strategy": "Comma + coordinating conjunction joins two independent clauses.",
+      "evidence": [
+        "The volunteers planted two hundred trees",
+        "local students agreed to water them"
+      ]
+    },
+    {
+      "id": "SAT-W6-F03",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "period between independent clauses (capitalization)",
+      "passage": "The Amazon rainforest produces much of its own ______ trees release water vapor that later falls again as rain.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "rainfall, its",
+        "rainfall its",
+        "rainfall. Its",
+        "rainfall. its"
+      ],
+      "answer": 2,
+      "explanation": "“The Amazon rainforest produces much of its own rainfall” is complete; “Its trees release water vapor…” is a new independent clause. A period and a capital letter separate them.",
+      "distractors": {
+        "A": "Comma splice.",
+        "B": "Run-on sentence.",
+        "D": "A new sentence must begin with a capital letter."
+      },
+      "strategy": "After a period, capitalize.",
+      "evidence": [
+        "The Amazon rainforest produces much of its own",
+        "trees release water vapor"
+      ]
+    },
+    {
+      "id": "SAT-W6-F04",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "comma after introductory phrase",
+      "passage": "After three years of careful restoration ______ old train station reopened as a public library.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "work; the",
+        "work, the",
+        "work. The",
+        "work the"
+      ],
+      "answer": 1,
+      "explanation": "“After three years of careful restoration work” is an introductory prepositional phrase, not a clause. A comma separates it from the main clause “the old train station reopened…”",
+      "distractors": {
+        "A": "A semicolon needs an independent clause on both sides; the introductory phrase is not a clause.",
+        "C": "A period would leave “After three years of careful restoration work” as a fragment.",
+        "D": "A long introductory phrase should be separated from the main clause with a comma."
+      },
+      "strategy": "Introductory phrase, + main clause.",
+      "evidence": [
+        "old train station reopened as a public library"
+      ]
+    },
+    {
+      "id": "SAT-W6-F05",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "no punctuation between subject and verb",
+      "passage": "The student who designed the school’s new recycling ______ an award from the city council last spring.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "system received",
+        "system received,",
+        "system, received",
+        "system; received"
+      ],
+      "answer": 0,
+      "explanation": "The subject is “The student who designed the school’s new recycling system” (the “who” clause identifies which student). Its verb is “received.” No punctuation belongs between a subject and its verb or between a verb and its object.",
+      "distractors": {
+        "B": "A comma would separate the verb from its object, “an award.”",
+        "C": "A comma between the subject and its verb is incorrect.",
+        "D": "A semicolon would cut the subject off from its verb, leaving two fragments."
+      },
+      "strategy": "Never separate a subject from its verb with a single comma, however long the subject is.",
+      "evidence": [
+        "The student who designed the school’s new recycling"
+      ]
+    },
+    {
+      "id": "SAT-W6-F06",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "comma with coordinating conjunction",
+      "passage": "The experiment produced unexpected ______ the team decided to repeat it with a larger sample.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "results so,",
+        "results, so,",
+        "results, so",
+        "results so"
+      ],
+      "answer": 2,
+      "explanation": "“The experiment produced unexpected results” and “the team decided to repeat it…” are independent clauses; “so” joins them with a comma before it.",
+      "distractors": {
+        "A": "The comma belongs before “so.”",
+        "B": "No comma belongs after “so.”",
+        "D": "Two independent clauses joined by “so” need a comma before the conjunction."
+      },
+      "strategy": "Comma before, not after, the coordinating conjunction.",
+      "evidence": [
+        "The experiment produced unexpected",
+        "the team decided to repeat it"
+      ]
+    },
+    {
+      "id": "SAT-W6-F07",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "comma after introductory dependent clause",
+      "passage": "When the volcano near Iceland’s southern coast began erupting in ______ watched a completely new island, Surtsey, rise from the sea.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "1963; scientists",
+        "1963. Scientists",
+        "1963 scientists",
+        "1963, scientists"
+      ],
+      "answer": 3,
+      "explanation": "“When the volcano… began erupting in 1963” is a dependent clause (it begins with “when”). It introduces the main clause “scientists watched a completely new island… rise from the sea,” so a comma follows it.",
+      "distractors": {
+        "A": "A semicolon cannot follow a dependent clause.",
+        "B": "A period leaves “When the volcano… began erupting in 1963” as a fragment.",
+        "C": "An introductory dependent clause should be followed by a comma."
+      },
+      "strategy": "Dependent clause first? Add a comma before the main clause.",
+      "evidence": [
+        "When the volcano near Iceland’s southern coast began erupting in",
+        "watched a completely new island"
+      ]
+    },
+    {
+      "id": "SAT-W6-F08",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "avoiding fragments (dependent clause)",
+      "passage": "Many seventeenth-century European maps showed California as an ______ mapmakers had copied an influential but mistaken chart instead of relying on explorers’ reports.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "island. Because",
+        "island because",
+        "island; because",
+        "island, because,"
+      ],
+      "answer": 1,
+      "explanation": "“Many seventeenth-century European maps showed California as an island” is independent; “because mapmakers had copied an influential but mistaken chart…” is a dependent clause that explains it. A dependent clause that follows the main clause usually needs no punctuation.",
+      "distractors": {
+        "A": "A period turns “Because mapmakers had copied…” into a fragment.",
+        "C": "A semicolon must be followed by an independent clause, not a “because” clause.",
+        "D": "No comma belongs after “because.”"
+      },
+      "strategy": "A clause beginning with because, although, when or since cannot stand alone after a period or semicolon.",
+      "evidence": [
+        "Many seventeenth-century European maps showed California as an",
+        "mapmakers had copied an influential but mistaken chart"
+      ]
+    },
+    {
+      "id": "SAT-W6-F09",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "period between independent clauses (capitalization)",
+      "passage": "The library’s oldest manuscript is more than eight hundred years ______ pages are kept in a sealed case to protect them from light and humidity.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "old, its",
+        "old its",
+        "old, and, its",
+        "old. Its"
+      ],
+      "answer": 3,
+      "explanation": "Two independent clauses: the period ends the first; “Its pages are kept…” begins the second with a capital letter.",
+      "distractors": {
+        "A": "Comma splice.",
+        "B": "Run-on sentence.",
+        "C": "The comma after “and” is incorrect."
+      },
+      "strategy": "Period + capital letter between independent clauses.",
+      "evidence": [
+        "The library’s oldest manuscript is more than eight hundred years",
+        "pages are kept in a sealed case"
+      ]
+    },
+    {
+      "id": "SAT-W6-F10",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Foundation",
+      "format": "conventions",
+      "concept": "comma after introductory transition",
+      "passage": "The new bus route was expected to reduce traffic in the city center. ______ congestion increased during the first month as drivers adjusted to the changes.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "Instead,",
+        "Instead",
+        "Instead;",
+        "Instead:"
+      ],
+      "answer": 0,
+      "explanation": "“Instead” is an introductory transition at the start of a new sentence. It is followed by a comma before the main clause “congestion increased…”",
+      "distractors": {
+        "B": "An introductory transition word is followed by a comma.",
+        "C": "A semicolon cannot follow a single introductory word.",
+        "D": "A colon must follow a complete independent clause."
+      },
+      "strategy": "Introductory transitions (However, Instead, For example) take a comma.",
+      "evidence": [
+        "congestion increased during the first month"
+      ]
+    },
+    {
+      "id": "SAT-W6-I01",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "colon introducing a list",
+      "passage": "The research team needed three things before the expedition could ______ permission from the park authorities, reliable satellite phones and two months of supplies.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "begin;",
+        "begin, including:",
+        "begin:",
+        "begin, these were"
+      ],
+      "answer": 2,
+      "explanation": "“The research team needed three things before the expedition could begin” is a complete independent clause that promises a list. A colon introduces that list.",
+      "distractors": {
+        "A": "A semicolon must be followed by an independent clause; the list is not a clause.",
+        "B": "A colon must follow a complete clause; “including” already introduces the list, so the colon is incorrect.",
+        "D": "Comma splice: “these were permission…” is an independent clause."
+      },
+      "strategy": "A colon follows a complete clause and introduces what it announces.",
+      "evidence": [
+        "The research team needed three things before the expedition could"
+      ]
+    },
+    {
+      "id": "SAT-W6-I02",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "single dash introducing an explanation",
+      "passage": "The town’s water tower was painted with a giant smiling ______ choice that turned an ordinary structure into a local landmark.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "sun—a",
+        "sun; a",
+        "sun. A",
+        "sun a"
+      ],
+      "answer": 0,
+      "explanation": "“The town’s water tower was painted with a giant smiling sun” is complete. “A choice that turned an ordinary structure into a local landmark” renames that action; it is a noun phrase, not a clause. A dash (or a comma) can introduce such a phrase at the end of a sentence.",
+      "distractors": {
+        "B": "A semicolon must be followed by an independent clause; “a choice that turned…” is a noun phrase.",
+        "C": "A period leaves “A choice that turned…” as a fragment.",
+        "D": "Without punctuation, the explanatory phrase runs into the clause and is unclear."
+      },
+      "strategy": "A dash can introduce an explanation or a renaming phrase after a complete clause.",
+      "evidence": [
+        "The town’s water tower was painted with a giant smiling"
+      ]
+    },
+    {
+      "id": "SAT-W6-I03",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "commas around a nonessential appositive",
+      "passage": "______ wrote a ninth-century book on algebra whose title gave the subject its name.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "Al-Khwarizmi, a scholar in Baghdad’s House of Wisdom",
+        "Al-Khwarizmi, a scholar in Baghdad’s House of Wisdom,",
+        "Al-Khwarizmi—a scholar in Baghdad’s House of Wisdom,",
+        "Al-Khwarizmi a scholar in Baghdad’s House of Wisdom"
+      ],
+      "answer": 1,
+      "explanation": "The name “Al-Khwarizmi” already identifies the person, so “a scholar in Baghdad’s House of Wisdom” is nonessential and must be enclosed by a matching pair of commas.",
+      "distractors": {
+        "A": "The appositive opens with a comma but is never closed, so it runs into the verb “wrote.”",
+        "C": "An element opened with a dash must close with a dash.",
+        "D": "A nonessential appositive after a name must be set off with commas."
+      },
+      "strategy": "Nonessential information after a name: two commas (or two dashes).",
+      "evidence": [
+        "wrote a ninth-century book on algebra"
+      ]
+    },
+    {
+      "id": "SAT-W6-I04",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "essential element (no commas)",
+      "passage": "Chinua Achebe’s first ______ follows the life of Okonkwo, a respected leader in a Nigerian village.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "novel Things Fall Apart",
+        "novel, Things Fall Apart",
+        "novel Things Fall Apart,",
+        "novel, Things Fall Apart,"
+      ],
+      "answer": 3,
+      "explanation": "A writer has only one first novel, so “Chinua Achebe’s first novel” already identifies the book; the title adds information and is nonessential. Nonessential appositives are enclosed by a pair of commas. (Contrast “The Egyptian novelist Naguib Mahfouz,” where the name is essential.)",
+      "distractors": {
+        "A": "Achebe had only one first novel, so the title is extra (nonessential) information and must be set off by commas.",
+        "B": "The opening comma is never closed, so the subject is split from its verb “follows.”",
+        "C": "A single comma separates the subject from its verb."
+      },
+      "strategy": "Ask whether the phrase identifies which one. If the noun is already unique (first, only, oldest), the appositive is nonessential: two commas.",
+      "evidence": [
+        "follows the life of Okonkwo"
+      ]
+    },
+    {
+      "id": "SAT-W6-I05",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "nonessential relative clause",
+      "passage": "The Danube ______ flows through or along the borders of ten countries before emptying into the Black Sea.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "River which begins in Germany’s Black Forest,",
+        "River, which begins in Germany’s Black Forest,",
+        "River, which begins in Germany’s Black Forest",
+        "River; which begins in Germany’s Black Forest;"
+      ],
+      "answer": 1,
+      "explanation": "There is only one Danube River, so the “which” clause adds extra information. A nonessential clause is enclosed by two commas: “The Danube River, which begins in Germany’s Black Forest, flows…”",
+      "distractors": {
+        "A": "The clause is nonessential, so it needs commas on both sides, not only after it.",
+        "C": "The opening comma is not closed before the verb “flows.”",
+        "D": "Semicolons cannot enclose a clause inside a sentence."
+      },
+      "strategy": "Nonessential “which” clauses take a pair of commas.",
+      "evidence": [
+        "flows through or along the borders of ten countries"
+      ]
+    },
+    {
+      "id": "SAT-W6-I06",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "essential relative clause",
+      "passage": "______ must submit them to the science department by Friday.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "Students, who want their projects displayed at the fair,",
+        "Students who want their projects displayed at the fair,",
+        "Students, who want their projects displayed at the fair",
+        "Students who want their projects displayed at the fair"
+      ],
+      "answer": 3,
+      "explanation": "The clause identifies which students must submit their projects: only those who want them displayed. Essential (restrictive) clauses take no commas.",
+      "distractors": {
+        "A": "Commas would make the clause nonessential, meaning that all students must submit projects; the clause actually limits which students.",
+        "B": "A comma separates the subject from its verb “must submit.”",
+        "C": "An unclosed comma splits the subject from its verb."
+      },
+      "strategy": "If the clause narrows down which people or things, it is essential: no commas.",
+      "evidence": [
+        "must submit them to the science department by Friday"
+      ]
+    },
+    {
+      "id": "SAT-W6-I07",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "semicolon with conjunctive adverb",
+      "passage": "The first widely used polio vaccine was licensed in the United States in ______ reported cases of the disease fell sharply over the following decade.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "1955; consequently,",
+        "1955, consequently,",
+        "1955; consequently",
+        "1955 consequently,"
+      ],
+      "answer": 0,
+      "explanation": "Both clauses are independent. “Consequently” is a conjunctive adverb, so it follows a semicolon and is followed by a comma.",
+      "distractors": {
+        "B": "Comma splice: “consequently” is not a conjunction.",
+        "C": "A comma is needed after “consequently.”",
+        "D": "Run-on: the two independent clauses need a boundary."
+      },
+      "strategy": "Semicolon before a conjunctive adverb, comma after it.",
+      "evidence": [
+        "The first widely used polio vaccine was licensed in the United States in",
+        "reported cases of the disease fell sharply"
+      ]
+    },
+    {
+      "id": "SAT-W6-I08",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "colon introducing an explanation",
+      "passage": "The architect explained why the building has no air ______ thick stone walls and a central courtyard keep its rooms cool even in summer.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "conditioning,",
+        "conditioning",
+        "conditioning:",
+        "conditioning, because:"
+      ],
+      "answer": 2,
+      "explanation": "“The architect explained why the building has no air conditioning” is a complete clause that sets up an explanation; “thick stone walls… keep its rooms cool” provides it. A colon can join two independent clauses when the second explains the first.",
+      "distractors": {
+        "A": "Comma splice: the explanation is an independent clause.",
+        "B": "Run-on sentence.",
+        "D": "A colon cannot follow “because,” which is a conjunction that needs its clause directly."
+      },
+      "strategy": "A colon can introduce an independent clause that explains the first clause.",
+      "evidence": [
+        "The architect explained why the building has no air",
+        "thick stone walls and a central courtyard keep its rooms cool"
+      ]
+    },
+    {
+      "id": "SAT-W6-I09",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "matching commas around a supplementary phrase",
+      "passage": "The city’s oldest bridge, built from local limestone in ______ still carries pedestrians across the river every day.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "1824",
+        "1824,",
+        "1824;",
+        "1824—"
+      ],
+      "answer": 1,
+      "explanation": "“Built from local limestone in 1824” is supplementary information about the bridge. It opened with a comma after “bridge,” so it must close with a comma before the verb “carries.”",
+      "distractors": {
+        "A": "The supplementary phrase opened with a comma after “bridge” and must close with a comma.",
+        "C": "A semicolon separates the subject from its verb “carries.”",
+        "D": "A phrase opened with a comma must close with a comma, not a dash."
+      },
+      "strategy": "Check how an interruption opens; close it the same way.",
+      "evidence": [
+        "The city’s oldest bridge",
+        "still carries pedestrians across the river"
+      ]
+    },
+    {
+      "id": "SAT-W6-I10",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "format": "conventions",
+      "concept": "comma after introductory participial phrase",
+      "passage": "Some conservation groups now use specially trained dogs to find rare plants. Taught to recognize a single species by its ______ can search large areas of forest much faster than human teams.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "scent; the dogs",
+        "scent. The dogs",
+        "scent, the dogs",
+        "scent the dogs"
+      ],
+      "answer": 2,
+      "explanation": "“Taught to recognize a single species by its scent” is an introductory participial phrase describing the dogs. It is followed by a comma and then the main clause “the dogs can search…”",
+      "distractors": {
+        "A": "A semicolon cannot follow an introductory phrase, which is not a clause.",
+        "B": "A period would leave “Taught to recognize a single species by its scent” as a fragment.",
+        "D": "An introductory participial phrase should be followed by a comma."
+      },
+      "strategy": "Introductory -ed/-ing phrase, + the noun it describes + verb.",
+      "evidence": [
+        "can search large areas of forest"
+      ]
+    },
+    {
+      "id": "SAT-W6-A01",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "matching dashes around an interruption",
+      "passage": "The coelacanth—a fish once known only from fossils and assumed to have disappeared about 66 million years ______ was found alive off the coast of South Africa in 1938.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "ago,",
+        "ago—",
+        "ago",
+        "ago;"
+      ],
+      "answer": 1,
+      "explanation": "The main clause is “The coelacanth… was found alive off the coast of South Africa in 1938.” The long appositive between the dashes is nonessential; the opening dash requires a closing dash.",
+      "distractors": {
+        "A": "The interruption opened with a dash; it must close with a dash.",
+        "C": "The interruption is left open and runs into the verb “was found.”",
+        "D": "A semicolon would split the subject “The coelacanth” from its verb."
+      },
+      "strategy": "Long interruptions are easy to lose track of: find the subject and verb, then close the pair.",
+      "evidence": [
+        "The coelacanth",
+        "was found alive off the coast of South Africa in 1938"
+      ]
+    },
+    {
+      "id": "SAT-W6-A02",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "colon vs. semicolon",
+      "passage": "Historians who study Indian Ocean trade emphasize a point often overlooked in popular ______ ideas, religions and technologies traveled along the sea routes as readily as spices and textiles did.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "accounts;",
+        "accounts, that",
+        "accounts, which is",
+        "accounts:"
+      ],
+      "answer": 3,
+      "explanation": "The first clause ends by promising “a point often overlooked.” The second clause states that point. When the second part explains or specifies something announced in a complete first clause, a colon is the correct boundary. A semicolon only joins two related but separate clauses and does not signal “here it is.”",
+      "distractors": {
+        "A": "A semicolon would treat the second clause as a separate idea; here it explains “a point often overlooked,” which requires a colon.",
+        "B": "“That ideas… traveled…” after a comma does not complete the sentence correctly; it is a dependent clause attached with an incorrect comma.",
+        "C": "This creates a comma splice: “which is ideas, religions…” leaves the sentence ungrammatical."
+      },
+      "strategy": "Colon = what follows explains or delivers what the first clause announced. Semicolon = two closely related but separate statements.",
+      "evidence": [
+        "emphasize a point often overlooked in popular"
+      ]
+    },
+    {
+      "id": "SAT-W6-A03",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "commas around an interrupting phrase within an independent clause",
+      "passage": "The results of the survey were, according to the researchers who designed ______ than they had expected.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "it, far more positive",
+        "it far more positive",
+        "it; far more positive",
+        "it: far more positive"
+      ],
+      "answer": 0,
+      "explanation": "The core clause is “The results of the survey were far more positive than they had expected.” “According to the researchers who designed it” interrupts it after a comma, so a second comma must close it before the clause continues.",
+      "distractors": {
+        "B": "The interrupting phrase opened with a comma after “were” and must close with a comma.",
+        "C": "A semicolon cannot close an interruption inside a single clause.",
+        "D": "A colon cannot interrupt a clause between a verb and its complement."
+      },
+      "strategy": "Remove the interruption; the sentence that remains must read smoothly.",
+      "evidence": [
+        "The results of the survey were",
+        "than they had expected"
+      ]
+    },
+    {
+      "id": "SAT-W6-A04",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "no comma between a long subject and its verb",
+      "passage": "The discovery that some bacteria can survive for years in the extreme cold and darkness of Antarctic ______ scientists to reconsider where life might exist elsewhere in the solar system.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "ice has led,",
+        "ice, has led",
+        "ice has led",
+        "ice—has led"
+      ],
+      "answer": 2,
+      "explanation": "The subject is the entire noun phrase “The discovery that some bacteria can survive… Antarctic ice.” Its verb is “has led.” Even a very long subject is not separated from its verb by a single punctuation mark.",
+      "distractors": {
+        "A": "A comma would separate the verb from its object, “scientists.”",
+        "B": "A comma between the long subject and its verb is incorrect.",
+        "D": "A single dash between subject and verb is incorrect."
+      },
+      "strategy": "Find the main verb, then check that no lone comma or dash separates it from its subject.",
+      "evidence": [
+        "The discovery that some bacteria can survive for years"
+      ]
+    },
+    {
+      "id": "SAT-W6-A05",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "semicolons in a list with internal commas",
+      "passage": "The conference included speakers from Amman, Jordan; Nairobi, ______ Lima, Peru.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "Kenya; and",
+        "Kenya, and",
+        "Kenya; and,",
+        "Kenya and"
+      ],
+      "answer": 0,
+      "explanation": "Each list item (“Amman, Jordan”) contains a comma, so the items are separated by semicolons. The pattern “Amman, Jordan; Nairobi, Kenya;” must continue: “; and Lima, Peru.”",
+      "distractors": {
+        "B": "Because the list items contain commas, they must be separated by semicolons consistently.",
+        "C": "No comma follows “and.”",
+        "D": "The last two items must be separated like the earlier ones, with a semicolon."
+      },
+      "strategy": "When list items contain commas, separate the items with semicolons.",
+      "evidence": [
+        "Amman, Jordan; Nairobi,"
+      ]
+    },
+    {
+      "id": "SAT-W6-A06",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "avoiding fragments (no main verb)",
+      "passage": "The International Space Station, which has been continuously occupied since 2000 and circles Earth about sixteen times each ______ hosted astronauts from more than twenty countries.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "day, having",
+        "day; it has",
+        "day has",
+        "day, has"
+      ],
+      "answer": 3,
+      "explanation": "Subject: “The International Space Station.” The “which” clause between the commas is nonessential. The main verb must follow the closing comma: “…about sixteen times each day, has hosted…”",
+      "distractors": {
+        "A": "“Having hosted” is a participle, so the sentence would have no main verb (fragment).",
+        "B": "A semicolon would leave the first part, “The International Space Station, which…,” without a verb.",
+        "C": "The nonessential “which” clause opened with a comma and must close with one."
+      },
+      "strategy": "After a long “which” clause, close it and make sure the subject still gets a finite verb.",
+      "evidence": [
+        "The International Space Station",
+        "hosted astronauts from more than twenty countries"
+      ]
+    },
+    {
+      "id": "SAT-W6-A07",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "essential vs. nonessential (meaning)",
+      "passage": "Of all the bridges in the city, only one has survived from the medieval period. The ______ is now closed to cars to protect its stonework.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "bridge, that was built in 1350,",
+        "bridge that was built in 1350",
+        "bridge, which was built in 1350",
+        "bridge that was built in 1350,"
+      ],
+      "answer": 1,
+      "explanation": "The clause tells which bridge (the medieval one) and begins with “that,” so it is essential and takes no commas: “The bridge that was built in 1350 is now closed…”",
+      "distractors": {
+        "A": "“That” clauses are essential and are never set off by commas.",
+        "C": "The comma after “bridge” opens a clause that is never closed before the verb “is.”",
+        "D": "A comma separates the subject from its verb “is.”"
+      },
+      "strategy": "“That” introduces essential clauses with no commas; “which” clauses with commas add extra information.",
+      "evidence": [
+        "is now closed to cars"
+      ]
+    },
+    {
+      "id": "SAT-W6-A08",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "conjunctive adverb inside a single clause",
+      "passage": "The new vaccine was developed in record time. Its approval ______ required the same safety trials as any other medicine.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "process; however,",
+        "process, however;",
+        "process, however,",
+        "process however"
+      ],
+      "answer": 2,
+      "explanation": "Here “however” interrupts a single clause: “Its approval process… required the same safety trials.” Within one clause, an interrupting transition is enclosed by commas.",
+      "distractors": {
+        "A": "A semicolon must separate two independent clauses, but “Its approval process” is only a subject.",
+        "B": "This separates the subject from its verb with a semicolon.",
+        "D": "An interrupting “however” inside a clause is set off with commas."
+      },
+      "strategy": "A semicolon before “however” only works when an independent clause comes before it.",
+      "evidence": [
+        "required the same safety trials as any other medicine"
+      ]
+    },
+    {
+      "id": "SAT-W6-A09",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "colon only after a complete clause",
+      "passage": "The archaeologists catalogued every object found at the site, ______ coins, pottery fragments and a bronze mirror.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "including",
+        "including:",
+        "such as:",
+        "including;"
+      ],
+      "answer": 0,
+      "explanation": "The comma before the blank already separates the main clause from what follows. “Including coins, pottery fragments and a bronze mirror” is a phrase; “including” leads directly into its list without any punctuation.",
+      "distractors": {
+        "B": "A colon cannot follow “including”; the list completes the phrase directly.",
+        "C": "A colon cannot follow “such as”; the list completes the phrase directly.",
+        "D": "A semicolon cannot introduce a list."
+      },
+      "strategy": "No colon after including, such as, are or for example in the middle of a sentence — only after a complete clause.",
+      "evidence": [
+        "The archaeologists catalogued every object found at the site"
+      ]
+    },
+    {
+      "id": "SAT-W6-A10",
+      "exam": "SAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Advanced",
+      "format": "conventions",
+      "concept": "period vs. comma splice with a pronoun subject",
+      "passage": "In 859, Fatima al-Fihri founded a mosque and center of learning in the city of Fez in what is now ______ institution that grew from it, al-Qarawiyyin, is often described as the oldest continuously operating university in the world.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "Morocco, the",
+        "Morocco the",
+        "Morocco, and, the",
+        "Morocco. The"
+      ],
+      "answer": 3,
+      "explanation": "“In 859, Fatima al-Fihri founded a mosque and center of learning in the city of Fez in what is now Morocco” is complete. “The institution that grew from it… is often described as…” is a second independent clause (subject “institution,” verb “is described”; “that grew from it” and “al-Qarawiyyin” are embedded inside it), so a period and a capital letter are needed.",
+      "distractors": {
+        "A": "Comma splice: “the institution… is often described…” is an independent clause.",
+        "B": "Run-on sentence.",
+        "C": "A comma never follows the coordinating conjunction."
+      },
+      "strategy": "Look past embedded clauses and appositives to find each clause’s subject and verb before choosing a boundary.",
+      "evidence": [
+        "Fatima al-Fihri founded a mosque and center of learning",
+        "institution that grew from it"
+      ]
+    }
+  ]
+}

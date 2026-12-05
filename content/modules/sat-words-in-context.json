@@ -1,0 +1,70 @@
+{
+  "id": "sat-words-in-context",
+  "order": 2,
+  "domain": "Craft and Structure",
+  "skill": "Words in Context",
+  "title": "Words in Context",
+  "summary": "Words in Context questions test the precise meaning of a word as it is used in a specific sentence. Some ask you to choose the word that best completes a text; others ask what a word in the text most nearly means. Context, not memorized definitions, decides the answer.",
+  "stems": [
+    "Which choice completes the text with the most logical and precise word or phrase?",
+    "As used in the text, what does the word “…” most nearly mean?"
+  ],
+  "strategy": [
+    {
+      "step": "Find the context clues",
+      "detail": "Look for definitions after a colon, contrasts (although, but), results (so, so… that) and examples."
+    },
+    {
+      "step": "Predict the meaning",
+      "detail": "Cover the choices and supply your own word or short phrase."
+    },
+    {
+      "step": "Consider multiple meanings",
+      "detail": "Many tested words (arrest, qualified, reflect, cultivate) have several meanings. Choose the one that fits this subject and sentence."
+    },
+    {
+      "step": "Test each choice in the sentence",
+      "detail": "Substitute each choice and reread the whole sentence."
+    },
+    {
+      "step": "Choose precision over approximation",
+      "detail": "Several choices may be related in meaning; the correct one matches every clue, including tone and degree."
+    }
+  ],
+  "traps": [
+    {
+      "name": "Most familiar meaning",
+      "desc": "The common meaning of a word (arrest = seize) is often wrong in context."
+    },
+    {
+      "name": "Right topic, wrong precision",
+      "desc": "A word that is related to the idea but too strong, too weak or slightly off."
+    },
+    {
+      "name": "Wrong time period",
+      "desc": "In before/after sentences, a choice that describes the other time period."
+    },
+    {
+      "name": "Tone mismatch",
+      "desc": "A positive word where the context is negative, or the reverse."
+    }
+  ],
+  "recap": [
+    "Clues first, choices second.",
+    "Predict your own word.",
+    "Ask which meaning of a word fits this exact subject.",
+    "Substitute and reread the full sentence."
+  ],
+  "exam": "SAT",
+  "type": "essentials",
+  "status": "ready",
+  "collection": "SAT Strategy Essentials",
+  "collectionSubtitle": "Four essential skills for comprehensive SAT preparation.",
+  "selfPaced": "Self-paced supplementary module. It is not part of the seven-week Classroom Mode roadmap and needs no teacher preparation.",
+  "modeled": [
+    "SAT-ESS-WIC-M01",
+    "SAT-ESS-WIC-M02"
+  ],
+  "practiceCount": 10,
+  "questionCount": 12
+}

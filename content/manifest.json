@@ -1,0 +1,45 @@
+{
+  "contentVersion": "2026.12-phase5",
+  "taxonomy": "taxonomy.json",
+  "curriculum": "curriculum.json",
+  "lessons": [
+    "lessons/week-01.json",
+    "lessons/week-02.json",
+    "lessons/week-03.json",
+    "lessons/week-04.json",
+    "lessons/week-05.json",
+    "lessons/week-06.json",
+    "lessons/week-07.json"
+  ],
+  "questions": [
+    "questions/week-01-sat.json",
+    "questions/week-01-gat.json",
+    "questions/week-02-sat.json",
+    "questions/week-02-gat.json",
+    "questions/week-03-sat.json",
+    "questions/week-03-gat.json",
+    "questions/week-04-sat.json",
+    "questions/week-04-gat.json",
+    "questions/week-05-sat.json",
+    "questions/week-05-gat.json",
+    "questions/week-06-sat.json",
+    "questions/week-06-gat.json",
+    "questions/week-07-sat.json",
+    "questions/week-07-gat.json",
+    "questions/sat-essentials.json"
+  ],
+  "simulator": [
+    "simulator/sat-minimocks.json",
+    "simulator/gat-minimocks.json"
+  ],
+  "modules": [
+    "modules/odd-one-out.json",
+    "modules/sat-inferences.json",
+    "modules/sat-words-in-context.json",
+    "modules/sat-cross-text.json",
+    "modules/sat-transitions.json"
+  ],
+  "retired": [
+    "retired/simulator-demo.json"
+  ]
+}

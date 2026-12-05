@@ -1,0 +1,1250 @@
+{
+  "meta": {
+    "exam": "GAT",
+    "week": 3,
+    "skill": "Reading Comprehension",
+    "note": "Original GAT-style advanced reading comprehension items written for New Vision Schools. Not official Qiyas/ETEC material."
+  },
+  "passages": [
+    {
+      "id": "GAT-W3-PD",
+      "title": "The Green Revolution",
+      "text": "In the decades after 1950, new high-yielding varieties of wheat and rice, combined with chemical fertilizers and expanded irrigation, dramatically increased harvests in many countries. Nations that had feared famine were able to feed rapidly growing populations.\n\nThese gains, however, came with costs that became clearer over time. Intensive irrigation lowered water tables in some regions, and heavy fertilizer use damaged soils and polluted rivers. Today, many agricultural scientists argue that the next increase in food production must be achieved without repeating these mistakes."
+    },
+    {
+      "id": "GAT-W3-PM",
+      "title": "Why Bridges Need Room to Move",
+      "text": "On a hot afternoon, a long steel bridge can be measurably longer than it was at dawn. Like most materials, steel and concrete expand as they warm and contract as they cool. Over a span of several hundred meters, these small changes add up to movements of many centimeters.\n\nIf a bridge were fixed rigidly at both ends, this movement would have nowhere to go. The resulting stresses could crack concrete, buckle steel, or damage the supports. Engineers therefore build in expansion joints — gaps, often bridged by interlocking metal plates, that allow sections of the deck to slide slightly as they lengthen and shorten.\n\nDrivers may notice these joints as a rhythmic thump beneath their tires. The sound is easy to mistake for a sign of poor construction, but it is in fact evidence of careful design: the joints are doing exactly what they were built to do.\n\nExpansion joints do require attention. Dirt and debris can fill the gaps and prevent movement, and the joints themselves wear out under constant traffic. Inspectors therefore check them regularly, since a jammed joint can be as harmful as having no joint at all."
+    },
+    {
+      "id": "GAT-W3-PG",
+      "title": "Defaults and Decisions",
+      "text": "Economists once assumed that people make important financial decisions by carefully weighing costs and benefits. Research in behavioral economics has shown that decisions are also shaped by how choices are presented — including which option is selected automatically if a person does nothing.\n\nRetirement savings provide a well-known example. When employees must actively sign up for a workplace savings plan, many never do, even when the plan offers clear benefits. When employees are enrolled automatically but remain free to leave, participation rises substantially, although the financial terms of the plan are identical.\n\nSupporters argue that well-chosen defaults help people act on intentions they already hold, such as saving for the future, without removing their freedom to choose. Critics respond that defaults can also be used to steer people toward options that benefit companies rather than customers, such as subscriptions that renew automatically.\n\nThe debate, then, is less about whether defaults influence behavior — the evidence that they do is strong — than about who should design them and for whose benefit."
+    },
+    {
+      "id": "GAT-W3-P1",
+      "title": "Why Leaves Change Color",
+      "text": "Each autumn, the leaves of many trees in cooler climates turn from green to yellow, orange, and red. It may seem as if new colors are being added, but much of the change is actually the result of a color being taken away.\n\nDuring the growing season, leaves are full of chlorophyll, the green pigment that plants use to capture energy from sunlight. Chlorophyll is constantly broken down and replaced. As days shorten and temperatures fall, many trees stop producing it, and the green gradually fades.\n\nAs the chlorophyll disappears, yellow and orange pigments called carotenoids, which were present in the leaf all along, become visible. Red and purple colors are different: in many species they come from pigments called anthocyanins, which the leaves produce in autumn.\n\nWeather affects how vivid the display will be. Sunny days and cool — but not freezing — nights are generally thought to produce the brightest reds, while an early hard frost can cut the season short."
+    },
+    {
+      "id": "GAT-W3-P2",
+      "title": "Learning by Remembering",
+      "text": "Many students prepare for exams by rereading their notes and textbooks. Rereading feels productive: the material becomes familiar, and familiarity is easily mistaken for understanding.\n\nResearch on memory suggests a more effective approach. When learners try to recall information — by answering practice questions, explaining an idea from memory, or writing down everything they can remember about a topic — they tend to remember it better later than if they had spent the same time rereading. Psychologists call this the testing effect, or retrieval practice.\n\nOne reason seems to be that the effort of retrieval strengthens the pathways to that information, making it easier to find again. Retrieval also reveals gaps: a student who cannot answer a practice question discovers what she does not yet know, while a student who only rereads may never find out.\n\nNone of this means that rereading is useless or that tests should be feared. Low-stakes quizzes, used frequently and with feedback, appear to be one of the simplest ways to turn studying into lasting learning."
+    },
+    {
+      "id": "GAT-W3-P3",
+      "title": "Reading the Rosetta Stone",
+      "text": "For more than a thousand years after the last hieroglyphic inscriptions were carved, no one could read the writing of ancient Egypt. Scholars proposed many theories, most of which assumed that each hieroglyph stood for an idea rather than a sound.\n\nThe discovery of a large inscribed stone near the town of Rashid (Rosetta) in 1799 changed the situation. The stone carried the same decree in three scripts: hieroglyphs, a later Egyptian script known as Demotic, and ancient Greek. Because scholars could read the Greek, the stone offered something like an answer key for the other two.\n\nEven so, decipherment took more than twenty years. The French scholar Jean-François Champollion, who had studied Coptic — a late form of the Egyptian language — eventually showed in 1822 that hieroglyphs combined sound signs with signs for whole words. His knowledge of Coptic allowed him to connect the sounds he identified with actual Egyptian words.\n\nThe stone’s fame can obscure the fact that it was a tool rather than a solution. Without Champollion’s linguistic preparation and his willingness to abandon the long-held assumption about hieroglyphs, the three texts might have remained a puzzle for much longer."
+    },
+    {
+      "id": "GAT-W3-P4",
+      "title": "The Afterlife of Electric-Car Batteries",
+      "text": "Lithium-ion batteries power phones, laptops, and a growing number of electric vehicles. As these vehicles age, millions of large batteries will reach the end of their useful lives, raising an urgent question: what should happen to them?\n\nSimply discarding the batteries is undesirable. They contain valuable metals such as lithium, cobalt, and nickel, which are costly to mine and are produced in large quantities by only a small number of countries. Recovering these materials could reduce the need for new mining and make supplies more secure.\n\nRecycling, however, is technically demanding. Battery designs vary widely between manufacturers, so recyclers often must take each model apart differently, and damaged batteries can catch fire if handled carelessly. Some recycling methods also consume large amounts of energy.\n\nOne proposed solution is to plan for recycling from the start. If manufacturers designed batteries so that they could be taken apart easily and labeled their chemistry clearly, recycling could become safer, cheaper, and faster. Another option is “second-life” use: batteries no longer powerful enough for cars may still store energy for buildings or solar farms for several more years."
+    },
+    {
+      "id": "GAT-W3-P5",
+      "title": "The Promise and Price of the Gig Economy",
+      "text": "Over the past two decades, digital platforms have made it possible to hire workers for individual tasks — a delivery, a ride, a translation — rather than for permanent jobs. Supporters of this “gig economy” emphasize flexibility: workers can choose when and how much to work, and people with other commitments, such as students or caregivers, can earn income on their own schedules.\n\nCritics point to what that flexibility may cost. Gig workers in many countries are classified as independent contractors rather than employees, which can mean that they receive no paid leave, no health insurance through their work, and no guaranteed minimum income. Earnings can also be unpredictable, since demand rises and falls and platforms may change their payment rules.\n\nSurveys of gig workers reveal a mixed picture. Many say they value the freedom to set their own hours; many also report anxiety about irregular income. The two findings are not contradictory. For a worker who uses gig work to supplement a stable salary, flexibility is the main attraction; for one who depends on it entirely, insecurity may be the dominant experience.\n\nSeveral governments are now considering new categories of employment that would preserve flexible schedules while guaranteeing certain basic protections. Whether such reforms can satisfy both workers and platforms remains uncertain, but they reflect a growing recognition that the old division between “employee” and “contractor” may no longer fit the way many people work."
+    },
+    {
+      "id": "GAT-W3-P6",
+      "title": "The Quiet Crisis of Antibiotic Resistance",
+      "text": "When antibiotics became widely available in the mid-twentieth century, infections that had once been deadly could suddenly be cured in days. Their success was so complete that, for a time, some observers predicted that infectious disease would soon cease to be a serious threat.\n\nThat optimism underestimated the bacteria. In any large population of bacteria, a few individuals may carry genetic variations that allow them to survive a particular antibiotic. When the drug kills the susceptible bacteria, these resistant survivors are left to multiply. Repeated exposure therefore tends to favor resistance, much as a filter allows only certain particles through.\n\nHuman practices have accelerated this process. Antibiotics are sometimes prescribed for viral illnesses, against which they are useless; patients may stop a course of treatment early; and in some countries large quantities are given to farm animals to promote growth. Each unnecessary use gives resistant bacteria another opportunity to spread.\n\nDeveloping new antibiotics is one response, but it is slow and expensive, and resistance can eventually emerge to any new drug. For this reason, public-health experts increasingly emphasize stewardship — using existing antibiotics only when they are truly needed — as the most sustainable strategy available."
+    },
+    {
+      "id": "GAT-W3-PX",
+      "title": "Railway Time",
+      "text": "Before the nineteenth century, most towns set their clocks by the position of the sun, so noon in one town might occur several minutes earlier or later than noon in a town to its east or west. For travelers on horseback, these small differences hardly mattered.\n\nRailways changed that. Trains connecting many towns needed timetables that everyone could follow, and dozens of slightly different local times caused confusion. In Britain, railway companies gradually adopted a single standard time during the 1840s, and many other countries later introduced standard time zones."
+    }
+  ],
+  "questions": [
+    {
+      "id": "GAT-W3-D01",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "diagnostic",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-PD",
+      "stem": "What is the relationship between the two paragraphs?",
+      "choices": [
+        "The second paragraph gives further examples of the benefits described in the first.",
+        "The second paragraph qualifies the success described in the first by identifying its drawbacks.",
+        "The second paragraph rejects the claim that harvests increased.",
+        "The second paragraph explains the scientific causes of famine."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 1 describes a success: much larger harvests. Paragraph 2 begins with “however” and lists costs (lower water tables, damaged soil, polluted rivers) without denying the gains. It qualifies the success rather than rejecting it.",
+      "distractors": {
+        "A": "Paragraph 2 describes costs, not further benefits.",
+        "C": "Paragraph 2 calls them “gains,” so it accepts that harvests increased.",
+        "D": "The causes of famine are not discussed."
+      },
+      "strategy": "Signal words such as “however” at the start of a paragraph usually mark a qualification or contrast with what came before.",
+      "evidence": [
+        "These gains, however, came with costs that became clearer over time"
+      ]
+    },
+    {
+      "id": "GAT-W3-M01",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "modeled",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-PM",
+      "stem": "The main purpose of paragraph 3 is to ______.",
+      "choices": [
+        "describe how expansion joints are installed",
+        "warn drivers about poorly built bridges",
+        "correct a possible misunderstanding about a feature drivers notice",
+        "explain why steel expands in heat"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 3 says the thump of the joints is “easy to mistake for a sign of poor construction” and then explains that it is “in fact evidence of careful design.” Its purpose is to correct that misunderstanding.",
+      "distractors": {
+        "A": "Installation is never described.",
+        "B": "The paragraph argues the opposite: the thump does not mean the bridge is poorly built.",
+        "D": "Expansion is explained in paragraph 1, not paragraph 3."
+      },
+      "strategy": "For purpose questions, look for the paragraph’s turning point — phrases like “easy to mistake… but in fact” reveal what the author wants to achieve.",
+      "evidence": [
+        "The sound is easy to mistake for a sign of poor construction, but it is in fact evidence of careful design"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "This asks for the author’s purpose: why paragraph 3 is there, not just what it says. Purpose answers usually begin with verbs like explain, correct, warn or compare.",
+          "highlight": []
+        },
+        {
+          "title": "Summarize the paragraph in a few words",
+          "text": "Paragraph 3: drivers hear a thump; people may think it means bad construction; actually it shows good design.",
+          "highlight": [
+            "Drivers may notice these joints as a rhythmic thump beneath their tires"
+          ]
+        },
+        {
+          "title": "Find the turning point",
+          "text": "“Easy to mistake… but it is in fact…” sets up a wrong impression and then corrects it. That structure is the paragraph’s purpose.",
+          "highlight": [
+            "The sound is easy to mistake for a sign of poor construction, but it is in fact evidence of careful design"
+          ]
+        },
+        {
+          "title": "Eliminate choices that describe other paragraphs",
+          "text": "A (installation) is never discussed. B reverses the paragraph’s message. D describes paragraph 1. Matching the wrong paragraph is a common GAT trap.",
+          "highlight": [],
+          "eliminate": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "C names both the misunderstanding and the correction. Strategy: summarize the paragraph’s move (raise a doubt, then answer it) rather than its topic.",
+          "highlight": [],
+          "highlightChoices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAT-W3-M02",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "modeled",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-PM",
+      "stem": "The word “jammed” in paragraph 4 is closest in meaning to ______.",
+      "choices": [
+        "blocked",
+        "loosened",
+        "repaired",
+        "crowded"
+      ],
+      "answer": 0,
+      "explanation": "The sentence before explains that debris can “fill the gaps and prevent movement.” A jammed joint is one that is blocked and cannot move — which is as harmful as having no joint, because the bridge again has no room to expand.",
+      "distractors": {
+        "B": "A loosened joint would move more freely, the opposite of the problem described.",
+        "C": "A repaired joint would not be harmful.",
+        "D": "“Crowded” fits the everyday phrase “jammed with traffic,” but here the joint is not full of people; it is unable to move."
+      },
+      "strategy": "For vocabulary-in-context questions, predict a meaning from the surrounding sentences before reading the choices, and beware of the word’s most familiar meaning.",
+      "evidence": [
+        "Dirt and debris can fill the gaps and prevent movement",
+        "a jammed joint can be as harmful as having no joint at all"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "This is contextual meaning: the answer is the meaning the word has in this sentence, which may differ from its most common meaning.",
+          "highlight": []
+        },
+        {
+          "title": "Read the surrounding context",
+          "text": "The paragraph has just explained that dirt and debris can fill the gaps and prevent movement. The word “jammed” refers back to that problem.",
+          "highlight": [
+            "Dirt and debris can fill the gaps and prevent movement",
+            "a jammed joint can be as harmful as having no joint at all"
+          ]
+        },
+        {
+          "title": "Predict a replacement word",
+          "text": "A joint that cannot move is as harmful as no joint at all, because the bridge again has no room to expand. Prediction: stuck or blocked.",
+          "highlight": [
+            "a jammed joint can be as harmful as having no joint at all"
+          ]
+        },
+        {
+          "title": "Test each choice in the sentence",
+          "text": "“A loosened joint” and “a repaired joint” would not be harmful. “A crowded joint” uses the traffic sense of “jammed,” which does not fit a gap filled with debris.",
+          "highlight": [],
+          "eliminate": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "“A blocked joint can be as harmful as having no joint at all” makes complete sense. Strategy: predict, then substitute each choice into the sentence.",
+          "highlight": [],
+          "highlightChoices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAT-W3-G01",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "guided",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-PG",
+      "stem": "The passage is mainly concerned with ______.",
+      "choices": [
+        "the history of workplace retirement plans",
+        "how default options influence decisions and the debate over their use",
+        "why economists oppose automatic subscriptions",
+        "methods for calculating financial costs and benefits"
+      ],
+      "answer": 1,
+      "explanation": "The passage explains that defaults shape decisions (paragraphs 1–2), presents supporters’ and critics’ views (paragraph 3), and identifies the real question in the debate (paragraph 4). Choice B covers all of this.",
+      "distractors": {
+        "A": "Retirement plans are one example, not the subject.",
+        "C": "Automatic subscriptions are a critics’ example; the passage does not say economists oppose them.",
+        "D": "Weighing costs and benefits is the old assumption the passage moves beyond."
+      },
+      "strategy": "A main idea must cover the whole passage, including any debate it describes.",
+      "evidence": [
+        "decisions are also shaped by how choices are presented",
+        "The debate, then, is less about whether defaults influence behavior"
+      ]
+    },
+    {
+      "id": "GAT-W3-G02",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "guided",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-PG",
+      "stem": "According to paragraph 2, automatic enrollment increased participation even though ______.",
+      "choices": [
+        "employees were not allowed to leave the plan",
+        "the plan offered smaller benefits",
+        "fewer employees worked at the companies",
+        "the financial terms of the plan did not change"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 states that participation rose substantially “although the financial terms of the plan are identical.”",
+      "distractors": {
+        "A": "Employees “remain free to leave.”",
+        "B": "The terms were identical, not smaller.",
+        "C": "Company size is not mentioned."
+      },
+      "strategy": "Words like “although” and “even though” connect a result to a surprising condition — often the detail being tested.",
+      "evidence": [
+        "although the financial terms of the plan are identical"
+      ]
+    },
+    {
+      "id": "GAT-W3-G03",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "guided",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-PG",
+      "stem": "It can be inferred from paragraph 2 that many employees who did not actively sign up for the plan ______.",
+      "choices": [
+        "believed the plan was harmful",
+        "had already saved enough for retirement",
+        "were not necessarily opposed to saving through the plan",
+        "were not eligible to join the plan"
+      ],
+      "answer": 2,
+      "explanation": "When the same plan became the default, participation rose substantially. If many people stay in a plan they are automatically given, their earlier failure to sign up was probably due to inaction rather than opposition.",
+      "distractors": {
+        "A": "Many stayed in the plan when enrolled automatically, which suggests they did not think it was harmful.",
+        "B": "The passage gives no information about their existing savings.",
+        "D": "Employees could sign up, so they were eligible."
+      },
+      "strategy": "Compare the two situations in an example; what changed (the default) and what stayed the same (the terms) supports the inference.",
+      "evidence": [
+        "When employees must actively sign up for a workplace savings plan, many never do",
+        "participation rises substantially"
+      ]
+    },
+    {
+      "id": "GAT-W3-G04",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "guided",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-PG",
+      "stem": "How do the views of the supporters and critics in paragraph 3 relate to each other?",
+      "choices": [
+        "Both accept that defaults influence choices but disagree about whether that influence is used well.",
+        "Supporters doubt that defaults have any effect, while critics believe they do.",
+        "Critics want to remove all choice, while supporters want to increase it.",
+        "Both groups oppose automatic enrollment in savings plans."
+      ],
+      "answer": 0,
+      "explanation": "Supporters say defaults help people act on their intentions; critics say defaults can steer people toward options that benefit companies. Both assume defaults are powerful — they disagree about how that power is used. Paragraph 4 confirms this.",
+      "distractors": {
+        "B": "Supporters believe defaults work, which is why they recommend well-chosen ones.",
+        "C": "Critics object to steering people toward companies’ interests; they do not want to remove choice.",
+        "D": "Supporters favor well-chosen defaults such as automatic savings."
+      },
+      "strategy": "When an author presents two opposing groups, identify what they share as well as where they differ.",
+      "evidence": [
+        "Supporters argue that well-chosen defaults help people act on intentions they already hold",
+        "Critics respond that defaults can also be used to steer people"
+      ]
+    },
+    {
+      "id": "GAT-W3-G05",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "guided",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-PG",
+      "stem": "Which conclusion is best supported by paragraph 4?",
+      "choices": [
+        "Defaults have little real effect on behavior.",
+        "Companies should be banned from using defaults.",
+        "Economists no longer study how people make decisions.",
+        "The central question about defaults concerns their design and purpose rather than their effectiveness."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 4 says the debate is “less about whether defaults influence behavior — the evidence that they do is strong — than about who should design them and for whose benefit.”",
+      "distractors": {
+        "A": "The author says the evidence that defaults influence behavior is strong.",
+        "B": "No ban is proposed; the author identifies a question for debate.",
+        "C": "The passage is itself about economic research on decisions."
+      },
+      "strategy": "Concluding paragraphs that begin with “then” or “thus” often state the author’s overall judgment.",
+      "evidence": [
+        "less about whether defaults influence behavior",
+        "than about who should design them and for whose benefit"
+      ]
+    },
+    {
+      "id": "GAT-W3-F01",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-P1",
+      "stem": "Which of the following is the best title for the passage?",
+      "choices": [
+        "How Trees Survive the Winter",
+        "The Chemistry of Sunlight",
+        "Why Frost Damages Plants",
+        "The Science Behind Autumn Colors"
+      ],
+      "answer": 3,
+      "explanation": "Every paragraph explains why leaves change color in autumn: the fading of chlorophyll, the pigments that become visible or are produced, and the influence of weather.",
+      "distractors": {
+        "A": "Winter survival is not discussed.",
+        "B": "Sunlight is mentioned only in relation to chlorophyll; the title is too broad and off-focus.",
+        "C": "Frost appears in one sentence; the title is too narrow."
+      },
+      "strategy": "Test a title against every paragraph — the right title fits them all.",
+      "evidence": [
+        "the leaves of many trees in cooler climates turn from green to yellow, orange, and red"
+      ]
+    },
+    {
+      "id": "GAT-W3-F02",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-P1",
+      "stem": "According to the passage, the yellow and orange colors of autumn leaves come from pigments that ______.",
+      "choices": [
+        "were present in the leaf throughout the growing season",
+        "are produced only after the first frost",
+        "absorb more sunlight than chlorophyll",
+        "replace anthocyanins in the autumn"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 says carotenoids “were present in the leaf all along” and become visible when chlorophyll disappears.",
+      "distractors": {
+        "B": "Frost is said to shorten the season, not to produce pigments.",
+        "C": "The passage does not compare how much sunlight the pigments absorb.",
+        "D": "Anthocyanins are produced in autumn; carotenoids do not replace them."
+      },
+      "strategy": "Locate the key term (carotenoids) and read its full sentence.",
+      "evidence": [
+        "which were present in the leaf all along"
+      ]
+    },
+    {
+      "id": "GAT-W3-F03",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-P1",
+      "stem": "The author states that “much of the change is actually the result of a color being taken away” in order to ______.",
+      "choices": [
+        "argue that autumn colors are an illusion",
+        "explain why some trees stay green",
+        "introduce an idea that challenges a common impression",
+        "describe how anthocyanins are produced"
+      ],
+      "answer": 2,
+      "explanation": "The sentence contrasts what “may seem” to happen (colors being added) with what actually happens (green being removed). It introduces the passage’s surprising explanation.",
+      "distractors": {
+        "A": "The colors are real; the author explains where they come from.",
+        "B": "Evergreen trees are not discussed.",
+        "D": "Anthocyanins are discussed later and are an exception to the idea of “taking away.”"
+      },
+      "strategy": "Phrases like “it may seem… but actually” signal that the author is correcting a common impression.",
+      "evidence": [
+        "It may seem as if new colors are being added, but much of the change is actually the result of a color being taken away"
+      ]
+    },
+    {
+      "id": "GAT-W3-F04",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-P1",
+      "stem": "The word “vivid” in paragraph 4 is closest in meaning to ______.",
+      "choices": [
+        "brief",
+        "bright",
+        "early",
+        "dull"
+      ],
+      "answer": 1,
+      "explanation": "The sentence goes on to describe conditions that produce “the brightest reds,” so a vivid display is a bright one.",
+      "distractors": {
+        "A": "Length of the season is mentioned separately (“cut the season short”).",
+        "C": "Timing is not the meaning of the word.",
+        "D": "This is the opposite of vivid."
+      },
+      "strategy": "Look for a nearby word that explains the target word — here, “brightest.”",
+      "evidence": [
+        "produce the brightest reds"
+      ]
+    },
+    {
+      "id": "GAT-W3-F05",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-P1",
+      "stem": "Based on the passage, a tree whose leaves turn bright red in autumn most likely ______.",
+      "choices": [
+        "produces anthocyanins in its leaves in autumn",
+        "contains no carotenoids",
+        "stopped producing chlorophyll in early summer",
+        "experienced an early hard frost"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 explains that red colors in many species come from anthocyanins “which the leaves produce in autumn.”",
+      "distractors": {
+        "B": "Nothing suggests red leaves lack carotenoids.",
+        "C": "Chlorophyll production stops as days shorten in autumn, not in early summer.",
+        "D": "An early hard frost cuts the season short; cool but not freezing nights produce the brightest reds."
+      },
+      "strategy": "Apply a general statement from the passage to the specific case in the question.",
+      "evidence": [
+        "in many species they come from pigments called anthocyanins, which the leaves produce in autumn"
+      ]
+    },
+    {
+      "id": "GAT-W3-F06",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-P2",
+      "stem": "The main idea of the passage is that ______.",
+      "choices": [
+        "students should stop taking notes in class",
+        "actively recalling information is a more effective way to study than simply rereading it",
+        "exams cause students unnecessary stress",
+        "familiarity with material guarantees understanding"
+      ],
+      "answer": 1,
+      "explanation": "The passage contrasts rereading with retrieval practice, explains why retrieval works better, and recommends frequent low-stakes quizzes.",
+      "distractors": {
+        "A": "Note-taking is not criticized; rereading notes is.",
+        "C": "Stress is not the subject; the author says tests need not be feared.",
+        "D": "The author says familiarity is “easily mistaken” for understanding — the opposite."
+      },
+      "strategy": "Look for the comparison the whole passage is built around.",
+      "evidence": [
+        "Research on memory suggests a more effective approach"
+      ]
+    },
+    {
+      "id": "GAT-W3-F07",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-P2",
+      "stem": "According to paragraph 3, one advantage of retrieval practice is that it ______.",
+      "choices": [
+        "requires less time than rereading",
+        "removes the need for feedback",
+        "shows students what they have not yet learned",
+        "makes material feel more familiar"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 3 says “Retrieval also reveals gaps”: a student who cannot answer discovers what she does not yet know.",
+      "distractors": {
+        "A": "Paragraph 2 compares equal amounts of time; it does not say retrieval takes less.",
+        "B": "Paragraph 4 recommends quizzes “with feedback.”",
+        "D": "Familiarity is associated with rereading, and the author treats it with suspicion."
+      },
+      "strategy": "When a question names a paragraph, the answer is a paraphrase of a sentence in that paragraph.",
+      "evidence": [
+        "Retrieval also reveals gaps"
+      ]
+    },
+    {
+      "id": "GAT-W3-F08",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-P2",
+      "stem": "It can be inferred from paragraph 1 that the author considers rereading ______.",
+      "choices": [
+        "potentially misleading, because it can make students feel more prepared than they are",
+        "the most efficient study method available",
+        "a waste of time in every situation",
+        "more effective than practice questions"
+      ],
+      "answer": 0,
+      "explanation": "The author says familiarity from rereading “is easily mistaken for understanding.” Rereading can therefore give students a false sense of preparation.",
+      "distractors": {
+        "B": "The author describes a more effective method in paragraph 2.",
+        "C": "Paragraph 4 says rereading is not “useless.”",
+        "D": "This reverses the passage’s comparison."
+      },
+      "strategy": "Watch for answers that turn the author’s caution into an extreme position.",
+      "evidence": [
+        "familiarity is easily mistaken for understanding"
+      ]
+    },
+    {
+      "id": "GAT-W3-F09",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-P2",
+      "stem": "The phrase “low-stakes” in paragraph 4 most nearly means ______.",
+      "choices": [
+        "very difficult",
+        "given only once",
+        "written by students",
+        "having little effect on final grades"
+      ],
+      "answer": 3,
+      "explanation": "Low-stakes quizzes are presented as a way to practice without fear (“tests should [not] be feared”). They carry little consequence, such as little effect on grades.",
+      "distractors": {
+        "A": "Difficulty is not implied.",
+        "B": "The quizzes are “used frequently,” not once.",
+        "C": "Who writes the quizzes is not mentioned."
+      },
+      "strategy": "Use the sentence’s purpose — reassurance that tests need not be feared — to infer the meaning.",
+      "evidence": [
+        "None of this means that rereading is useless or that tests should be feared"
+      ]
+    },
+    {
+      "id": "GAT-W3-F10",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "passageId": "GAT-W3-P2",
+      "stem": "The author includes paragraph 4 mainly to ______.",
+      "choices": [
+        "argue that tests should be eliminated",
+        "list the disadvantages of retrieval practice",
+        "prevent readers from drawing an extreme conclusion and offer practical advice",
+        "describe the history of research on memory"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 4 begins “None of this means…”, heading off two extreme conclusions (rereading is useless; tests should be feared), and then recommends frequent low-stakes quizzes.",
+      "distractors": {
+        "A": "The author recommends quizzes.",
+        "B": "No disadvantages of retrieval practice are listed.",
+        "D": "History is not discussed."
+      },
+      "strategy": "“None of this means…” signals that the author is limiting the conclusion readers might draw.",
+      "evidence": [
+        "None of this means that rereading is useless or that tests should be feared"
+      ]
+    },
+    {
+      "id": "GAT-W3-I01",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-P3",
+      "stem": "Which of the following best expresses the main idea of the passage?",
+      "choices": [
+        "The Rosetta Stone made the decipherment of hieroglyphs possible, but success also depended on scholarly knowledge and new thinking.",
+        "The Rosetta Stone was translated as soon as it was discovered.",
+        "Ancient Greek was the most important language of ancient Egypt.",
+        "Champollion discovered the Rosetta Stone in 1799."
+      ],
+      "answer": 0,
+      "explanation": "The passage presents the stone as essential (an “answer key”) but concludes that it was “a tool rather than a solution,” emphasizing Champollion’s knowledge of Coptic and his rejection of an old assumption.",
+      "distractors": {
+        "B": "Decipherment took more than twenty years.",
+        "C": "Greek was useful because scholars could read it; the passage does not rank Egypt’s languages.",
+        "D": "The passage does not say who found the stone; Champollion’s work came later."
+      },
+      "strategy": "When a passage ends with a judgment (“a tool rather than a solution”), the main idea usually includes it.",
+      "evidence": [
+        "it was a tool rather than a solution"
+      ]
+    },
+    {
+      "id": "GAT-W3-I02",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-P3",
+      "stem": "According to the passage, the Greek text on the stone was important because ______.",
+      "choices": [
+        "it was the oldest of the three scripts",
+        "it was written by Champollion",
+        "it explained how to pronounce Coptic",
+        "scholars could already read it"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 says: “Because scholars could read the Greek, the stone offered something like an answer key for the other two.”",
+      "distractors": {
+        "A": "The relative age of the scripts is not discussed.",
+        "B": "Champollion lived about two thousand years after the stone was carved.",
+        "C": "Coptic is a separate language Champollion had studied."
+      },
+      "strategy": "“Because” clauses directly answer “why” detail questions.",
+      "evidence": [
+        "Because scholars could read the Greek"
+      ]
+    },
+    {
+      "id": "GAT-W3-I03",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-P3",
+      "stem": "It can be inferred that the assumption described in paragraph 1 ______.",
+      "choices": [
+        "was confirmed by Champollion’s work",
+        "delayed the decipherment of hieroglyphs",
+        "was first proposed in 1822",
+        "applied only to the Demotic script"
+      ],
+      "answer": 1,
+      "explanation": "Most scholars assumed hieroglyphs stood only for ideas. Champollion showed they also included sound signs, and paragraph 4 says his willingness to abandon this assumption was essential — implying that the assumption had held decipherment back.",
+      "distractors": {
+        "A": "Champollion showed that hieroglyphs included sound signs, which contradicts the assumption.",
+        "C": "The assumption was “long-held” before 1822.",
+        "D": "The assumption concerned hieroglyphs."
+      },
+      "strategy": "Connect information across paragraphs: paragraph 4 explains the significance of the idea introduced in paragraph 1.",
+      "evidence": [
+        "most of which assumed that each hieroglyph stood for an idea rather than a sound",
+        "his willingness to abandon the long-held assumption about hieroglyphs"
+      ]
+    },
+    {
+      "id": "GAT-W3-I04",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-P3",
+      "stem": "How does paragraph 3 relate to paragraph 2?",
+      "choices": [
+        "It provides evidence that the stone was not genuine.",
+        "It repeats the details of the stone’s discovery.",
+        "It shows that the stone’s “answer key” did not lead to an immediate solution.",
+        "It argues that Greek scholars deciphered the hieroglyphs."
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 2 calls the stone “something like an answer key.” Paragraph 3 begins “Even so, decipherment took more than twenty years,” showing the key was not enough on its own.",
+      "distractors": {
+        "A": "The stone’s authenticity is never questioned.",
+        "B": "Paragraph 3 describes Champollion’s work, not the discovery.",
+        "D": "Champollion, a French scholar with knowledge of Coptic, deciphered the hieroglyphs."
+      },
+      "strategy": "Transitions like “even so” show that the next paragraph limits or complicates the previous one.",
+      "evidence": [
+        "something like an answer key",
+        "Even so, decipherment took more than twenty years"
+      ]
+    },
+    {
+      "id": "GAT-W3-I05",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-P3",
+      "stem": "The word “obscure” in paragraph 4 is closest in meaning to ______.",
+      "choices": [
+        "explain",
+        "exaggerate",
+        "confirm",
+        "hide"
+      ],
+      "answer": 3,
+      "explanation": "The stone’s fame can make people overlook the fact that it was only a tool. To obscure a fact is to hide it from view.",
+      "distractors": {
+        "A": "Fame does not explain the fact; it draws attention away from it.",
+        "B": "The fact is not exaggerated; it is overlooked.",
+        "C": "This is the opposite of the intended meaning."
+      },
+      "strategy": "Ask what effect the subject (the stone’s fame) has on the object (the fact).",
+      "evidence": [
+        "The stone’s fame can obscure the fact that it was a tool rather than a solution"
+      ]
+    },
+    {
+      "id": "GAT-W3-I06",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-P4",
+      "stem": "The author’s main purpose in the passage is to ______.",
+      "choices": [
+        "persuade readers to stop buying electric vehicles",
+        "explain how lithium-ion batteries produce electricity",
+        "examine the challenges and possible solutions related to used vehicle batteries",
+        "compare the costs of different mining methods"
+      ],
+      "answer": 2,
+      "explanation": "The passage poses a problem (what to do with used batteries), explains why discarding and recycling are both difficult, and presents proposed solutions.",
+      "distractors": {
+        "A": "The author never argues against electric vehicles.",
+        "B": "How batteries work is not explained.",
+        "D": "Mining costs are mentioned briefly, not compared."
+      },
+      "strategy": "A problem–solution structure suggests a purpose such as “examine a problem and possible responses.”",
+      "evidence": [
+        "raising an urgent question: what should happen to them?",
+        "One proposed solution is to plan for recycling from the start"
+      ]
+    },
+    {
+      "id": "GAT-W3-I07",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-P4",
+      "stem": "According to paragraph 3, recycling batteries is difficult partly because ______.",
+      "choices": [
+        "batteries contain no valuable materials",
+        "batteries from different manufacturers are built differently",
+        "recycling batteries is illegal in many countries",
+        "mining has become cheaper than recycling"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 3 says “Battery designs vary widely between manufacturers, so recyclers often must take each model apart differently.”",
+      "distractors": {
+        "A": "Paragraph 2 says they contain valuable metals.",
+        "C": "Legality is never mentioned.",
+        "D": "No cost comparison between mining and recycling is made."
+      },
+      "strategy": "Locate the paragraph named in the question and match its causes, not causes from elsewhere.",
+      "evidence": [
+        "Battery designs vary widely between manufacturers"
+      ]
+    },
+    {
+      "id": "GAT-W3-I08",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-P4",
+      "stem": "It can be inferred from paragraph 2 that relying entirely on newly mined metals ______.",
+      "choices": [
+        "is better for the environment than recycling",
+        "would make batteries cheaper to produce",
+        "is impossible because the metals have run out",
+        "could leave supplies vulnerable to problems in a few producing countries"
+      ],
+      "answer": 3,
+      "explanation": "The metals are produced in large quantities by only a few countries, and recovering them would make supplies “more secure.” This implies that relying only on mining leaves supplies less secure — vulnerable to problems in those countries.",
+      "distractors": {
+        "A": "The passage favors recovering metals to reduce mining.",
+        "B": "The metals are “costly to mine,” so this is unsupported.",
+        "C": "Nothing says the metals have run out."
+      },
+      "strategy": "If the author says X would make something “more secure,” infer that the absence of X makes it less secure.",
+      "evidence": [
+        "produced in large quantities by only a small number of countries",
+        "make supplies more secure"
+      ]
+    },
+    {
+      "id": "GAT-W3-I09",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-P4",
+      "stem": "What is the relationship between paragraph 3 and paragraph 4?",
+      "choices": [
+        "Paragraph 4 proposes responses to the problems described in paragraph 3.",
+        "Paragraph 4 gives further examples of the problems described in paragraph 3.",
+        "Paragraph 4 contradicts the claim that recycling is difficult.",
+        "Paragraph 4 repeats the main point of paragraph 2."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 describes problems (varied designs, fire risk, energy use); paragraph 4 offers solutions — designing for easy disassembly, clear labeling, and second-life use.",
+      "distractors": {
+        "B": "Paragraph 4 offers solutions, not more problems.",
+        "C": "Paragraph 4 accepts that recycling is difficult and suggests ways to make it easier.",
+        "D": "Paragraph 2 explains why discarding is undesirable; paragraph 4 does something different."
+      },
+      "strategy": "Identify the job each paragraph does (problem, solution, example, contrast) and then describe how the two jobs connect.",
+      "evidence": [
+        "Recycling, however, is technically demanding",
+        "One proposed solution is to plan for recycling from the start"
+      ]
+    },
+    {
+      "id": "GAT-W3-I10",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-P4",
+      "stem": "Which of the following findings would most strengthen the proposal in the first part of paragraph 4?",
+      "choices": [
+        "Consumers prefer electric vehicles with longer driving ranges.",
+        "Batteries designed to be taken apart easily were recycled more quickly and at lower cost than other batteries.",
+        "The price of cobalt rose last year.",
+        "Phones use smaller batteries than electric cars."
+      ],
+      "answer": 1,
+      "explanation": "The proposal claims that designing batteries for easy disassembly would make recycling “safer, cheaper, and faster.” Evidence that such batteries were in fact recycled faster and more cheaply directly supports it.",
+      "distractors": {
+        "A": "Driving range is unrelated to recycling.",
+        "C": "Higher cobalt prices might make recycling more valuable, but they do not support the specific design proposal.",
+        "D": "Battery size in phones is irrelevant to the proposal."
+      },
+      "strategy": "To evaluate a proposal, look for evidence that tests its specific predicted benefits.",
+      "evidence": [
+        "recycling could become safer, cheaper, and faster"
+      ]
+    },
+    {
+      "id": "GAT-W3-A01",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-P5",
+      "stem": "Which of the following best summarizes the passage?",
+      "choices": [
+        "The gig economy has harmed everyone who works in it.",
+        "Digital platforms should be banned from hiring independent contractors.",
+        "Surveys show that most gig workers would prefer permanent jobs.",
+        "The gig economy offers real flexibility but also raises concerns about security, prompting discussion of new forms of protection."
+      ],
+      "answer": 3,
+      "explanation": "The passage presents flexibility (paragraph 1), insecurity (paragraph 2), workers’ mixed experiences (paragraph 3) and possible reforms (paragraph 4). Choice D captures this balanced development.",
+      "distractors": {
+        "A": "Paragraph 1 and the surveys describe real benefits; “everyone” is an extreme generalization.",
+        "B": "No ban is proposed; the passage discusses new employment categories.",
+        "C": "The surveys show a mixed picture, not a preference for permanent jobs."
+      },
+      "strategy": "In balanced passages, eliminate summaries that take only one side.",
+      "evidence": [
+        "Supporters of this “gig economy” emphasize flexibility",
+        "Critics point to what that flexibility may cost"
+      ]
+    },
+    {
+      "id": "GAT-W3-A02",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-P5",
+      "stem": "According to paragraph 3, gig workers can both value flexibility and feel anxious about income because ______.",
+      "choices": [
+        "workers’ experiences depend partly on how much they rely on gig work",
+        "surveys of gig workers are usually inaccurate",
+        "platforms pay higher rates to part-time workers",
+        "most gig workers also have permanent jobs"
+      ],
+      "answer": 0,
+      "explanation": "The author explains that the findings are “not contradictory”: workers who use gig work to supplement a salary mainly value flexibility, while those who depend on it entirely may mainly experience insecurity.",
+      "distractors": {
+        "B": "The author treats the survey findings as valid and reconciles them.",
+        "C": "Pay rates for part-time workers are not mentioned.",
+        "D": "The passage describes some workers with a stable salary, not “most.”"
+      },
+      "strategy": "When an author says two findings are “not contradictory,” the next sentence usually explains how they fit together.",
+      "evidence": [
+        "The two findings are not contradictory",
+        "For a worker who uses gig work to supplement a stable salary"
+      ]
+    },
+    {
+      "id": "GAT-W3-A03",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-P5",
+      "stem": "The word “supplement” in paragraph 3 is closest in meaning to ______.",
+      "choices": [
+        "replace",
+        "reduce",
+        "add to",
+        "delay"
+      ],
+      "answer": 2,
+      "explanation": "The worker has a stable salary and uses gig work in addition to it, so “supplement” means add to.",
+      "distractors": {
+        "A": "The salary is still stable, so it is not replaced.",
+        "B": "Extra work would not reduce a salary.",
+        "D": "Timing is not involved."
+      },
+      "strategy": "Check the logic: a person with a stable salary who also does gig work is adding to that salary.",
+      "evidence": [
+        "uses gig work to supplement a stable salary"
+      ]
+    },
+    {
+      "id": "GAT-W3-A04",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-P5",
+      "stem": "It can be inferred from paragraph 2 that classifying gig workers as employees rather than as independent contractors would generally ______.",
+      "choices": [
+        "eliminate their flexibility entirely",
+        "give them access to some protections they currently lack",
+        "make their earnings more unpredictable",
+        "end the use of digital platforms"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 links contractor status to the absence of paid leave, work-based health insurance and guaranteed minimum income. This implies that employee status would generally bring some of these protections.",
+      "distractors": {
+        "A": "Paragraph 4 suggests flexibility and protections might be combined, so “entirely” is unsupported.",
+        "C": "The passage links unpredictability to demand and platform rules, not to employee status.",
+        "D": "Nothing suggests platforms would disappear."
+      },
+      "strategy": "If a status “can mean” losing certain benefits, the opposite status implies having them — but avoid extreme versions of the inference.",
+      "evidence": [
+        "classified as independent contractors rather than employees, which can mean that they receive no paid leave"
+      ]
+    },
+    {
+      "id": "GAT-W3-A05",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-P5",
+      "stem": "The author’s attitude toward the reforms described in paragraph 4 can best be described as ______.",
+      "choices": [
+        "enthusiastic support",
+        "complete rejection",
+        "cautious interest",
+        "indifference"
+      ],
+      "answer": 2,
+      "explanation": "The author says it “remains uncertain” whether the reforms will satisfy everyone, but treats them as reflecting “a growing recognition” of a real problem. That is cautious interest — neither enthusiasm nor rejection.",
+      "distractors": {
+        "A": "The author openly states uncertainty about the reforms’ success.",
+        "B": "The author treats the reforms as a reasonable response to a real problem.",
+        "D": "The author engages seriously with the reforms."
+      },
+      "strategy": "Tone is revealed by qualifiers: “remains uncertain, but they reflect…” signals a measured view.",
+      "evidence": [
+        "Whether such reforms can satisfy both workers and platforms remains uncertain, but they reflect a growing recognition"
+      ]
+    },
+    {
+      "id": "GAT-W3-A06",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-P6",
+      "stem": "The passage is mainly concerned with ______.",
+      "choices": [
+        "how antibiotic resistance develops and why careful use of antibiotics matters",
+        "the history of a single antibiotic",
+        "the reasons viral infections are difficult to treat",
+        "methods for raising farm animals more quickly"
+      ],
+      "answer": 0,
+      "explanation": "The passage explains how resistance arises (paragraph 2), how human practices speed it up (paragraph 3), and why experts favor careful use, or stewardship (paragraph 4).",
+      "distractors": {
+        "B": "No single antibiotic is discussed.",
+        "C": "Viral illness is mentioned only as an example of unnecessary use.",
+        "D": "Farm animals are one example of overuse."
+      },
+      "strategy": "Reject answers built on a single example from the passage.",
+      "evidence": [
+        "Repeated exposure therefore tends to favor resistance",
+        "stewardship"
+      ]
+    },
+    {
+      "id": "GAT-W3-A07",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-P6",
+      "stem": "The author compares repeated antibiotic exposure to a filter in order to ______.",
+      "choices": [
+        "show that antibiotics remove all bacteria",
+        "suggest that resistance can easily be reversed",
+        "illustrate how the drug leaves only resistant bacteria to multiply",
+        "describe how antibiotics are manufactured"
+      ],
+      "answer": 2,
+      "explanation": "A filter lets only certain particles through; similarly, an antibiotic kills susceptible bacteria and leaves the resistant ones. The comparison illustrates this selection process.",
+      "distractors": {
+        "A": "The point is that resistant bacteria survive.",
+        "B": "Nothing suggests resistance is easily reversed.",
+        "D": "Manufacturing is not discussed."
+      },
+      "strategy": "For an analogy, identify which features of the familiar object match the process being explained.",
+      "evidence": [
+        "much as a filter allows only certain particles through"
+      ]
+    },
+    {
+      "id": "GAT-W3-A08",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-P6",
+      "stem": "It can be inferred from paragraph 3 that prescribing antibiotics for viral illnesses is harmful mainly because it ______.",
+      "choices": [
+        "makes viruses more dangerous",
+        "gives resistant bacteria opportunities to spread without treating the illness",
+        "costs more than other treatments",
+        "prevents patients from finishing their treatment"
+      ],
+      "answer": 1,
+      "explanation": "Antibiotics are “useless” against viral illnesses, and “each unnecessary use gives resistant bacteria another opportunity to spread.” Such prescriptions bring the risk without any benefit.",
+      "distractors": {
+        "A": "The passage discusses resistance in bacteria, not changes in viruses.",
+        "C": "Cost is not mentioned.",
+        "D": "Stopping treatment early is a separate practice listed in the same sentence."
+      },
+      "strategy": "Combine two statements in a paragraph to form the inference: here, “useless” plus “unnecessary use… spread.”",
+      "evidence": [
+        "against which they are useless",
+        "Each unnecessary use gives resistant bacteria another opportunity to spread"
+      ]
+    },
+    {
+      "id": "GAT-W3-A09",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-P6",
+      "stem": "Which statement is best supported by paragraph 4?",
+      "choices": [
+        "New antibiotics will permanently solve the problem of resistance.",
+        "Experts believe research on new antibiotics should stop.",
+        "Stewardship takes longer to put into practice than developing new drugs.",
+        "Because resistance can emerge even to new drugs, careful use of existing ones is important."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 4 notes that resistance “can eventually emerge to any new drug” and, “for this reason,” experts emphasize careful use of existing antibiotics.",
+      "distractors": {
+        "A": "Resistance can emerge to any new drug, so no permanent solution is suggested.",
+        "B": "Developing new drugs is described as “one response,” not something to stop.",
+        "C": "The passage says developing new drugs is slow; it does not compare this with how long stewardship takes."
+      },
+      "strategy": "“For this reason” links evidence to a conclusion — the best-supported statement usually connects both.",
+      "evidence": [
+        "resistance can eventually emerge to any new drug",
+        "For this reason, public-health experts increasingly emphasize stewardship"
+      ]
+    },
+    {
+      "id": "GAT-W3-A10",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "independent",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "passageId": "GAT-W3-P6",
+      "stem": "The word “underestimated” in paragraph 2 suggests that the early observers ______.",
+      "choices": [
+        "failed to appreciate the bacteria’s ability to adapt",
+        "exaggerated the dangers of infection",
+        "misunderstood how antibiotics are prescribed",
+        "correctly predicted the rise of resistance"
+      ],
+      "answer": 0,
+      "explanation": "The observers predicted infectious disease would cease to be a serious threat. Saying they “underestimated the bacteria” means they did not appreciate how bacteria could survive and spread resistance.",
+      "distractors": {
+        "B": "They were too optimistic, not too fearful.",
+        "C": "Prescribing practices are discussed later and are not what was underestimated.",
+        "D": "Their prediction was wrong, as the rest of the paragraph shows."
+      },
+      "strategy": "Connect a word to what it refers back to — here, the overly optimistic prediction at the end of paragraph 1.",
+      "evidence": [
+        "some observers predicted that infectious disease would soon cease to be a serious threat",
+        "That optimism underestimated the bacteria"
+      ]
+    },
+    {
+      "id": "GAT-W3-X01",
+      "exam": "GAT",
+      "week": 3,
+      "bank": "exit",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageId": "GAT-W3-PX",
+      "stem": "What is the author’s main purpose in the passage?",
+      "choices": [
+        "to argue that local solar time was more accurate than standard time",
+        "to describe how travel on horseback became faster",
+        "to compare British and foreign railway companies",
+        "to explain how the needs of railways led to the adoption of standard time"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 1 describes local solar time and why it once worked; paragraph 2 shows that railways needed shared timetables, which led to standard time.",
+      "distractors": {
+        "A": "Accuracy is not compared.",
+        "B": "Horseback travel is mentioned only as a contrast.",
+        "C": "Britain is the only railway example described in detail."
+      },
+      "strategy": "Purpose questions ask what the passage does as a whole — trace how the first paragraph sets up the second.",
+      "evidence": [
+        "Railways changed that",
+        "adopted a single standard time"
+      ]
+    }
+  ]
+}

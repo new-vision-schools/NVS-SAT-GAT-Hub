@@ -1,0 +1,80 @@
+{
+  "id": "sat-transitions",
+  "order": 4,
+  "domain": "Expression of Ideas",
+  "skill": "Transitions",
+  "title": "Transitions",
+  "summary": "Transition questions ask for the word or phrase that best connects two ideas. The test is logic, not punctuation: decide how the second idea relates to the first (addition, contrast, concession, cause and effect, example, comparison, sequence, clarification or conclusion), then choose the transition that signals exactly that relationship.",
+  "stems": [
+    "Which choice completes the text with the most logical transition?"
+  ],
+  "strategy": [
+    {
+      "step": "Read the sentence before the blank",
+      "detail": "Summarize its point in a few words."
+    },
+    {
+      "step": "Read the sentence after the blank",
+      "detail": "Summarize its point, ignoring the blank."
+    },
+    {
+      "step": "Name the relationship",
+      "detail": "Same direction (addition, example, comparison, clarification, conclusion), opposite direction (contrast, concession) or consequence (cause and effect, sequence)."
+    },
+    {
+      "step": "Group the choices",
+      "detail": "Sort the transitions by relationship type; three will signal the wrong relationship."
+    },
+    {
+      "step": "Confirm by reading aloud",
+      "detail": "Read both sentences with your transition. The logic should be immediately clear."
+    }
+  ],
+  "traps": [
+    {
+      "name": "Choosing by sound",
+      "desc": "Picking a transition that sounds formal or academic instead of one that signals the right relationship."
+    },
+    {
+      "name": "Example vs. conclusion",
+      "desc": "Confusing a specific instance (For example) with a summary (In short)."
+    },
+    {
+      "name": "Contrast vs. concession",
+      "desc": "Concession admits a point and then answers it (Admittedly… Nevertheless); simple contrast just shows difference (In contrast)."
+    },
+    {
+      "name": "Cause in the wrong direction",
+      "desc": "Using As a result when the second sentence is a reason, not a result."
+    }
+  ],
+  "relationships": [
+    "addition",
+    "contrast",
+    "concession",
+    "cause and effect",
+    "exemplification",
+    "comparison",
+    "sequence",
+    "clarification",
+    "conclusion"
+  ],
+  "recap": [
+    "Relationship first, transition second.",
+    "Same direction, opposite direction or consequence?",
+    "Concession = admit, then answer.",
+    "Read the pair aloud with your choice."
+  ],
+  "exam": "SAT",
+  "type": "essentials",
+  "status": "ready",
+  "collection": "SAT Strategy Essentials",
+  "collectionSubtitle": "Four essential skills for comprehensive SAT preparation.",
+  "selfPaced": "Self-paced supplementary module. It is not part of the seven-week Classroom Mode roadmap and needs no teacher preparation.",
+  "modeled": [
+    "SAT-ESS-TRN-M01",
+    "SAT-ESS-TRN-M02"
+  ],
+  "practiceCount": 10,
+  "questionCount": 12
+}

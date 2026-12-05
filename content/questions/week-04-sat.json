@@ -1,0 +1,1225 @@
+{
+  "meta": {
+    "exam": "SAT",
+    "week": 4,
+    "skill": "Text Structure and Purpose",
+    "note": "Original SAT-style practice items written for New Vision Schools. Historical and scientific details are stated as generally reported; fictional narratives are labelled. Not official College Board material."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "SAT-W4-D01",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "diagnostic",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "In the 1940s, the Egyptian architect Hassan Fathy began designing homes built from mud brick, a material many of his contemporaries considered old-fashioned. Fathy argued that mud brick was inexpensive, could be made by local workers, and kept interiors cooler in the desert heat than concrete did. His village of New Gourna, near Luxor, was intended to show that traditional materials could meet modern housing needs.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To argue that concrete should no longer be used for housing in Egypt",
+        "To describe the step-by-step process of making mud bricks",
+        "To present an architect’s case that a traditional building material could suit modern needs",
+        "To explain why the residents of New Gourna eventually left the village"
+      ],
+      "answer": 2,
+      "explanation": "The text introduces Fathy, lists his reasons for using mud brick (cheap, locally made, cool) and ends with the goal of New Gourna: to show that “traditional materials could meet modern housing needs.” Its purpose is to present that case.",
+      "distractors": {
+        "A": "Fathy prefers mud brick for homes, but the text never calls for concrete to stop being used.",
+        "B": "The text gives reasons for using mud brick, not instructions for making it.",
+        "D": "The text says nothing about what later happened to the village’s residents."
+      },
+      "strategy": "For purpose questions, ask why the author wrote the whole text. The answer must cover the full text and nothing beyond it.",
+      "evidence": [
+        "traditional materials could meet modern housing needs",
+        "Fathy argued that mud brick was inexpensive"
+      ]
+    },
+    {
+      "id": "SAT-W4-M01",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "modeled",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "The greater honeyguide, a bird found in sub-Saharan Africa, feeds on beeswax. __Unable to open bees’ nests on their own, the birds rely on help.__ When a honeyguide finds a nest, it leads human honey-hunters to it with a distinctive chattering call. After the hunters break open the nest and collect the honey, the bird eats the wax that remains.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It describes the call that honeyguides use to attract honey-hunters.",
+        "It identifies a limitation that explains why cooperating with humans benefits the birds.",
+        "It suggests that honeyguides are less intelligent than other birds.",
+        "It contrasts the diet of honeyguides with the diet of humans."
+      ],
+      "answer": 1,
+      "explanation": "What the sentence SAYS: the birds cannot open nests themselves. What it DOES: it states a limitation, and that limitation explains why the cooperation in the next sentences is useful to the bird. The hunters open the nest; the bird gets the wax.",
+      "distractors": {
+        "A": "The call is described in the next sentence, not the underlined one.",
+        "C": "Being unable to open a nest is a physical limitation; the text says nothing about intelligence.",
+        "D": "The text mentions what each partner takes, but the underlined sentence makes no contrast between diets."
+      },
+      "strategy": "Separate what the sentence says from what it does. Then ask how it connects to the sentences before and after it.",
+      "evidence": [
+        "Unable to open bees’ nests on their own, the birds rely on help.",
+        "it leads human honey-hunters to it"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "This is a function question. The answer describes the job the underlined sentence does in the whole text, not just its content. Function answers usually begin with verbs: introduces, identifies, explains, contrasts.",
+          "highlight": []
+        },
+        {
+          "title": "Say what the sentence SAYS",
+          "text": "Paraphrase literally: honeyguides cannot open bees’ nests by themselves, so they need help.",
+          "highlight": [
+            "Unable to open bees’ nests on their own, the birds rely on help."
+          ]
+        },
+        {
+          "title": "Decide what the sentence DOES",
+          "text": "Look at the sentences around it. Before it, the bird eats wax. After it, the bird leads people to nests and eats the leftover wax. The underlined sentence names the problem that this partnership solves. So its job is to set up the reason for the cooperation.",
+          "highlight": [
+            "it leads human honey-hunters to it",
+            "the bird eats the wax that remains"
+          ]
+        },
+        {
+          "title": "Eliminate choices that describe other sentences or add ideas",
+          "text": "A describes the next sentence. C adds a claim about intelligence that the text never makes. D invents a contrast. Each is about the wrong sentence or goes beyond the text.",
+          "eliminate": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "B matches both parts: a limitation (cannot open nests) and its role (explains why cooperation helps the bird). Strategy: content first, then connection.",
+          "highlightChoices": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W4-M02",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "modeled",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "Every morning at four, Mrs. Haddad unlocked the bakery, lit the oven and shaped the first loaves in the same order she had followed for thirty years. Customers could set their watches by the smell of bread drifting down the street at six. One Tuesday, however, the power failed just as the oven reached full heat. Standing in the dark kitchen, Mrs. Haddad realized she had no idea what to do with a morning that did not follow her plan.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        "The narrator recalls Mrs. Haddad’s childhood and then describes her present life.",
+        "A problem at the bakery is described, and then Mrs. Haddad’s solution is explained.",
+        "The bakery is described first from the customers’ point of view and then from Mrs. Haddad’s.",
+        "A long-established routine is described, and then an interruption to it is presented along with the character’s reaction."
+      ],
+      "answer": 3,
+      "explanation": "Sentences 1–2 describe a routine kept for thirty years. “However” in sentence 3 introduces an interruption (the power fails). Sentence 4 gives Mrs. Haddad’s reaction: she does not know what to do. Choice D names all three parts in order.",
+      "distractors": {
+        "A": "The text never describes Mrs. Haddad’s childhood; “thirty years” refers to her working routine.",
+        "B": "No solution is given. The text ends with her realizing she does not know what to do.",
+        "C": "The customers appear in only one sentence; the text is not divided into two points of view."
+      },
+      "strategy": "For structure questions, label each sentence’s job (routine, turn, reaction), then choose the answer that lists those jobs in the same order.",
+      "evidence": [
+        "in the same order she had followed for thirty years",
+        "One Tuesday, however, the power failed",
+        "she had no idea what to do with a morning that did not follow her plan"
+      ],
+      "passageTitle": "The following text is from an original short story.",
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "This is an overall-structure question. The answer must describe how the WHOLE text is organized, from first sentence to last, in order.",
+          "highlight": []
+        },
+        {
+          "title": "Label each part by its job",
+          "text": "Sentences 1–2: a fixed routine (the same order for thirty years; customers could set their watches by it). Their job is to establish what is normal.",
+          "highlight": [
+            "in the same order she had followed for thirty years",
+            "Customers could set their watches by the smell of bread"
+          ]
+        },
+        {
+          "title": "Find the turn",
+          "text": "“However” signals a shift. The power fails, so the routine is interrupted. The final sentence shows her reaction: she does not know what to do. Notice there is no solution.",
+          "highlight": [
+            "One Tuesday, however, the power failed",
+            "she had no idea what to do with a morning that did not follow her plan"
+          ]
+        },
+        {
+          "title": "Test each choice against the labels",
+          "text": "A invents a childhood. B adds a solution the text does not give. C claims two points of view, but the customers appear in only one sentence.",
+          "eliminate": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "D matches routine → interruption → reaction. Strategy: write a three-word outline before reading the choices, then reject any choice that adds a part the text does not have.",
+          "highlightChoices": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W4-G01",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "guided",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "Many cities have begun installing public water fountains designed for refilling reusable bottles. Supporters say the fountains reduce the number of single-use plastic bottles that people buy. Some of the fountains even display a counter showing how many plastic bottles have been “saved” by people using them.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To describe a public facility and the reason supporters give for installing it",
+        "To criticize cities for wasting drinking water",
+        "To explain how the counters on refill fountains are manufactured",
+        "To compare the quality of tap water with that of bottled water"
+      ],
+      "answer": 0,
+      "explanation": "The text describes refill fountains, gives supporters’ reason for them (fewer single-use plastic bottles) and adds a detail (the counters) that supports that reason.",
+      "distractors": {
+        "B": "The text presents the fountains positively and never mentions wasted water.",
+        "C": "The counters are mentioned, but how they are made is not.",
+        "D": "Water quality is never discussed."
+      },
+      "strategy": "Summarize the text in one sentence before you read the choices; the correct purpose should sound like your summary.",
+      "evidence": [
+        "Supporters say the fountains reduce the number of single-use plastic bottles"
+      ]
+    },
+    {
+      "id": "SAT-W4-G02",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "guided",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "Rashid had promised himself he would not look back at the house as the taxi pulled away. He had said his goodbyes, packed every box and handed the keys to the new owners. __He looked back anyway.__ Through the rear window, the house seemed smaller than he remembered, its blue door already belonging to someone else.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It describes the physical appearance of the house.",
+        "It explains why Rashid decided to sell the house.",
+        "It shows that Rashid’s feelings override the resolution described earlier.",
+        "It introduces the new owners of the house."
+      ],
+      "answer": 2,
+      "explanation": "The first sentence states Rashid’s promise not to look back. The underlined sentence breaks that promise, so it shows that his emotions are stronger than his resolution. The word “anyway” signals the contrast.",
+      "distractors": {
+        "A": "The house is described in the next sentence, not the underlined one.",
+        "B": "No reason for selling is given anywhere in the text.",
+        "D": "The new owners are mentioned earlier, and only briefly."
+      },
+      "strategy": "Short sentences in fiction often mark a turning point. Connect the sentence to the expectation set up before it.",
+      "evidence": [
+        "Rashid had promised himself he would not look back",
+        "He looked back anyway."
+      ],
+      "passageTitle": "The following text is from an original short story."
+    },
+    {
+      "id": "SAT-W4-G03",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "guided",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "In 1858, engineers completed the first telegraph cable across the Atlantic Ocean, and Queen Victoria exchanged messages with US President James Buchanan. Within weeks, however, the cable failed. Rather than abandoning the project, engineers studied the failure, designed a stronger, better-insulated cable and in 1866 laid a line that worked reliably for years.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        "It compares the work of two inventors who competed to build the same cable.",
+        "It argues that the telegraph was less important than later inventions.",
+        "It describes a technical problem that engineers were never able to solve.",
+        "It describes an early achievement, notes its failure and then explains how a lasting success was later reached."
+      ],
+      "answer": 3,
+      "explanation": "Sentence 1: the 1858 achievement. Sentence 2: “however,” the cable failed. Sentence 3: engineers learned from the failure and succeeded in 1866. D follows that order exactly.",
+      "distractors": {
+        "A": "No competing inventors are mentioned.",
+        "B": "No later inventions are discussed or compared.",
+        "C": "The problem was solved in 1866."
+      },
+      "strategy": "Track the timeline and the signal words (“however,” “rather than”); structure answers follow the same sequence.",
+      "evidence": [
+        "Within weeks, however, the cable failed",
+        "in 1866 laid a line that worked reliably for years"
+      ]
+    },
+    {
+      "id": "SAT-W4-G04",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "guided",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "An octopus has about 500 million neurons, a number comparable to that of a dog. __Remarkably, roughly two-thirds of these neurons are located not in its brain but in its eight arms.__ This arrangement may allow each arm to respond to touch and taste with some independence, even while the brain is directing the animal’s overall movement.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It compares the intelligence of octopuses with that of dogs.",
+        "It presents an unusual feature whose possible consequence the next sentence describes.",
+        "It challenges the number of neurons given in the first sentence.",
+        "It describes the method scientists use to count neurons."
+      ],
+      "answer": 1,
+      "explanation": "The underlined sentence reports a surprising fact (“Remarkably”): most neurons are in the arms. The next sentence, beginning “This arrangement,” explains what that fact may allow, so the underlined sentence sets up that explanation.",
+      "distractors": {
+        "A": "The dog comparison is about neuron numbers and appears in the first sentence, not the underlined one.",
+        "C": "It accepts the 500 million figure and describes where those neurons are.",
+        "D": "No counting method is described."
+      },
+      "strategy": "Look for words that point back (“This arrangement”). They show how the underlined sentence connects to what follows.",
+      "evidence": [
+        "roughly two-thirds of these neurons are located not in its brain but in its eight arms",
+        "This arrangement may allow each arm"
+      ]
+    },
+    {
+      "id": "SAT-W4-G05",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "guided",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "Some studies have suggested that students who take notes by hand remember lectures better than students who type their notes. One explanation is that writing by hand is slower, so students must summarize ideas rather than copy every word. Other researchers, however, have not found the same effect when repeating these experiments, and the question remains open.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To present a possible advantage of handwritten notes while noting that the evidence is unsettled",
+        "To argue that schools should ban laptops in classrooms",
+        "To give students instructions for taking effective notes",
+        "To show that typing notes is more effective than writing by hand"
+      ],
+      "answer": 0,
+      "explanation": "The text presents a claimed advantage of handwriting and a possible reason for it, then says other researchers have not confirmed the effect and “the question remains open.” A captures both halves.",
+      "distractors": {
+        "B": "The text recommends no policy at all.",
+        "C": "It reports research findings; it gives no step-by-step instructions.",
+        "D": "The text does not claim typing is better; it says the evidence is mixed."
+      },
+      "strategy": "When a text ends with a qualification (“however… remains open”), the purpose answer must include that balance.",
+      "evidence": [
+        "Other researchers, however, have not found the same effect",
+        "the question remains open"
+      ]
+    },
+    {
+      "id": "SAT-W4-X01",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "exit",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "Near the equator lies a region that sailors called the doldrums, where winds are often extremely weak. __For sailing ships that depended entirely on wind, this calm could be dangerous.__ Crews sometimes drifted for weeks, running low on fresh water and food as they waited for a breeze.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It defines the term “doldrums.”",
+        "It explains why the condition described in the previous sentence mattered, setting up the details that follow.",
+        "It contrasts sailing ships with modern engine-powered ships.",
+        "It argues that sailors should have avoided the equator."
+      ],
+      "answer": 1,
+      "explanation": "Sentence 1 describes the condition (weak winds). The underlined sentence explains why it mattered: ships that needed wind were in danger. The last sentence gives specific examples of that danger.",
+      "distractors": {
+        "A": "The first sentence defines the doldrums; the underlined sentence explains their effect.",
+        "C": "Modern ships are never mentioned.",
+        "D": "The text gives no advice about where sailors should have gone."
+      },
+      "strategy": "A sentence between a description and examples often explains the significance of the description.",
+      "evidence": [
+        "For sailing ships that depended entirely on wind, this calm could be dangerous.",
+        "Crews sometimes drifted for weeks"
+      ]
+    },
+    {
+      "id": "SAT-W4-F01",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "Sea turtle hatchlings usually leave their nests at night and crawl toward the brightest horizon, which on a natural beach is the sea. Bright lights from buildings near the shore can confuse the hatchlings and lead them inland instead. For this reason, some coastal towns ask residents to turn off or shield outdoor lights during nesting season.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To describe how sea turtles build their nests",
+        "To argue that all beaches should be closed at night",
+        "To explain why some coastal towns limit outdoor lighting during part of the year",
+        "To compare several species of sea turtle"
+      ],
+      "answer": 2,
+      "explanation": "The text explains that hatchlings follow light, that building lights can mislead them, and that “for this reason” some towns limit lights. The whole text builds toward explaining that rule.",
+      "distractors": {
+        "A": "Nest building is never described.",
+        "B": "Only lighting is restricted; beaches are not closed.",
+        "D": "Only one general group of turtles is discussed."
+      },
+      "strategy": "Phrases like “for this reason” often point to the author’s main point.",
+      "evidence": [
+        "For this reason, some coastal towns ask residents to turn off or shield outdoor lights"
+      ]
+    },
+    {
+      "id": "SAT-W4-F02",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "__Rain drummed against the tall windows of the old library, and the reading room smelled of damp coats and paper.__ Lina found a seat near the radiator and opened the letter she had been carrying all day. Her hands, she noticed, were not quite steady.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It establishes the setting in which the main action takes place.",
+        "It explains why Lina is nervous.",
+        "It describes the contents of the letter.",
+        "It introduces a conflict between Lina and another character."
+      ],
+      "answer": 0,
+      "explanation": "The underlined sentence describes the place and atmosphere: rain, the old library, the smell of the reading room. The action (Lina opening the letter) then happens in that setting.",
+      "distractors": {
+        "B": "Her nervousness is shown later, and no cause is given.",
+        "C": "The letter’s contents are never revealed.",
+        "D": "No other character appears."
+      },
+      "strategy": "Opening sentences in fiction often establish setting: where, when and what the place feels like.",
+      "evidence": [
+        "Rain drummed against the tall windows of the old library"
+      ],
+      "passageTitle": "The following text is from an original short story."
+    },
+    {
+      "id": "SAT-W4-F03",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "Bamboo is sometimes mistaken for a tree, but it is actually a type of grass. Like other grasses, it spreads through underground stems. Some species are among the fastest-growing plants on Earth and can grow nearly a meter in a single day.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        "It describes a problem and then proposes a solution.",
+        "It tells the story of an event in the order it happened.",
+        "It compares two plants in detail.",
+        "It corrects a common misconception and then presents further facts about the plant."
+      ],
+      "answer": 3,
+      "explanation": "Sentence 1 corrects a mistaken belief (bamboo is a grass, not a tree). Sentences 2–3 add facts about bamboo.",
+      "distractors": {
+        "A": "No problem or solution is presented.",
+        "B": "No event or sequence of events is described.",
+        "C": "Trees are mentioned only to correct the mistake; no detailed comparison follows."
+      },
+      "strategy": "“Sometimes mistaken for… but actually” signals a correction.",
+      "evidence": [
+        "Bamboo is sometimes mistaken for a tree, but it is actually a type of grass"
+      ]
+    },
+    {
+      "id": "SAT-W4-F04",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "For centuries, the city of Kashgar, in what is now western China, was an important stop on the trade routes known as the Silk Road. Merchants traveling between China and Central Asia rested there, exchanged goods and prepared for difficult journeys across mountains and deserts.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To argue that the Silk Road should be rebuilt",
+        "To describe the historical role of a city on major trade routes",
+        "To explain how silk is produced",
+        "To describe the modern economy of Kashgar"
+      ],
+      "answer": 1,
+      "explanation": "Both sentences describe Kashgar’s past importance: a stop where merchants rested, traded and prepared for journeys.",
+      "distractors": {
+        "A": "No argument about rebuilding is made.",
+        "C": "Silk production is never described.",
+        "D": "The text is about the past (“for centuries… was”), not the present."
+      },
+      "strategy": "Check verb tense: a text written in the past tense rarely has a purpose about the present.",
+      "evidence": [
+        "was an important stop on the trade routes known as the Silk Road"
+      ]
+    },
+    {
+      "id": "SAT-W4-F05",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "__Many people believe that bats are blind.__ In fact, all bat species can see, and some see quite well. Many bats also use echolocation, producing sounds and listening to the echoes to locate insects in the dark.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It states the main claim that the author supports.",
+        "It describes how echolocation works.",
+        "It explains why bats hunt at night.",
+        "It presents a common belief that the text goes on to correct."
+      ],
+      "answer": 3,
+      "explanation": "The underlined sentence states a popular belief; “In fact” in the next sentence corrects it.",
+      "distractors": {
+        "A": "The author disagrees with this belief.",
+        "B": "Echolocation is explained in the last sentence.",
+        "C": "The text does not explain why bats hunt at night."
+      },
+      "strategy": "“Many people believe…” followed by “In fact…” is a correction structure.",
+      "evidence": [
+        "Many people believe that bats are blind.",
+        "In fact, all bat species can see"
+      ]
+    },
+    {
+      "id": "SAT-W4-F06",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "Every evening, Yusuf’s grandfather sat on the harbor wall mending fishing nets. His fingers moved quickly, tying knots that Yusuf could barely follow. “One day these will be your hands,” his grandfather said, without looking up.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To portray a moment that reveals the grandfather’s skill and his hopes for Yusuf’s future",
+        "To explain step by step how fishing nets are made",
+        "To describe an argument between Yusuf and his grandfather",
+        "To compare fishing in the past with fishing today"
+      ],
+      "answer": 0,
+      "explanation": "The text shows the grandfather’s quick, skilled hands and ends with his words, which express his expectation that Yusuf will one day do the same work.",
+      "distractors": {
+        "B": "No steps are explained; the knots are too fast for Yusuf to follow.",
+        "C": "There is no disagreement.",
+        "D": "No comparison between time periods is made."
+      },
+      "strategy": "In fiction, purpose answers often describe what a scene reveals about a character.",
+      "evidence": [
+        "His fingers moved quickly",
+        "“One day these will be your hands,”"
+      ],
+      "passageTitle": "The following text is from an original short story."
+    },
+    {
+      "id": "SAT-W4-F07",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "Starting a small vegetable garden requires a few basic steps. First, choose a spot that receives at least six hours of sunlight a day. Next, loosen the soil and mix in compost. Finally, plant seeds at the depth shown on the packet and water them regularly.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        "It presents two opinions about gardening.",
+        "It tells the history of a particular garden.",
+        "It introduces a task and then lists the steps for completing it in order.",
+        "It describes a problem and explains why it cannot be solved."
+      ],
+      "answer": 2,
+      "explanation": "Sentence 1 introduces the task; “First,” “Next” and “Finally” list the steps in order.",
+      "distractors": {
+        "A": "No opinions are compared.",
+        "B": "No particular garden or history is described.",
+        "D": "No problem is presented."
+      },
+      "strategy": "Sequence words (first, next, finally) signal a step-by-step structure.",
+      "evidence": [
+        "First, choose a spot",
+        "Finally, plant seeds"
+      ]
+    },
+    {
+      "id": "SAT-W4-F08",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "In the kitchen, tomatoes are usually treated as vegetables and added to salads and sauces. __Botanically, however, a tomato is a fruit, because it develops from a flower and contains seeds.__ The same is true of cucumbers and peppers.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It explains how to cook tomatoes.",
+        "It offers a scientific classification that differs from everyday usage.",
+        "It lists vegetables that are commonly used in salads.",
+        "It argues that cooks should stop using tomatoes in salads."
+      ],
+      "answer": 1,
+      "explanation": "Sentence 1 gives the everyday view (tomatoes as vegetables). The underlined sentence, signaled by “however,” gives the botanical classification and the reason for it.",
+      "distractors": {
+        "A": "No cooking method is given.",
+        "C": "It classifies tomatoes; it does not list vegetables.",
+        "D": "No advice is given to cooks."
+      },
+      "strategy": "“However” often marks the sentence that contrasts with what came before.",
+      "evidence": [
+        "Botanically, however, a tomato is a fruit"
+      ]
+    },
+    {
+      "id": "SAT-W4-F09",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "Beginning next month, the school library will stay open until 5:00 p.m. on Mondays and Wednesdays. The longer hours are intended to give students a quiet place to study after school. Students who arrive after 3:30 p.m. must sign in at the front desk.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To inform students about a change in library hours and a related rule",
+        "To persuade students to read more books",
+        "To describe the history of the school library",
+        "To complain about noise in the library"
+      ],
+      "answer": 0,
+      "explanation": "The notice announces new hours, explains why and gives a sign-in rule. Its purpose is to inform.",
+      "distractors": {
+        "B": "Reading more books is not mentioned.",
+        "C": "No history is given.",
+        "D": "No complaint is made."
+      },
+      "strategy": "Notices and announcements usually exist to inform; check whether every sentence gives information.",
+      "evidence": [
+        "will stay open until 5:00 p.m.",
+        "must sign in at the front desk"
+      ]
+    },
+    {
+      "id": "SAT-W4-F10",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Foundation",
+      "passage": "Noor had practiced her speech for a week. She walked to the front of the hall, looked out at the rows of students and opened her mouth. __Every word she had memorized was gone.__ Then she saw her friend Dana in the front row, nodding, and the first sentence came back to her.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It describes the hall where Noor is speaking.",
+        "It explains why Noor chose the topic of her speech.",
+        "It reveals how Dana feels about the speech.",
+        "It presents a sudden problem that the character then overcomes."
+      ],
+      "answer": 3,
+      "explanation": "After a week of practice, Noor suddenly forgets everything. That is the problem. The next sentence shows her overcoming it when Dana nods.",
+      "distractors": {
+        "A": "The hall is described in the previous sentence.",
+        "B": "Her topic is never mentioned.",
+        "C": "Dana appears later, and her feelings are only implied by a nod."
+      },
+      "strategy": "In narratives, a short sentence after a build-up often marks a crisis or turning point.",
+      "evidence": [
+        "Every word she had memorized was gone.",
+        "the first sentence came back to her"
+      ],
+      "passageTitle": "The following text is from an original short story."
+    },
+    {
+      "id": "SAT-W4-I01",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "In a 2017 study, researchers in Sweden trained ravens to use a tool to open a box containing food. Later, the birds were offered a choice between that tool and an immediate small treat, while the box itself was out of reach. Most ravens chose the tool and kept it until the box was offered again, suggesting an ability to plan for future events—an ability once thought to be limited mainly to humans and great apes.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To explain how ravens make their own tools",
+        "To describe research suggesting that a species can plan ahead in a way once thought to be rare among animals",
+        "To argue that ravens are more intelligent than great apes",
+        "To describe the usual diet of ravens in the wild"
+      ],
+      "answer": 1,
+      "explanation": "The text reports a study, describes the ravens’ choice and states what it suggests: planning for the future, once thought limited to humans and great apes.",
+      "distractors": {
+        "A": "The ravens were trained to use a tool; they did not make one.",
+        "C": "The text places ravens alongside apes; it does not rank them.",
+        "D": "The treat is part of the experiment, not a description of wild diet."
+      },
+      "strategy": "For research texts, the purpose usually includes what the study found and why it matters.",
+      "evidence": [
+        "suggesting an ability to plan for future events",
+        "once thought to be limited mainly to humans and great apes"
+      ]
+    },
+    {
+      "id": "SAT-W4-I02",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "In 1928, Alexander Fleming returned from a vacation to find that mold had grown on one of his dishes of bacteria. __Rather than throwing away the contaminated dish, he examined it closely.__ He noticed that the bacteria near the mold had been destroyed—an observation that led to the discovery of penicillin.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It describes the appearance of the mold.",
+        "It explains why Fleming had gone on vacation.",
+        "It criticizes Fleming’s laboratory practices.",
+        "It identifies the decision that made the later discovery possible."
+      ],
+      "answer": 3,
+      "explanation": "The underlined sentence describes Fleming’s choice to examine the dish instead of discarding it. Without that choice, he would not have noticed the destroyed bacteria that led to penicillin.",
+      "distractors": {
+        "A": "The mold’s appearance is not described.",
+        "B": "The vacation is mentioned but not explained.",
+        "C": "“Contaminated” describes the dish; the text does not criticize Fleming."
+      },
+      "strategy": "Ask what would be missing if the sentence were deleted; that missing link is its function.",
+      "evidence": [
+        "Rather than throwing away the contaminated dish, he examined it closely.",
+        "an observation that led to the discovery of penicillin"
+      ]
+    },
+    {
+      "id": "SAT-W4-I03",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "When traffic becomes congested, a common response is to widen the road. Transportation researchers, however, have documented a pattern called induced demand: new lanes make driving more convenient, which encourages more people to drive, and within a few years congestion often returns to its earlier level. Some planners therefore argue that improving public transit may reduce congestion more effectively than adding lanes.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        "It describes a common solution, presents evidence that it often fails and then notes an alternative some experts favor.",
+        "It traces the history of road building from early times to the present.",
+        "It describes a debate between two researchers and declares one the winner.",
+        "It explains how engineers design and build new road lanes."
+      ],
+      "answer": 0,
+      "explanation": "Sentence 1: common solution (widen roads). Sentence 2: “however,” evidence it often fails (induced demand). Sentence 3: “therefore,” an alternative (public transit).",
+      "distractors": {
+        "B": "No history of road building is given.",
+        "C": "No individual researchers debate, and no winner is declared.",
+        "D": "Road construction methods are not described."
+      },
+      "strategy": "Signal words “however” and “therefore” usually mark the boundaries between parts of a structure.",
+      "evidence": [
+        "a common response is to widen the road",
+        "congestion often returns to its earlier level",
+        "improving public transit may reduce congestion"
+      ]
+    },
+    {
+      "id": "SAT-W4-I04",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "The envelope from the university lay unopened on the kitchen table all afternoon. Aisha walked past it to get a glass of water, then again to find her phone, then a third time for no reason at all. __Each time, she straightened it so that its edges lined up exactly with the edge of the table.__ At six o’clock, her brother finally asked if she wanted him to open it.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It shows that Aisha is a tidy person who dislikes clutter.",
+        "It explains why Aisha has not yet opened the envelope.",
+        "It conveys Aisha’s anxiety through a repeated, unnecessary action.",
+        "It introduces Aisha’s brother as an important character."
+      ],
+      "answer": 2,
+      "explanation": "Aisha keeps walking past an unopened university letter and repeatedly straightens it. The repeated, pointless action reveals her nervousness about what the letter says.",
+      "distractors": {
+        "A": "This is a literal reading; in context, the action shows nerves, not general tidiness.",
+        "B": "The action shows how she feels, but no reason is stated.",
+        "D": "The brother appears in the next sentence."
+      },
+      "strategy": "In fiction, small repeated actions often reveal emotions the narrator does not name directly.",
+      "evidence": [
+        "Each time, she straightened it so that its edges lined up exactly",
+        "then a third time for no reason at all"
+      ],
+      "passageTitle": "The following text is from an original short story."
+    },
+    {
+      "id": "SAT-W4-I05",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "Sound travels about four times faster in water than in air, and low-frequency sounds can travel especially far underwater. Some whales take advantage of this: the low calls of fin and blue whales may be detectable hundreds of kilometers away. Scientists believe these calls may help whales stay in contact across vast stretches of ocean.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To explain how a physical property of water may help some whales communicate",
+        "To argue that ship noise should be banned from the ocean",
+        "To compare the calls of several whale species in detail",
+        "To describe the equipment scientists use to record whale calls"
+      ],
+      "answer": 0,
+      "explanation": "The text begins with how sound travels in water, shows that whales “take advantage of this” and ends with what the calls may do: keep whales in contact.",
+      "distractors": {
+        "B": "Ship noise is never mentioned.",
+        "C": "Two species are named together; their calls are not compared in detail.",
+        "D": "No recording equipment is described."
+      },
+      "strategy": "Purpose answers should connect the beginning and end of the text.",
+      "evidence": [
+        "Some whales take advantage of this",
+        "may help whales stay in contact"
+      ]
+    },
+    {
+      "id": "SAT-W4-I06",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "For centuries, many people believed that a message written in a substitution cipher—where each letter is replaced by another symbol—could not be read without the key. In the ninth century, the scholar al-Kindi described a method for breaking such ciphers. He observed that in any long text some letters appear far more often than others; by counting the symbols in a coded message and matching the most frequent ones to the most common letters, a reader could begin to uncover the original text.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        "It describes a cipher and then argues that it is still secure today.",
+        "It summarizes al-Kindi’s life from his birth to his death.",
+        "It presents a widely held belief and then describes a method that showed the belief to be mistaken.",
+        "It compares two different kinds of ciphers."
+      ],
+      "answer": 2,
+      "explanation": "Sentence 1 states a belief: substitution ciphers cannot be read without the key. Sentences 2–3 describe al-Kindi’s frequency method, which shows they can be.",
+      "distractors": {
+        "A": "The text shows how the cipher can be broken, so it is not presented as secure.",
+        "B": "No biography is given.",
+        "D": "Only one kind of cipher is discussed."
+      },
+      "strategy": "When a text opens with what people “believed,” expect the rest to challenge it.",
+      "evidence": [
+        "many people believed",
+        "described a method for breaking such ciphers"
+      ]
+    },
+    {
+      "id": "SAT-W4-I07",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "Omar told everyone that he was not worried about the test results. __He checked his phone eleven times during dinner.__ When it finally buzzed, he knocked over his glass in his hurry to reach it.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It explains why the test results were delayed.",
+        "It contradicts Omar’s claim by revealing his actual state of mind.",
+        "It describes his family’s usual dinner routine.",
+        "It suggests that Omar is rude to his family."
+      ],
+      "answer": 1,
+      "explanation": "Omar claims he is not worried, but checking his phone eleven times shows that he is anxious. The sentence contrasts his words with his behavior.",
+      "distractors": {
+        "A": "No reason for any delay is given.",
+        "C": "Only Omar’s behavior is described, not a routine.",
+        "D": "His behavior shows worry; the text makes no judgment about rudeness."
+      },
+      "strategy": "Notice when actions contradict what a character says; the contrast is usually the point.",
+      "evidence": [
+        "Omar told everyone that he was not worried",
+        "He checked his phone eleven times during dinner."
+      ],
+      "passageTitle": "The following text is from an original short story."
+    },
+    {
+      "id": "SAT-W4-I08",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "The color of a chicken’s eggshell is determined mainly by the breed of the hen. Breeds such as the White Leghorn lay white eggs, while breeds such as the Rhode Island Red lay brown eggs. Despite a common belief, shell color has little to do with an egg’s nutritional value or taste.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To argue that brown eggs are healthier than white eggs",
+        "To describe how to raise chickens on a farm",
+        "To compare the prices of different kinds of eggs",
+        "To explain what determines eggshell color and to correct a misconception about it"
+      ],
+      "answer": 3,
+      "explanation": "The text explains that breed determines shell color, gives examples and then corrects the belief that color affects nutrition or taste.",
+      "distractors": {
+        "A": "The text says color has little to do with nutrition, which contradicts A.",
+        "B": "Raising chickens is not described.",
+        "C": "Prices are never mentioned."
+      },
+      "strategy": "A purpose answer must cover every major part of the text, including a final correction.",
+      "evidence": [
+        "determined mainly by the breed of the hen",
+        "shell color has little to do with an egg’s nutritional value or taste"
+      ]
+    },
+    {
+      "id": "SAT-W4-I09",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "Window glass may look as orderly as a crystal of table salt, but at the level of atoms the two are very different. __In a salt crystal, sodium and chlorine atoms are arranged in a repeating cubic pattern.__ In glass, by contrast, the atoms are arranged irregularly, without any long-range pattern.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It explains how table salt is produced.",
+        "It describes one side of a contrast that the next sentence completes.",
+        "It argues that glass is a type of crystal.",
+        "It illustrates how window glass is manufactured."
+      ],
+      "answer": 1,
+      "explanation": "Sentence 1 announces a difference. The underlined sentence describes salt’s orderly pattern; the next sentence (“by contrast”) describes glass’s irregular arrangement.",
+      "distractors": {
+        "A": "Production is not discussed.",
+        "C": "The text says glass is different from a crystal.",
+        "D": "Manufacturing is not described."
+      },
+      "strategy": "“By contrast” in the next sentence tells you the underlined sentence is half of a comparison.",
+      "evidence": [
+        "In a salt crystal, sodium and chlorine atoms are arranged in a repeating cubic pattern.",
+        "In glass, by contrast"
+      ]
+    },
+    {
+      "id": "SAT-W4-I10",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "Some teachers worry that allowing calculators in math class prevents students from learning basic arithmetic. Others argue that calculators free students to focus on problem solving and reasoning. Many schools have adopted a middle position, requiring students to master basic operations first and then allowing calculators for more complex tasks.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To argue that calculators should be banned from schools",
+        "To explain how calculators perform calculations",
+        "To present two views on an issue and describe a compromise many schools have adopted",
+        "To give a history of the calculator"
+      ],
+      "answer": 2,
+      "explanation": "Sentences 1–2 present opposing views; sentence 3 describes a “middle position.” C covers all three.",
+      "distractors": {
+        "A": "The author takes no side.",
+        "B": "How calculators work is not explained.",
+        "D": "No history is given."
+      },
+      "strategy": "Texts that present two sides and a middle position usually aim to inform, not persuade.",
+      "evidence": [
+        "Some teachers worry",
+        "Others argue",
+        "Many schools have adopted a middle position"
+      ]
+    },
+    {
+      "id": "SAT-W4-A01",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "Historians once routinely called the centuries after the fall of the Western Roman Empire the “Dark Ages,” suggesting a period of cultural decline. Many scholars now avoid the term. They point out that learning continued in monasteries, that the Byzantine Empire preserved Greek and Roman texts, and that scholars in Baghdad, Córdoba and Cairo produced major works in mathematics, medicine and philosophy during the same period. The label, these scholars argue, says more about the limited view of those who coined it than about the period itself.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        "It narrates the events of a historical period in the order they occurred.",
+        "It presents two theories about a period and then endorses one.",
+        "It argues that the fall of Rome benefited Europe.",
+        "It identifies a traditional label, explains why scholars have moved away from it and suggests a reason the label arose."
+      ],
+      "answer": 3,
+      "explanation": "Sentence 1: the traditional label. Sentences 2–3: scholars avoid it, with evidence of continued learning. Sentence 4: the label reflects its creators’ limited view. D lists these moves in order.",
+      "distractors": {
+        "A": "The text discusses how a period is labeled; it does not narrate events.",
+        "B": "It describes a change in scholarly view, not two competing theories weighed equally.",
+        "C": "No benefit of Rome’s fall is claimed."
+      },
+      "strategy": "In advanced texts, the last sentence often adds an explanation; check that the answer includes it.",
+      "evidence": [
+        "Many scholars now avoid the term",
+        "says more about the limited view of those who coined it"
+      ]
+    },
+    {
+      "id": "SAT-W4-A02",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "Leila returned to her grandmother’s house a year after the funeral. The lemon tree still shaded the courtyard, the blue tiles by the door were still cracked, and the old radio still sat on the windowsill. __Only the voices were missing.__ She stood in the doorway for a long time before going in.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It contradicts the earlier claim that nothing about the house had changed.",
+        "It explains why Leila decided to return to the house.",
+        "It shifts the focus from what has remained the same to what has been lost.",
+        "It describes the personality of Leila’s grandmother."
+      ],
+      "answer": 2,
+      "explanation": "The previous sentence lists things that are “still” there. The underlined sentence turns to the one thing that is not, the voices, moving from what remains to what has been lost. That loss explains why Leila hesitates.",
+      "distractors": {
+        "A": "The text never claims that nothing changed; the list is of physical objects, which have stayed the same. The sentence adds to that list rather than contradicting it.",
+        "B": "No reason for returning is given.",
+        "D": "The grandmother’s personality is not described."
+      },
+      "strategy": "“Only” after a list often marks a shift; ask what the sentence turns toward.",
+      "evidence": [
+        "still shaded the courtyard",
+        "Only the voices were missing."
+      ],
+      "passageTitle": "The following text is from an original short story."
+    },
+    {
+      "id": "SAT-W4-A03",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "Until the late 1970s, scientists generally assumed that all ecosystems ultimately depended on energy from sunlight. In 1977, researchers exploring the Galápagos Rift in the submersible Alvin found hydrothermal vents on the deep seafloor, surrounded by tube worms, clams and other animals. These communities, far beyond the reach of sunlight, rely on bacteria that obtain energy from chemicals such as hydrogen sulfide in the vent water. The discovery forced scientists to recognize that life could be supported by chemical energy alone.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        "It describes a research method and then evaluates its weaknesses.",
+        "It describes an assumption, presents a discovery that contradicted it and explains the discovery’s effect on scientific understanding.",
+        "It compares two ecosystems and concludes that they are equally productive.",
+        "It narrates the design and construction of a research submarine."
+      ],
+      "answer": 1,
+      "explanation": "Sentence 1: the assumption (sunlight powers all ecosystems). Sentences 2–3: a discovery that contradicts it. Sentence 4: the consequence (scientists recognized chemical energy can support life).",
+      "distractors": {
+        "A": "The submersible is mentioned, but no method is evaluated.",
+        "C": "No productivity comparison is made.",
+        "D": "Alvin is named only as the vehicle used; its design is not described."
+      },
+      "strategy": "Many science texts follow assumption → discovery → new understanding.",
+      "evidence": [
+        "scientists generally assumed",
+        "The discovery forced scientists to recognize"
+      ]
+    },
+    {
+      "id": "SAT-W4-A04",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "Supporters of standardized tests argue that the tests provide a common measure for comparing students from different schools. __Yet a common measure is only as fair as the conditions under which students prepare for it, and those conditions vary widely.__ Students with access to tutoring and practice materials may score higher for reasons that have little to do with what the test is meant to measure.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It introduces a complication that qualifies the supporters’ argument.",
+        "It provides additional evidence for the supporters’ position.",
+        "It proposes that standardized tests be eliminated.",
+        "It describes how standardized tests are scored."
+      ],
+      "answer": 0,
+      "explanation": "Sentence 1 gives the supporters’ argument. The underlined sentence begins with “Yet” and points out a problem (unequal preparation) that limits how fair the common measure is. The final sentence illustrates that problem.",
+      "distractors": {
+        "B": "“Yet” signals a challenge, not support.",
+        "C": "The text raises a concern but proposes nothing as strong as elimination.",
+        "D": "Scoring is not discussed."
+      },
+      "strategy": "Distinguish “qualifies” (adds a limit) from “refutes” or “rejects” (says it is wrong); advanced texts usually qualify.",
+      "evidence": [
+        "Yet a common measure is only as fair as the conditions",
+        "Supporters of standardized tests argue"
+      ]
+    },
+    {
+      "id": "SAT-W4-A05",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "Researchers attached lightweight tracking devices to common swifts, birds already known to spend much of their lives in the air. The data revealed that some individuals stayed airborne for ten months without landing during their nonbreeding period, eating and, researchers believe, even sleeping in flight.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To describe how tracking devices for birds are designed",
+        "To argue that swifts need greater legal protection",
+        "To report a finding that revealed the remarkable extent of a behavior already associated with a species",
+        "To compare swifts with other migratory birds"
+      ],
+      "answer": 2,
+      "explanation": "The text notes that swifts were “already known” to fly a great deal, then reports that tracking showed how extreme this is: ten months without landing. C captures both parts.",
+      "distractors": {
+        "A": "The devices are mentioned only as tools; their design is not described.",
+        "B": "Protection is not discussed.",
+        "D": "No other birds are mentioned."
+      },
+      "strategy": "Watch for words like “already known”: the purpose may be to show the extent of something, not to reveal it for the first time.",
+      "evidence": [
+        "already known to spend much of their lives in the air",
+        "stayed airborne for ten months without landing"
+      ]
+    },
+    {
+      "id": "SAT-W4-A06",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "A popular story holds that the Library of Alexandria was destroyed in a single catastrophic fire. __Many historians, however, describe a slower decline over several centuries, caused by reduced funding, political turmoil and the gradual loss of scholars.__ In this view, the library faded rather than burned.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It offers proof that no fire ever occurred at the library.",
+        "It explains why the library’s collection was moved to another city.",
+        "It summarizes a conclusion that the final sentence then rejects.",
+        "It introduces a competing account that the final sentence sums up."
+      ],
+      "answer": 3,
+      "explanation": "The underlined sentence presents historians’ alternative to the popular story: a slow decline. The final sentence (“In this view”) condenses that account into “faded rather than burned.”",
+      "distractors": {
+        "A": "It offers a different explanation; it does not prove that no fire happened.",
+        "B": "No move to another city is mentioned.",
+        "C": "The final sentence agrees with and summarizes the underlined account; it does not reject it."
+      },
+      "strategy": "Check how the sentences after the underlined portion refer back to it (“In this view”).",
+      "evidence": [
+        "Many historians, however, describe a slower decline",
+        "In this view, the library faded rather than burned."
+      ]
+    },
+    {
+      "id": "SAT-W4-A07",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "For months, Karim’s violin practice had produced only scratches and squeals, and his younger sister had started wearing headphones whenever he opened the case. He thought about quitting more than once. Then one evening, halfway through a simple folk melody, the notes came out clear and true. His sister took off her headphones. Neither of them said anything, but she did not put them back on.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        "A long period of frustration is described, followed by a moment of success conveyed through another character’s quiet reaction.",
+        "A character explains why he chose an instrument and then describes his first lessons.",
+        "Two siblings argue and then reconcile after a long discussion.",
+        "A public performance is described from the audience’s point of view."
+      ],
+      "answer": 0,
+      "explanation": "Sentences 1–2: months of poor practice and thoughts of quitting. “Then one evening” the notes are clear. The sister’s silent action (headphones off, not put back on) shows the success.",
+      "distractors": {
+        "B": "No reason for choosing the violin and no lessons are described.",
+        "C": "There is no argument, and “neither of them said anything.”",
+        "D": "This is private practice at home, not a public performance."
+      },
+      "strategy": "In fiction, notice how emotion is shown through action rather than stated; structure answers often name that technique.",
+      "evidence": [
+        "For months, Karim’s violin practice had produced only scratches",
+        "she did not put them back on"
+      ],
+      "passageTitle": "The following text is from an original short story."
+    },
+    {
+      "id": "SAT-W4-A08",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "New technologies are often greeted with predictions of sweeping change. Radio was expected to transform education, and some early promoters of television imagined it replacing classroom teachers. Both technologies did change society, but rarely in the ways their promoters predicted. Some observers suggest that current predictions about artificial intelligence should be read with this history in mind.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To argue that artificial intelligence will not change society",
+        "To use historical examples to encourage caution about present-day predictions",
+        "To describe how radio was used in schools",
+        "To show that television improved education more than radio did"
+      ],
+      "answer": 1,
+      "explanation": "The text gives historical predictions that did not come true as expected, then applies that lesson to current AI predictions. Its purpose is to encourage caution.",
+      "distractors": {
+        "A": "The text says earlier technologies did change society; it urges caution about predictions, not denial of change.",
+        "C": "Radio is one example, not the subject.",
+        "D": "The two are not ranked."
+      },
+      "strategy": "When a text ends by applying past examples to the present, the purpose usually involves that application.",
+      "evidence": [
+        "rarely in the ways their promoters predicted",
+        "should be read with this history in mind"
+      ]
+    },
+    {
+      "id": "SAT-W4-A09",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "When caterpillars begin chewing the leaves of a tomato plant, the plant responds. __Within hours, it starts producing chemicals that make its leaves harder to digest.__ Some plants also release airborne compounds that can attract predators of the insects feeding on them.",
+      "stem": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+      "choices": [
+        "It explains why caterpillars prefer tomato plants to other plants.",
+        "It contradicts the claim made in the first sentence.",
+        "It introduces the main topic of the text, which is insect predators.",
+        "It gives a specific example of the response mentioned in the previous sentence."
+      ],
+      "answer": 3,
+      "explanation": "Sentence 1 says the plant “responds.” The underlined sentence specifies one response: producing chemicals that make leaves harder to digest.",
+      "distractors": {
+        "A": "No preference is discussed.",
+        "B": "It supports, not contradicts, sentence 1.",
+        "C": "Predators appear only in the final sentence as another example; the main topic is the plant’s defenses."
+      },
+      "strategy": "When a general statement is followed by a specific one, the specific sentence usually illustrates the general one.",
+      "evidence": [
+        "the plant responds",
+        "it starts producing chemicals that make its leaves harder to digest"
+      ]
+    },
+    {
+      "id": "SAT-W4-A10",
+      "exam": "SAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Advanced",
+      "passage": "In 1988, the Egyptian novelist Naguib Mahfouz became the first writer in Arabic to receive the Nobel Prize in Literature. The award brought international attention to his novels, many of which portray daily life in Cairo’s old neighborhoods, and led to new translations that introduced his work to readers around the world.",
+      "stem": "Which choice best states the main purpose of the text?",
+      "choices": [
+        "To describe a milestone in a writer’s career and its effect on his international readership",
+        "To explain why Mahfouz chose to write about Cairo’s old neighborhoods",
+        "To argue that the Nobel Prize should be awarded more often to writers in Arabic",
+        "To show that Mahfouz’s novels were unknown in Egypt before 1988"
+      ],
+      "answer": 0,
+      "explanation": "The text reports the 1988 Nobel Prize and its effects: international attention and new translations for readers around the world.",
+      "distractors": {
+        "B": "The text says what his novels portray, not why he chose those subjects.",
+        "C": "No argument about future awards is made.",
+        "D": "“International attention” concerns readers abroad; nothing suggests he was unknown in Egypt."
+      },
+      "strategy": "Beware of choices that turn a stated effect (international attention) into an unstated claim (unknown at home).",
+      "evidence": [
+        "became the first writer in Arabic to receive the Nobel Prize in Literature",
+        "introduced his work to readers around the world"
+      ]
+    }
+  ]
+}

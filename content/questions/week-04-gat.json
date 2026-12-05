@@ -1,0 +1,1247 @@
+{
+  "meta": {
+    "exam": "GAT",
+    "week": 4,
+    "skill": "Verbal Analogy",
+    "note": "Original GAT-style verbal analogy items written for New Vision Schools. Not official ETEC material. Each item is tagged with its relationship type (an instructional subskill, not a separately weighted domain)."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "GAT-W4-D01",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "diagnostic",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "OVEN",
+        "BAKE"
+      ],
+      "relationship": "tool–function",
+      "choices": [
+        "flour : bread",
+        "loom : weave",
+        "chef : kitchen",
+        "weave : loom"
+      ],
+      "answer": 1,
+      "explanation": "Relationship: An oven is a tool used to bake. Test the correct pair in the same sentence: a loom is a tool used to weave.",
+      "distractors": {
+        "A": "Flour is a material used to make bread (material–product), not a tool.",
+        "C": "A chef works in a kitchen (agent–place).",
+        "D": "Same words as B but in reverse order: “weave is a tool used to loom” makes no sense."
+      },
+      "strategy": "Turn the given pair into a sentence (“An X is used to Y”), then substitute each pair, keeping the order."
+    },
+    {
+      "id": "GAT-W4-M01",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "modeled",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "ODOMETER",
+        "DISTANCE"
+      ],
+      "relationship": "instrument–measurement",
+      "choices": [
+        "clock : wall",
+        "speed : car",
+        "scale : weight",
+        "weight : scale"
+      ],
+      "answer": 2,
+      "explanation": "Relationship: An odometer is an instrument that measures distance. Test the correct pair in the same sentence: a scale is an instrument that measures weight.",
+      "distractors": {
+        "A": "A clock may hang on a wall (object–location), but a clock does not measure walls.",
+        "B": "Speed is something a car has (attribute–object).",
+        "D": "Reversed: “weight is an instrument that measures a scale” makes no sense."
+      },
+      "strategy": "For instrument pairs, check two things: the first word measures the second, and the order matches.",
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "This is a verbal analogy. Do not look for words with similar topics; look for the same relationship, in the same order.",
+          "highlight": []
+        },
+        {
+          "title": "State the relationship in a full sentence",
+          "text": "“An odometer is an instrument that measures distance.” The sentence names the job precisely: it is not just “related to” distance; it measures it.",
+          "highlight": []
+        },
+        {
+          "title": "Test every pair in your sentence",
+          "text": "A: Does a clock measure a wall? No. B: Does speed measure a car? No. C: Does a scale measure weight? Yes. D: Does weight measure a scale? No, the order is reversed.",
+          "highlight": []
+        },
+        {
+          "title": "Eliminate pairs that change the relationship or the direction",
+          "text": "Cross out every pair that fails the sentence, including any pair that reverses the order.",
+          "eliminate": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "Only C fits the sentence in the same order. Strategy: a precise sentence (“measures,” not “goes with”) eliminates loose associations such as clock : wall.",
+          "highlightChoices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAT-W4-M02",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "modeled",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "DROUGHT",
+        "FAMINE"
+      ],
+      "relationship": "cause–effect",
+      "choices": [
+        "deforestation : erosion",
+        "flood : rainfall",
+        "desert : sand",
+        "harvest : farmer"
+      ],
+      "answer": 0,
+      "explanation": "Relationship: A drought can cause a famine. Test the correct pair in the same sentence: deforestation can cause erosion, because tree roots no longer hold the soil.",
+      "distractors": {
+        "B": "Reversed cause and effect: heavy rainfall causes a flood, so “a flood can cause rainfall” is backwards.",
+        "C": "A desert is associated with or covered in sand; one does not cause the other.",
+        "D": "A farmer gathers a harvest (product–agent)."
+      },
+      "strategy": "In cause–effect analogies, check the direction carefully. Topic-related pairs (weather, farming) are often traps.",
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "This is a verbal analogy. Weather and farming words appear in several choices, but sharing a topic does not make the relationship the same.",
+          "highlight": []
+        },
+        {
+          "title": "State the relationship in a full sentence",
+          "text": "“A drought (a long period without rain) can cause a famine (a severe shortage of food).” First word = cause, second word = effect.",
+          "highlight": []
+        },
+        {
+          "title": "Test every pair in your sentence",
+          "text": "A: Can deforestation cause erosion? Yes, without roots, soil washes away. B: Can a flood cause rainfall? No; rainfall causes floods, so this pair is reversed. C: Can a desert cause sand? No, sand is part of a desert. D: Can a harvest cause a farmer? No.",
+          "highlight": []
+        },
+        {
+          "title": "Eliminate pairs that change the relationship or the direction",
+          "text": "Cross out every pair that fails the sentence, including any pair that reverses the order.",
+          "eliminate": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "A keeps cause → effect. B is the classic trap: it has a cause–effect relationship but in the opposite direction. Strategy: always check the order, not just the type of relationship.",
+          "highlightChoices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAT-W4-G01",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "guided",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "PETAL",
+        "FLOWER"
+      ],
+      "relationship": "part–whole",
+      "choices": [
+        "leaf : green",
+        "garden : rose",
+        "bouquet : flower",
+        "key : keyboard"
+      ],
+      "answer": 3,
+      "explanation": "Relationship: A petal is one part of a flower. Test the correct pair in the same sentence: a key is one part of a keyboard.",
+      "distractors": {
+        "A": "Green is a color of a leaf (object–attribute).",
+        "B": "Roses grow in a garden (place–thing), and the order is whole-like first.",
+        "C": "A bouquet is made of flowers, so the larger item comes first: whole–part, the reverse order."
+      },
+      "strategy": "Part–whole pairs must keep the part first if the given pair puts the part first."
+    },
+    {
+      "id": "GAT-W4-G02",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "guided",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "GENEROUS",
+        "STINGY"
+      ],
+      "relationship": "antonyms",
+      "choices": [
+        "happy : cheerful",
+        "ancient : modern",
+        "old : antique",
+        "tall : height"
+      ],
+      "answer": 1,
+      "explanation": "Relationship: Generous is the opposite of stingy. Test the correct pair in the same sentence: ancient is the opposite of modern.",
+      "distractors": {
+        "A": "Happy and cheerful have similar meanings (synonyms).",
+        "C": "An antique is old; the words are related in meaning, not opposites.",
+        "D": "Tall describes height (attribute–dimension)."
+      },
+      "strategy": "For antonyms, both words should be the same part of speech and directly opposite."
+    },
+    {
+      "id": "GAT-W4-G03",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "guided",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "FALCON",
+        "BIRD"
+      ],
+      "relationship": "classification",
+      "choices": [
+        "cobra : reptile",
+        "feather : wing",
+        "nest : egg",
+        "mammal : whale"
+      ],
+      "answer": 0,
+      "explanation": "Relationship: A falcon is a type of bird. Test the correct pair in the same sentence: a cobra is a type of reptile.",
+      "distractors": {
+        "B": "A feather is a part of a wing (part–whole), not a type.",
+        "C": "A nest holds eggs (place–thing).",
+        "D": "Reversed: a whale is a type of mammal, but the order here is category first."
+      },
+      "strategy": "Classification pairs move from a specific member to its category. Check that the choice moves in the same direction."
+    },
+    {
+      "id": "GAT-W4-G04",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "guided",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "STATUE",
+        "BRONZE"
+      ],
+      "relationship": "object–material",
+      "choices": [
+        "sculptor : chisel",
+        "clay : pottery",
+        "window : glass",
+        "museum : painting"
+      ],
+      "answer": 2,
+      "explanation": "Relationship: A statue can be made of bronze. Test the correct pair in the same sentence: a window is made of glass.",
+      "distractors": {
+        "A": "A sculptor uses a chisel (agent–tool).",
+        "B": "Reversed: pottery is made of clay, so the material comes first here.",
+        "D": "A painting is displayed in a museum (place–object)."
+      },
+      "strategy": "Object–material analogies put the object first and the material second; watch for reversed pairs."
+    },
+    {
+      "id": "GAT-W4-G05",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "guided",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "OLIVE BRANCH",
+        "PEACE"
+      ],
+      "relationship": "association (symbol)",
+      "choices": [
+        "tree : branch",
+        "war : soldier",
+        "dove : bird",
+        "scales : justice"
+      ],
+      "answer": 3,
+      "explanation": "Relationship: An olive branch is a symbol of peace. Test the correct pair in the same sentence: scales are a symbol of justice.",
+      "distractors": {
+        "A": "A branch is part of a tree (whole–part).",
+        "B": "A soldier takes part in war; this is an association, but war is not a symbol of soldiers.",
+        "C": "A dove is a type of bird (classification). The dove is also a symbol of peace, but that is not the relationship in this pair."
+      },
+      "strategy": "Do not choose a pair just because it shares a topic (peace, birds). Test the sentence."
+    },
+    {
+      "id": "GAT-W4-X01",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "exit",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "PIXEL",
+        "IMAGE"
+      ],
+      "relationship": "part–whole",
+      "choices": [
+        "camera : photograph",
+        "frame : picture",
+        "brick : wall",
+        "wall : brick"
+      ],
+      "answer": 2,
+      "explanation": "Relationship: A pixel is one small unit that makes up a digital image. Test the correct pair in the same sentence: a brick is one small unit that makes up a wall.",
+      "distractors": {
+        "A": "A camera is a tool that produces a photograph (tool–product).",
+        "B": "A frame surrounds a picture; it is not one of the units that make it up.",
+        "D": "Reversed: the whole comes first."
+      },
+      "strategy": "Check both the relationship and the order. A reversed pair is still wrong."
+    },
+    {
+      "id": "GAT-W4-F01",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "BRAVE",
+        "COURAGEOUS"
+      ],
+      "relationship": "synonyms",
+      "choices": [
+        "bold : timid",
+        "rapid : quick",
+        "fast : race",
+        "strong : weakness"
+      ],
+      "answer": 1,
+      "explanation": "Relationship: Brave means almost the same as courageous. Test the correct pair in the same sentence: rapid means almost the same as quick.",
+      "distractors": {
+        "A": "Bold and timid are opposites.",
+        "C": "Being fast helps in a race (association).",
+        "D": "Strong is the opposite of weak; also, weakness is a noun."
+      },
+      "strategy": "For synonym pairs, both words in the choice must be close in meaning; also check the words are the same part of speech."
+    },
+    {
+      "id": "GAT-W4-F02",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "CHAPTER",
+        "BOOK"
+      ],
+      "relationship": "part–whole",
+      "choices": [
+        "author : novel",
+        "library : book",
+        "read : page",
+        "verse : poem"
+      ],
+      "answer": 3,
+      "explanation": "Relationship: A chapter is one part of a book. Test the correct pair in the same sentence: a verse is one part of a poem.",
+      "distractors": {
+        "A": "An author writes a novel (agent–product).",
+        "B": "Books are kept in a library (place–thing).",
+        "C": "You read a page (action–object)."
+      },
+      "strategy": "For part–whole pairs, confirm that the first item is a component of the second, in the same order."
+    },
+    {
+      "id": "GAT-W4-F03",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "SCISSORS",
+        "CUT"
+      ],
+      "relationship": "tool–function",
+      "choices": [
+        "broom : sweep",
+        "knife : sharp",
+        "cut : saw",
+        "tailor : cloth"
+      ],
+      "answer": 0,
+      "explanation": "Relationship: Scissors are used to cut. Test the correct pair in the same sentence: a broom is used to sweep.",
+      "distractors": {
+        "B": "Sharp describes a knife (object–attribute).",
+        "C": "Reversed: a saw is used to cut, but the action comes first here.",
+        "D": "A tailor works with cloth (agent–material)."
+      },
+      "strategy": "For tool pairs, say “X is used to Y” and check that the action is the tool’s main purpose."
+    },
+    {
+      "id": "GAT-W4-F04",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "EXPAND",
+        "SHRINK"
+      ],
+      "relationship": "antonyms",
+      "choices": [
+        "grow : increase",
+        "open : door",
+        "accept : reject",
+        "stretch : rubber"
+      ],
+      "answer": 2,
+      "explanation": "Relationship: To expand is the opposite of to shrink. Test the correct pair in the same sentence: to accept is the opposite of to reject.",
+      "distractors": {
+        "A": "Grow and increase are similar in meaning.",
+        "B": "You open a door (action–object).",
+        "D": "Rubber can stretch (action–material)."
+      },
+      "strategy": "For antonym pairs, look for direct opposites of the same part of speech; reject synonyms and loose associations."
+    },
+    {
+      "id": "GAT-W4-F05",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "HORSE",
+        "FOAL"
+      ],
+      "relationship": "adult–offspring",
+      "choices": [
+        "cow : milk",
+        "cat : kitten",
+        "puppy : dog",
+        "bird : nest"
+      ],
+      "answer": 1,
+      "explanation": "Relationship: A foal is the young of a horse. Test the correct pair in the same sentence: a kitten is the young of a cat, with the adult first.",
+      "distractors": {
+        "A": "Milk is a product of a cow, not its young.",
+        "C": "Reversed: the young animal comes first.",
+        "D": "A bird lives in a nest (animal–home)."
+      },
+      "strategy": "For family pairs, check whether the adult or the young animal comes first."
+    },
+    {
+      "id": "GAT-W4-F06",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "TULIP",
+        "FLOWER"
+      ],
+      "relationship": "classification",
+      "choices": [
+        "oak : tree",
+        "petal : rose",
+        "garden : tulip",
+        "fruit : apple"
+      ],
+      "answer": 0,
+      "explanation": "Relationship: A tulip is a type of flower. Test the correct pair in the same sentence: an oak is a type of tree.",
+      "distractors": {
+        "B": "A petal is part of a rose (part–whole).",
+        "C": "Tulips grow in a garden (place–thing).",
+        "D": "Reversed: the category comes first."
+      },
+      "strategy": "For classification pairs, say “X is a type of Y” and reject parts, places and reversed category pairs."
+    },
+    {
+      "id": "GAT-W4-F07",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "RAIN",
+        "FLOOD"
+      ],
+      "relationship": "cause–effect",
+      "choices": [
+        "cloud : sky",
+        "smoke : fire",
+        "umbrella : rain",
+        "fire : smoke"
+      ],
+      "answer": 3,
+      "explanation": "Relationship: Heavy rain can cause a flood. Test the correct pair in the same sentence: a fire can cause smoke.",
+      "distractors": {
+        "A": "Clouds are found in the sky (thing–place).",
+        "B": "Reversed: smoke does not cause fire.",
+        "C": "An umbrella protects against rain (tool–protection)."
+      },
+      "strategy": "For cause–effect pairs, decide which word is the cause and which is the effect, then check the direction."
+    },
+    {
+      "id": "GAT-W4-F08",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "THEATER",
+        "PERFORM"
+      ],
+      "relationship": "place–activity",
+      "choices": [
+        "actor : stage",
+        "ticket : show",
+        "gymnasium : exercise",
+        "sing : choir"
+      ],
+      "answer": 2,
+      "explanation": "Relationship: A theater is a place where people perform. Test the correct pair in the same sentence: a gymnasium is a place where people exercise.",
+      "distractors": {
+        "A": "An actor works on a stage (agent–place), with the person first.",
+        "B": "A ticket gives entry to a show (association).",
+        "D": "A choir is a group that sings; the action comes first and it names a group, not a place."
+      },
+      "strategy": "For place pairs, say “X is a place where people Y”; a person–place pair is a different relationship."
+    },
+    {
+      "id": "GAT-W4-F09",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "PILOT",
+        "FLY"
+      ],
+      "relationship": "agent–action",
+      "choices": [
+        "sculptor : carve",
+        "airport : plane",
+        "chisel : sculptor",
+        "drive : driver"
+      ],
+      "answer": 0,
+      "explanation": "Relationship: A pilot is a person whose job is to fly an aircraft. Test the correct pair in the same sentence: a sculptor is a person whose job is to carve.",
+      "distractors": {
+        "B": "Planes are found at an airport (place–object).",
+        "C": "A sculptor uses a chisel (tool–user, reversed).",
+        "D": "Reversed: the action comes first."
+      },
+      "strategy": "For agent pairs, say “an X is a person who Ys” and reject places, tools and reversed pairs."
+    },
+    {
+      "id": "GAT-W4-F10",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "SHIRT",
+        "COTTON"
+      ],
+      "relationship": "object–material",
+      "choices": [
+        "wool : sweater",
+        "button : shirt",
+        "tailor : shirt",
+        "candle : wax"
+      ],
+      "answer": 3,
+      "explanation": "Relationship: A shirt can be made of cotton. Test the correct pair in the same sentence: a candle is made of wax.",
+      "distractors": {
+        "A": "Reversed: the material comes first.",
+        "B": "A button is part of a shirt (part–whole).",
+        "C": "A tailor makes a shirt (agent–product)."
+      },
+      "strategy": "For material pairs, say “X is made of Y” and watch for the reversed order."
+    },
+    {
+      "id": "GAT-W4-I01",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "CANDID",
+        "FRANK"
+      ],
+      "relationship": "synonyms",
+      "choices": [
+        "honest : liar",
+        "open : closed",
+        "lucid : clear",
+        "frank : opinion"
+      ],
+      "answer": 2,
+      "explanation": "Relationship: Candid means almost the same as frank (open and honest). Test the correct pair in the same sentence: lucid means almost the same as clear.",
+      "distractors": {
+        "A": "A liar is not honest; the pair links a quality with a person who lacks it.",
+        "B": "Open and closed are opposites.",
+        "D": "A person may give a frank opinion (description–noun)."
+      },
+      "strategy": "For synonym pairs, both words in the choice must be close in meaning; also check the words are the same part of speech."
+    },
+    {
+      "id": "GAT-W4-I02",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "KEYSTONE",
+        "ARCH"
+      ],
+      "relationship": "part–whole",
+      "choices": [
+        "hub : wheel",
+        "bridge : river",
+        "brick : mason",
+        "wall : paint"
+      ],
+      "answer": 0,
+      "explanation": "Relationship: A keystone is the central part that holds an arch together. Test the correct pair in the same sentence: a hub is the central part that holds a wheel together.",
+      "distractors": {
+        "B": "A bridge crosses a river (structure–location).",
+        "C": "A mason works with bricks (material–agent).",
+        "D": "Paint covers a wall; it is not one of the parts that make the wall."
+      },
+      "strategy": "For part–whole pairs, confirm that the first item is a component of the second, in the same order."
+    },
+    {
+      "id": "GAT-W4-I03",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "BLISTER",
+        "FRICTION"
+      ],
+      "relationship": "cause–effect (effect : cause)",
+      "choices": [
+        "heat : burn",
+        "rust : moisture",
+        "bandage : wound",
+        "sunscreen : sunburn"
+      ],
+      "answer": 1,
+      "explanation": "Relationship: A blister is an effect caused by friction. Notice the order: effect first, cause second. Test the correct pair in the same sentence: rust is an effect caused by moisture, effect first, cause second.",
+      "distractors": {
+        "A": "Reversed direction: heat causes a burn, so the cause comes first here.",
+        "C": "A bandage covers a wound (remedy–problem).",
+        "D": "Sunscreen prevents sunburn (prevention), not causes it."
+      },
+      "strategy": "For cause–effect pairs, decide which word is the cause and which is the effect, then check the direction."
+    },
+    {
+      "id": "GAT-W4-I04",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "SONNET",
+        "POEM"
+      ],
+      "relationship": "classification",
+      "choices": [
+        "stanza : poem",
+        "poet : sonnet",
+        "rhyme : verse",
+        "waltz : dance"
+      ],
+      "answer": 3,
+      "explanation": "Relationship: A sonnet is a type of poem. Test the correct pair in the same sentence: a waltz is a type of dance.",
+      "distractors": {
+        "A": "A stanza is part of a poem (part–whole), not a type.",
+        "B": "A poet writes a sonnet (agent–product).",
+        "C": "Rhyme is a feature often found in verse (association)."
+      },
+      "strategy": "For classification pairs, say “X is a type of Y” and reject parts, places and reversed category pairs."
+    },
+    {
+      "id": "GAT-W4-I05",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "PRUDENT",
+        "RECKLESS"
+      ],
+      "relationship": "antonyms",
+      "choices": [
+        "cautious : careful",
+        "reckless : danger",
+        "frugal : extravagant",
+        "wise : sage"
+      ],
+      "answer": 2,
+      "explanation": "Relationship: Prudent (careful and sensible) is the opposite of reckless. Test the correct pair in the same sentence: frugal (spending little) is the opposite of extravagant.",
+      "distractors": {
+        "A": "Cautious and careful are synonyms.",
+        "B": "Reckless behavior can lead to danger (cause–effect).",
+        "D": "A sage is a wise person (quality–person)."
+      },
+      "strategy": "For antonym pairs, look for direct opposites of the same part of speech; reject synonyms and loose associations."
+    },
+    {
+      "id": "GAT-W4-I06",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "ANEMOMETER",
+        "WIND SPEED"
+      ],
+      "relationship": "instrument–measurement",
+      "choices": [
+        "pedometer : steps",
+        "speedometer : car",
+        "thermometer : mercury",
+        "weather : forecaster"
+      ],
+      "answer": 0,
+      "explanation": "Relationship: An anemometer is an instrument that measures wind speed. Test the correct pair in the same sentence: a pedometer is an instrument that counts (measures) steps.",
+      "distractors": {
+        "B": "A speedometer is found in a car (instrument–location); it does not measure the car.",
+        "C": "Some thermometers contain mercury (instrument–material).",
+        "D": "A forecaster predicts the weather (topic–agent, reversed)."
+      },
+      "strategy": "For instrument pairs, the first word must measure the second; location and material pairs are traps."
+    },
+    {
+      "id": "GAT-W4-I07",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "LAUREL",
+        "VICTORY"
+      ],
+      "relationship": "association (symbol)",
+      "choices": [
+        "crown : head",
+        "white flag : surrender",
+        "trophy : shelf",
+        "medal : gold"
+      ],
+      "answer": 1,
+      "explanation": "Relationship: A laurel wreath is a symbol of victory. Test the correct pair in the same sentence: a white flag is a symbol of surrender.",
+      "distractors": {
+        "A": "A crown is worn on the head (object–location).",
+        "C": "A trophy may sit on a shelf (object–location).",
+        "D": "A medal can be made of gold (object–material)."
+      },
+      "strategy": "For symbol pairs, say “X is a symbol of Y”; ignore choices that only share the topic."
+    },
+    {
+      "id": "GAT-W4-I08",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "SIEVE",
+        "SIFT"
+      ],
+      "relationship": "tool–function",
+      "choices": [
+        "flour : sieve",
+        "baker : bread",
+        "kitchen : cook",
+        "whisk : beat"
+      ],
+      "answer": 3,
+      "explanation": "Relationship: A sieve is a tool used to sift. Test the correct pair in the same sentence: a whisk is a tool used to beat (eggs or cream).",
+      "distractors": {
+        "A": "Flour is sifted through a sieve (material–tool).",
+        "B": "A baker makes bread (agent–product).",
+        "C": "A kitchen is a place where people cook (place–activity)."
+      },
+      "strategy": "For tool pairs, say “X is used to Y” and check that the action is the tool’s main purpose."
+    },
+    {
+      "id": "GAT-W4-I09",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "AUDITOR",
+        "INSPECT"
+      ],
+      "relationship": "agent–action",
+      "choices": [
+        "judge : courtroom",
+        "referee : officiate",
+        "account : auditor",
+        "inspect : examine"
+      ],
+      "answer": 1,
+      "explanation": "Relationship: An auditor is a person whose job is to inspect (financial records). Test the correct pair in the same sentence: a referee is a person whose job is to officiate (a game).",
+      "distractors": {
+        "A": "A judge works in a courtroom (agent–place).",
+        "C": "An auditor checks an account (object–agent, reversed).",
+        "D": "Inspect and examine are synonyms."
+      },
+      "strategy": "For agent pairs, say “an X is a person who Ys” and reject places, tools and reversed pairs."
+    },
+    {
+      "id": "GAT-W4-I10",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "MOSAIC",
+        "TILE"
+      ],
+      "relationship": "object–material (made of pieces)",
+      "choices": [
+        "tile : floor",
+        "artist : mosaic",
+        "quilt : patch",
+        "frame : painting"
+      ],
+      "answer": 2,
+      "explanation": "Relationship: A mosaic is made of many small tiles. Test the correct pair in the same sentence: a quilt is made of many patches.",
+      "distractors": {
+        "A": "Reversed: a tile is one piece of a floor, so the piece comes first.",
+        "B": "An artist makes a mosaic (agent–product).",
+        "D": "A frame surrounds a painting; a painting is not made of frames."
+      },
+      "strategy": "For material pairs, say “X is made of Y” and watch for the reversed order."
+    },
+    {
+      "id": "GAT-W4-A01",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "EPHEMERAL",
+        "FLEETING"
+      ],
+      "relationship": "synonyms",
+      "choices": [
+        "ubiquitous : pervasive",
+        "transient : permanent",
+        "fleeting : moment",
+        "eternal : brief"
+      ],
+      "answer": 0,
+      "explanation": "Relationship: Ephemeral means almost the same as fleeting (lasting a very short time). Test the correct pair in the same sentence: ubiquitous means almost the same as pervasive (found everywhere).",
+      "distractors": {
+        "B": "Transient and permanent are opposites.",
+        "C": "A moment can be fleeting (description–noun).",
+        "D": "Eternal and brief are opposites."
+      },
+      "strategy": "For synonym pairs, both words in the choice must be close in meaning; also check the words are the same part of speech."
+    },
+    {
+      "id": "GAT-W4-A02",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "LACONIC",
+        "VERBOSE"
+      ],
+      "relationship": "antonyms",
+      "choices": [
+        "terse : concise",
+        "verbose : speech",
+        "affluent : impoverished",
+        "talkative : orator"
+      ],
+      "answer": 2,
+      "explanation": "Relationship: Laconic (using very few words) is the opposite of verbose (using too many words). Test the correct pair in the same sentence: affluent (wealthy) is the opposite of impoverished (very poor).",
+      "distractors": {
+        "A": "Terse and concise are synonyms.",
+        "B": "A speech can be verbose (description–noun).",
+        "D": "An orator is a skilled speaker; talkative describes a person, not an opposite."
+      },
+      "strategy": "For antonym pairs, look for direct opposites of the same part of speech; reject synonyms and loose associations."
+    },
+    {
+      "id": "GAT-W4-A03",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "INSOMNIA",
+        "FATIGUE"
+      ],
+      "relationship": "cause–effect",
+      "choices": [
+        "exhaustion : overwork",
+        "sleep : bed",
+        "medicine : illness",
+        "malnutrition : weakness"
+      ],
+      "answer": 3,
+      "explanation": "Relationship: Insomnia (inability to sleep) causes fatigue. Test the correct pair in the same sentence: malnutrition causes weakness.",
+      "distractors": {
+        "A": "Reversed: overwork causes exhaustion, so this pair puts the effect first.",
+        "B": "People sleep in a bed (activity–place).",
+        "C": "Medicine treats an illness (remedy–problem)."
+      },
+      "strategy": "For cause–effect pairs, decide which word is the cause and which is the effect, then check the direction."
+    },
+    {
+      "id": "GAT-W4-A04",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "METAPHOR",
+        "FIGURE OF SPEECH"
+      ],
+      "relationship": "classification",
+      "choices": [
+        "stanza : poem",
+        "sonata : musical composition",
+        "composer : symphony",
+        "rhyme : poet"
+      ],
+      "answer": 1,
+      "explanation": "Relationship: A metaphor is a type of figure of speech. Test the correct pair in the same sentence: a sonata is a type of musical composition.",
+      "distractors": {
+        "A": "A stanza is a part of a poem, not a type of poem.",
+        "C": "A composer writes a symphony (agent–product).",
+        "D": "A poet may use rhyme (technique–user, reversed)."
+      },
+      "strategy": "For classification pairs, say “X is a type of Y” and reject parts, places and reversed category pairs."
+    },
+    {
+      "id": "GAT-W4-A05",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "ARTICLE",
+        "CONSTITUTION"
+      ],
+      "relationship": "part–whole",
+      "choices": [
+        "clause : contract",
+        "law : judge",
+        "constitution : nation",
+        "lawyer : contract"
+      ],
+      "answer": 0,
+      "explanation": "Relationship: An article is one section (part) of a constitution. Test the correct pair in the same sentence: a clause is one section (part) of a contract.",
+      "distractors": {
+        "B": "A judge applies the law (association).",
+        "C": "A nation has a constitution (document–owner); a constitution is not part of a nation in the same sense.",
+        "D": "A lawyer drafts a contract (agent–product)."
+      },
+      "strategy": "For part–whole pairs, confirm that the first item is a component of the second, in the same order."
+    },
+    {
+      "id": "GAT-W4-A06",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "SEISMOGRAPH",
+        "TREMOR"
+      ],
+      "relationship": "instrument–measurement",
+      "choices": [
+        "volcano : lava",
+        "geologist : rock",
+        "tremor : seismograph",
+        "hygrometer : humidity"
+      ],
+      "answer": 3,
+      "explanation": "Relationship: A seismograph is an instrument that detects and records tremors. Test the correct pair in the same sentence: a hygrometer is an instrument that measures humidity.",
+      "distractors": {
+        "A": "A volcano produces lava (source–product).",
+        "B": "A geologist studies rocks (agent–object of study).",
+        "C": "Reversed: the thing measured comes first."
+      },
+      "strategy": "For instrument pairs, the first word must measure the second; location and material pairs are traps."
+    },
+    {
+      "id": "GAT-W4-A07",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "MORTAR",
+        "PESTLE"
+      ],
+      "relationship": "association (complementary pair)",
+      "choices": [
+        "pestle : grind",
+        "needle : thread",
+        "grain : flour",
+        "bowl : soup"
+      ],
+      "answer": 1,
+      "explanation": "Relationship: A mortar and a pestle are two tools used together: the pestle crushes substances inside the mortar. Test the correct pair in the same sentence: a needle and thread are two items used together to sew.",
+      "distractors": {
+        "A": "A pestle is used to grind (tool–function); this is one tool and its purpose, not two items used together.",
+        "C": "Grain is ground into flour (material–product).",
+        "D": "A bowl holds soup (container–contents)."
+      },
+      "strategy": "For symbol pairs, say “X is a symbol of Y”; ignore choices that only share the topic."
+    },
+    {
+      "id": "GAT-W4-A08",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "PHILANTHROPIST",
+        "DONATE"
+      ],
+      "relationship": "agent–action",
+      "choices": [
+        "charity : donor",
+        "miser : spend",
+        "mediator : reconcile",
+        "donate : give"
+      ],
+      "answer": 2,
+      "explanation": "Relationship: A philanthropist is a person who characteristically donates (gives money to good causes). Test the correct pair in the same sentence: a mediator is a person who characteristically reconciles (helps opponents reach agreement).",
+      "distractors": {
+        "A": "A donor gives to a charity (organization–person).",
+        "B": "A miser characteristically avoids spending: the action is the opposite of what defines the person.",
+        "D": "Donate and give are synonyms."
+      },
+      "strategy": "For agent pairs, say “an X is a person who Ys” and reject places, tools and reversed pairs."
+    },
+    {
+      "id": "GAT-W4-A09",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "CATALYST",
+        "ACCELERATE"
+      ],
+      "relationship": "tool–function",
+      "choices": [
+        "anesthetic : numb",
+        "accelerate : slow",
+        "enzyme : protein",
+        "stimulant : sleep"
+      ],
+      "answer": 0,
+      "explanation": "Relationship: A catalyst is a substance whose function is to accelerate (speed up) a chemical reaction. Test the correct pair in the same sentence: an anesthetic is a substance whose function is to numb.",
+      "distractors": {
+        "B": "Accelerate and slow are opposites.",
+        "C": "Most enzymes are proteins (member–category).",
+        "D": "A stimulant prevents sleep; its function is the opposite."
+      },
+      "strategy": "For tool pairs, say “X is used to Y” and check that the action is the tool’s main purpose."
+    },
+    {
+      "id": "GAT-W4-A10",
+      "exam": "GAT",
+      "week": 4,
+      "bank": "independent",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "ERUDITION",
+        "STUDY"
+      ],
+      "relationship": "cause–effect (effect : cause)",
+      "choices": [
+        "practice : skill",
+        "scholar : library",
+        "ignorance : knowledge",
+        "fluency : practice"
+      ],
+      "answer": 3,
+      "explanation": "Relationship: Erudition (deep learning) is the result of study. Effect first, cause second. Test the correct pair in the same sentence: fluency is the result of practice, effect first, cause second.",
+      "distractors": {
+        "A": "Reversed: practice produces skill, so the cause comes first.",
+        "B": "A scholar works in a library (agent–place).",
+        "C": "Ignorance and knowledge are opposites."
+      },
+      "strategy": "For cause–effect pairs, decide which word is the cause and which is the effect, then check the direction."
+    }
+  ]
+}

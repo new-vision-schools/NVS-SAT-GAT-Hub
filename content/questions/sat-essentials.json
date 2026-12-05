@@ -1,0 +1,1730 @@
+{
+  "meta": {
+    "exam": "SAT",
+    "set": "SAT Strategy Essentials",
+    "note": "Original Digital SAT-style supplementary practice written for New Vision Schools. Not official College Board material. Not assigned to an instructional week."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "SAT-ESS-INF-M01",
+      "exam": "SAT",
+      "bank": "modeled",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Intermediate",
+      "passage": "Bar-tailed godwits fly nonstop from Alaska to New Zealand, a journey of more than 11,000 kilometers. Before departing, the birds roughly double their body weight by storing fat, and some of their digestive organs shrink substantially. Because the birds do not eat during the flight, these changes suggest that ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "godwits eat more during the flight than other migrating birds do.",
+        "the shrinking organs allow more of the birds’ body mass to be used for stored fuel.",
+        "all migrating birds double their body weight before long flights.",
+        "the godwits’ route is the longest migration of any animal on Earth."
+      ],
+      "answer": 1,
+      "explanation": "The text links three facts: the birds do not eat in flight, they store fat, and their digestive organs shrink. A bird that will not eat has little use for large digestive organs, so the logical conclusion is that shrinking them leaves more of the body’s mass for fuel (fat).",
+      "distractors": {
+        "A": "Contradicts the text: the birds do not eat during the flight.",
+        "C": "Overgeneralizes from one species to all migrating birds.",
+        "D": "The text gives the distance but makes no comparison with other animals."
+      },
+      "strategy": "Find what the facts in the text have in common, then choose the conclusion that follows from all of them without going further.",
+      "evidence": [
+        "do not eat during the flight",
+        "roughly double their body weight by storing fat",
+        "digestive organs shrink substantially"
+      ],
+      "steps": [
+        {
+          "title": "Separate what is stated from what must be inferred",
+          "text": "Stated: (1) a nonstop flight of 11,000+ km, (2) the birds store fat, (3) some digestive organs shrink, (4) they do not eat during the flight. Not stated: why the organs shrink. That is the gap the blank must fill.",
+          "highlight": [
+            "roughly double their body weight by storing fat",
+            "digestive organs shrink substantially"
+          ]
+        },
+        {
+          "title": "Find the evidence the conclusion must use",
+          "text": "The sentence with the blank begins “Because the birds do not eat during the flight.” The conclusion must connect not eating with the body changes.",
+          "highlight": [
+            "Because the birds do not eat during the flight"
+          ]
+        },
+        {
+          "title": "Predict the conclusion before reading the choices",
+          "text": "If a bird will not eat, digestive organs are not needed during the flight; shrinking them makes room (and weight) for more stored fuel. Prediction: the changes help the bird carry fuel for a flight without food.",
+          "highlight": []
+        },
+        {
+          "title": "Eliminate unsupported or excessive choices",
+          "text": "B contradicts the text. C jumps from one species to all birds. D makes a comparison the text never makes.",
+          "highlight": [],
+          "eliminate": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "A matches the prediction and uses every fact. Strategy: an inference must follow from the text, not merely be consistent with general knowledge.",
+          "highlight": [],
+          "highlightChoices": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-ESS-INF-M02",
+      "exam": "SAT",
+      "bank": "modeled",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Advanced",
+      "passage": "In a study of a city’s libraries, researchers found that branches open on Sunday afternoons had higher weekly visitor numbers than branches closed on Sundays. However, the branches open on Sundays were also located in the city’s most densely populated neighborhoods. Therefore, the study’s findings alone ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "show that opening on Sundays causes libraries to attract more visitors.",
+        "suggest that libraries in less populated neighborhoods should close on Sundays.",
+        "cannot establish whether Sunday opening hours, rather than location, account for the higher visitor numbers.",
+        "prove that residents of dense neighborhoods read more than other residents."
+      ],
+      "answer": 2,
+      "explanation": "The first sentence reports a correlation (Sunday opening ↔ more visitors). The second introduces a second difference between the groups: location in dense neighborhoods. Because the two factors occur together, the findings alone cannot show which one explains the higher numbers.",
+      "distractors": {
+        "A": "Ignores the “However” sentence: location could explain the difference.",
+        "B": "A policy recommendation the evidence does not support.",
+        "D": "The study measured visits, not reading, and “prove” is far too strong."
+      },
+      "strategy": "When a text adds “however” to a finding, look for a conclusion that limits what the finding can show.",
+      "evidence": [
+        "branches open on Sunday afternoons had higher weekly visitor numbers",
+        "were also located in the city’s most densely populated neighborhoods"
+      ],
+      "passageTitle": "The people, places and data in this text are fictional.",
+      "steps": [
+        {
+          "title": "Separate stated facts from conclusions",
+          "text": "Stated: Sunday-open branches had more visitors. Also stated: those same branches are in the densest neighborhoods. Not stated: why they had more visitors.",
+          "highlight": [
+            "branches open on Sunday afternoons had higher weekly visitor numbers"
+          ]
+        },
+        {
+          "title": "Notice the signal word",
+          "text": "“However” introduces a complication: a second difference between the two groups of libraries.",
+          "highlight": [
+            "were also located in the city’s most densely populated neighborhoods"
+          ]
+        },
+        {
+          "title": "Predict the logical conclusion",
+          "text": "Two possible causes (Sunday hours, dense location) occur together, so the data cannot separate them. Prediction: the study cannot tell which factor is responsible.",
+          "highlight": [
+            "Therefore, the study’s findings alone"
+          ]
+        },
+        {
+          "title": "Eliminate overreaching choices",
+          "text": "A claims a cause the data cannot show. C recommends a policy. D proves something never measured.",
+          "highlight": [],
+          "eliminate": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "B states exactly the limit created by the “However” sentence. Strategy: when two factors change together, a correlation cannot identify the cause.",
+          "highlight": [],
+          "highlightChoices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-ESS-INF-F01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Foundation",
+      "passage": "Leafcutter ants do not eat the leaves they carry back to their nests. Instead, they chew the leaves into a paste on which they grow a fungus, and the fungus is the colony’s main source of food. If a colony’s supply of fresh leaves were cut off, the ants would most likely ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "lose access to their main food source over time.",
+        "begin eating the leaves already stored in the nest.",
+        "grow more fungus than before.",
+        "move their nests closer to the fungus."
+      ],
+      "answer": 0,
+      "explanation": "Leaves → paste → fungus → food. Without leaves, the fungus cannot be grown, so the ants’ main food would eventually disappear.",
+      "distractors": {
+        "B": "The text says the ants do not eat leaves.",
+        "C": "Without leaves to grow it on, fungus production would fall, not rise.",
+        "D": "The fungus grows inside the nest; this makes no sense."
+      },
+      "strategy": "Follow the chain of cause and effect in the text one link at a time.",
+      "evidence": [
+        "chew the leaves into a paste on which they grow a fungus",
+        "the fungus is the colony’s main source of food"
+      ]
+    },
+    {
+      "id": "SAT-ESS-INF-F02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Foundation",
+      "passage": "Ceramic tiles on the underside of the Space Shuttle protected it during reentry, when friction with the atmosphere heated the surface to more than 1,200°C. Engineers inspected the tiles closely after every flight because even a small gap could expose the structure beneath to intense heat. These inspections suggest that the engineers considered ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "the tiles unnecessary on most flights.",
+        "the shuttle’s upper surface more vulnerable than its underside.",
+        "friction to be the only source of heat in space.",
+        "even minor damage to the tiles a serious risk."
+      ],
+      "answer": 3,
+      "explanation": "Engineers checked after every flight “because even a small gap could expose the structure… to intense heat.” They treated small damage as dangerous.",
+      "distractors": {
+        "A": "They inspected the tiles after every flight, which shows the opposite.",
+        "B": "The upper surface is not compared.",
+        "C": "The text discusses reentry heating only; this goes far beyond it."
+      },
+      "strategy": "Use the reason the text gives (“because…”) to explain people’s behavior.",
+      "evidence": [
+        "even a small gap could expose the structure beneath to intense heat"
+      ]
+    },
+    {
+      "id": "SAT-ESS-INF-F03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Foundation",
+      "passage": "A school cafeteria began placing fruit at the front of its serving line and desserts at the back. Over the next month, fruit sales rose by a third, while the menu, prices and number of students stayed the same. This result suggests that ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "students prefer fruit to desserts in every cafeteria.",
+        "the position of food in the line influenced what students chose.",
+        "the cafeteria raised the price of desserts.",
+        "the cafeteria will soon remove desserts from the menu."
+      ],
+      "answer": 1,
+      "explanation": "Only the placement changed; menu, prices and number of students stayed the same. So the change in sales points to placement.",
+      "distractors": {
+        "A": "One cafeteria cannot show what happens in every cafeteria.",
+        "C": "The text says prices stayed the same.",
+        "D": "A prediction with no support in the text."
+      },
+      "strategy": "When everything else is held constant, the one thing that changed is the likely explanation.",
+      "evidence": [
+        "placing fruit at the front of its serving line",
+        "the menu, prices and number of students stayed the same"
+      ],
+      "passageTitle": "The people, places and data in this text are fictional."
+    },
+    {
+      "id": "SAT-ESS-INF-I01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Intermediate",
+      "passage": "By around 3000 BCE, the Mesopotamian city of Uruk had tens of thousands of residents. Many of the earliest clay tablets found there record quantities of grain, livestock and labor, and they contain almost no complete sentences, only numbers and signs for goods. These findings suggest that writing in Uruk may have developed initially to ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "record poetry and religious stories.",
+        "communicate with distant cities.",
+        "replace spoken language entirely.",
+        "keep track of economic resources."
+      ],
+      "answer": 3,
+      "explanation": "The early tablets list grain, livestock and labor in numbers and signs, without sentences. The most logical conclusion is that early writing served record-keeping for resources.",
+      "distractors": {
+        "A": "The tablets contain almost no sentences, only numbers and goods.",
+        "B": "Nothing in the text concerns communication with other cities.",
+        "C": "An extreme claim with no support."
+      },
+      "strategy": "Base the inference on what the evidence actually contains, here lists of goods.",
+      "evidence": [
+        "record quantities of grain, livestock and labor",
+        "only numbers and signs for goods"
+      ]
+    },
+    {
+      "id": "SAT-ESS-INF-I02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Intermediate",
+      "passage": "Dung beetles roll balls of dung in straight lines away from a dung pile. Researchers found that on clear, moonless nights the beetles still rolled in straight lines, but when the researchers fitted the beetles with small caps that blocked their view of the sky, the beetles wandered in circles. These results suggest that the beetles ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "use cues in the night sky to keep a straight path.",
+        "cannot roll dung on cloudy nights.",
+        "rely on moonlight as their only guide.",
+        "were unable to walk while wearing the caps."
+      ],
+      "answer": 0,
+      "explanation": "Straight paths continued without the moon but stopped when the sky was blocked. Something in the night sky (other than the moon) guides them.",
+      "distractors": {
+        "B": "Cloudy nights were not described, so this goes beyond the evidence.",
+        "C": "They rolled straight even on moonless nights.",
+        "D": "They wandered in circles, so they could walk; they lost direction."
+      },
+      "strategy": "Compare the conditions: what changed when the behavior changed?",
+      "evidence": [
+        "on clear, moonless nights the beetles still rolled in straight lines",
+        "blocked their view of the sky, the beetles wandered in circles"
+      ]
+    },
+    {
+      "id": "SAT-ESS-INF-I03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Intermediate",
+      "passage": "When the town of Port Selim removed parking fees downtown, the number of cars entering downtown each day rose sharply. Shopkeepers, however, reported fewer customers per hour, because many drivers left their cars parked all day and shoppers could rarely find a space. Taken together, these observations suggest that ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "drivers stopped visiting downtown after the fees were removed.",
+        "parking fees always harm local businesses.",
+        "free parking reduced how often spaces became available, making it harder for shoppers to stop.",
+        "shopkeepers wanted the parking fees removed."
+      ],
+      "answer": 2,
+      "explanation": "More cars came, but they stayed all day, so spaces rarely opened for shoppers. The fees had kept spaces turning over.",
+      "distractors": {
+        "A": "More cars entered downtown, not fewer.",
+        "B": "This contradicts the text, which shows a problem after fees were removed.",
+        "D": "Shopkeepers’ wishes are not described."
+      },
+      "strategy": "Combine both observations; the correct inference explains why they happen together.",
+      "evidence": [
+        "many drivers left their cars parked all day and shoppers could rarely find a space"
+      ],
+      "passageTitle": "The people, places and data in this text are fictional."
+    },
+    {
+      "id": "SAT-ESS-INF-I04",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Intermediate",
+      "passage": "Mariam had promised to call her grandmother every Sunday. For the first month, she never missed a week. By the second month the calls had become shorter, and by the third her grandmother had begun calling her instead, always opening with the same cheerful words: “I know you’re busy.”",
+      "stem": "Based on the text, what can most reasonably be inferred about Mariam?",
+      "choices": [
+        "She and her grandmother argued during the second month.",
+        "Her grandmother is too busy to talk for long.",
+        "She now calls her grandmother more often than she promised.",
+        "She has gradually stopped keeping her promise, and her grandmother has noticed."
+      ],
+      "answer": 3,
+      "explanation": "Calls shrink and then the grandmother takes over, saying “I know you’re busy,” a gentle sign that she has noticed Mariam’s lapse.",
+      "distractors": {
+        "A": "No argument is described; the grandmother is cheerful.",
+        "B": "It is Mariam who is called “busy.”",
+        "C": "The grandmother has started calling her instead."
+      },
+      "strategy": "In fiction, infer from patterns of behavior and what characters choose to say.",
+      "evidence": [
+        "the calls had become shorter",
+        "her grandmother had begun calling her instead",
+        "“I know you’re busy.”"
+      ],
+      "passageTitle": "The following text is from an original short story."
+    },
+    {
+      "id": "SAT-ESS-INF-A01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Advanced",
+      "passage": "The stone walls of Great Zimbabwe, built between roughly the eleventh and fifteenth centuries without mortar, were for decades attributed by some European writers to outsiders rather than to the Shona-speaking people who lived in the region. Archaeological work in the twentieth century showed that local people built the city. This history suggests that the earlier attributions ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "were based on careful archaeological study.",
+        "reflected the writers’ assumptions more than the available evidence.",
+        "proved that the walls had been built with mortar.",
+        "showed that Great Zimbabwe was a poor society."
+      ],
+      "answer": 1,
+      "explanation": "The attributions to outsiders were later overturned by archaeological evidence; the logical conclusion is that they rested on assumptions rather than evidence.",
+      "distractors": {
+        "A": "Archaeology later contradicted them.",
+        "C": "The text says the walls were built without mortar.",
+        "D": "Wealth is never discussed."
+      },
+      "strategy": "When a claim is later disproved by evidence, consider what it must have been based on instead.",
+      "evidence": [
+        "attributed by some European writers to outsiders",
+        "Archaeological work in the twentieth century showed that local people built the city"
+      ]
+    },
+    {
+      "id": "SAT-ESS-INF-A02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Advanced",
+      "passage": "In an experiment, researchers grew two groups of identical bean plants. Group A heard music for three hours a day; Group B did not. Group A grew taller. However, the researchers later discovered that the speakers used for Group A gave off heat, raising the soil temperature by two degrees. Given this information, the most reasonable conclusion is that ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "music increases plant growth.",
+        "heat slows plant growth.",
+        "the experiment cannot show whether music, rather than heat, affected the plants’ growth.",
+        "bean plants cannot sense sound."
+      ],
+      "answer": 2,
+      "explanation": "Two factors differed between the groups (music and soil temperature), so the experiment cannot separate their effects.",
+      "distractors": {
+        "A": "Ignores the heat, which differed between the groups.",
+        "B": "The warmer group grew taller, so this contradicts the data.",
+        "D": "The experiment cannot prove this either."
+      },
+      "strategy": "Look for an uncontrolled difference between groups before accepting any causal claim.",
+      "evidence": [
+        "raising the soil temperature by two degrees"
+      ],
+      "passageTitle": "The people, places and data in this text are fictional."
+    },
+    {
+      "id": "SAT-ESS-INF-A03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-inferences",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Advanced",
+      "passage": "A historian notes that letters written by soldiers during a nineteenth-century war describe food shortages far more often than official army reports from the same months do. She points out that the official reports were written by the officers responsible for supplying food. If the historian’s implication is correct, the official reports likely ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "understated shortages because their authors had reasons to present supplies favorably.",
+        "were more accurate because officers had more information.",
+        "described shortages in greater detail than the letters.",
+        "were written only after the war had ended."
+      ],
+      "answer": 0,
+      "explanation": "The historian highlights who wrote the reports: the officers responsible for supplies. The implication is that they had a motive to downplay shortages.",
+      "distractors": {
+        "B": "The historian implies the opposite.",
+        "C": "The letters mention shortages more often.",
+        "D": "Their timing is given as the same months."
+      },
+      "strategy": "When a text mentions who produced a source, consider how that might affect the source’s reliability.",
+      "evidence": [
+        "the official reports were written by the officers responsible for supplying food"
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-M01",
+      "exam": "SAT",
+      "bank": "modeled",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Intermediate",
+      "passage": "The architect’s design for the new library was intentionally ______: every reading room, staircase and window followed the same simple grid, so visitors could find their way without signs.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        "uniform",
+        "elaborate",
+        "temporary",
+        "concealed"
+      ],
+      "answer": 0,
+      "explanation": "The colon explains the design: everything “followed the same simple grid.” A design in which every part follows one pattern is uniform.",
+      "distractors": {
+        "B": "Elaborate means detailed and complicated, the opposite of “the same simple grid.”",
+        "C": "Nothing suggests the building is short-lived.",
+        "D": "The design is easy to follow, not hidden."
+      },
+      "strategy": "Use the explanation after a colon as a definition, and predict a word before reading the choices.",
+      "evidence": [
+        "followed the same simple grid"
+      ],
+      "steps": [
+        {
+          "title": "Find the context clue",
+          "text": "The colon introduces an explanation of the blank: every room, staircase and window followed the same simple grid.",
+          "highlight": [
+            "followed the same simple grid"
+          ]
+        },
+        {
+          "title": "Predict the meaning in your own words",
+          "text": "A design where everything follows one pattern is “consistent” or “the same throughout.”",
+          "highlight": []
+        },
+        {
+          "title": "Test each choice against the prediction",
+          "text": "Elaborate = complicated (opposite). Temporary = not lasting (unrelated). Concealed = hidden (unrelated). Uniform = the same throughout (matches).",
+          "highlight": [
+            "so visitors could find their way without signs"
+          ]
+        },
+        {
+          "title": "Eliminate choices that do not match the precise meaning",
+          "text": "Remove A, C and D.",
+          "highlight": [],
+          "eliminate": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm in the sentence",
+          "text": "“The architect’s design… was intentionally uniform: every reading room… followed the same simple grid.” Strategy: predict first, then match precisely.",
+          "highlight": [],
+          "highlightChoices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-M02",
+      "exam": "SAT",
+      "bank": "modeled",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Advanced",
+      "passage": "Doctors hoped that the new medication would arrest the spread of the infection before it reached the patient’s lungs.",
+      "stem": "As used in the text, what does the word “arrest” most nearly mean?",
+      "choices": [
+        "seize",
+        "attract",
+        "examine",
+        "stop"
+      ],
+      "answer": 3,
+      "explanation": "Doctors want to prevent the infection from reaching the lungs, so “arrest the spread” means stop it.",
+      "distractors": {
+        "A": "This is the police meaning of “arrest,” which does not fit an infection.",
+        "B": "“Arrest attention” means attract it, but doctors would not want to attract an infection.",
+        "C": "Examining the spread would not prevent it from reaching the lungs."
+      },
+      "strategy": "For words with several meanings, decide which meaning fits this subject (an infection, not a person) before choosing.",
+      "evidence": [
+        "before it reached the patient’s lungs"
+      ],
+      "steps": [
+        {
+          "title": "Notice that the word has several meanings",
+          "text": "“Arrest” can mean seize (police), catch someone’s attention, or stop/halt. The question asks which meaning fits here.",
+          "highlight": []
+        },
+        {
+          "title": "Read the context around the word",
+          "text": "The thing being arrested is “the spread of the infection,” and the goal is to act “before it reached the patient’s lungs.”",
+          "highlight": [
+            "the spread of the infection",
+            "before it reached the patient’s lungs"
+          ]
+        },
+        {
+          "title": "Predict the meaning",
+          "text": "Doctors want to keep the infection from going further. Prediction: halt.",
+          "highlight": []
+        },
+        {
+          "title": "Eliminate meanings that fit other contexts",
+          "text": "Seize suits a person; attract suits attention; examine would not prevent anything.",
+          "highlight": [],
+          "eliminate": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Confirm by substitution",
+          "text": "“…would stop the spread of the infection before it reached the patient’s lungs.” Strategy: test each meaning in the exact sentence.",
+          "highlight": [],
+          "highlightChoices": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-F01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Foundation",
+      "passage": "Ali’s notes were so ______ that his classmates often borrowed them: each lesson was summarized clearly, with key terms underlined and examples listed.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        "careless",
+        "thorough",
+        "brief",
+        "secret"
+      ],
+      "answer": 1,
+      "explanation": "The colon lists what made the notes useful: clear summaries, key terms, examples. They were thorough.",
+      "distractors": {
+        "A": "Clear summaries with key terms and examples are the opposite of careless.",
+        "C": "Notes with summaries, underlined terms and examples are complete, not brief.",
+        "D": "Classmates borrowed them, so they were not secret."
+      },
+      "strategy": "Let the details after a colon define the missing word.",
+      "evidence": [
+        "each lesson was summarized clearly, with key terms underlined and examples listed"
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-F02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Foundation",
+      "passage": "The museum’s new wing will house more than two thousand objects from the ancient city.",
+      "stem": "As used in the text, what does the word “house” most nearly mean?",
+      "choices": [
+        "invite",
+        "build",
+        "contain",
+        "decorate"
+      ],
+      "answer": 2,
+      "explanation": "A museum wing that will “house” objects will hold or contain them.",
+      "distractors": {
+        "A": "Objects cannot be invited; the wing will hold them.",
+        "B": "A wing does not build objects.",
+        "D": "The objects are displayed, not used as decoration."
+      },
+      "strategy": "Substitute each choice into the sentence.",
+      "evidence": [
+        "more than two thousand objects"
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-F03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Foundation",
+      "passage": "The volunteers were ______ by the response to their appeal: they had hoped for fifty donations and received more than four hundred.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        "astonished",
+        "disappointed",
+        "unaffected",
+        "annoyed"
+      ],
+      "answer": 0,
+      "explanation": "Receiving 400 donations when hoping for 50 would amaze them: “astonished.”",
+      "distractors": {
+        "B": "They received far more than they hoped for.",
+        "C": "An eightfold difference would affect them.",
+        "D": "Nothing suggests annoyance."
+      },
+      "strategy": "Compare what was expected with what happened.",
+      "evidence": [
+        "they had hoped for fifty donations and received more than four hundred"
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-I01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Intermediate",
+      "passage": "The scientist’s explanation was ______, acknowledging that the data could support two different conclusions and that further study was needed.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        "definitive",
+        "careless",
+        "lengthy",
+        "tentative"
+      ],
+      "answer": 3,
+      "explanation": "An explanation that admits two possible conclusions and calls for more study is uncertain and provisional: tentative.",
+      "distractors": {
+        "A": "The opposite: she admits more than one conclusion is possible.",
+        "B": "Acknowledging uncertainty is careful, not careless.",
+        "C": "Length is not the point of the clues."
+      },
+      "strategy": "Match the word to the attitude the details show (certain vs. uncertain).",
+      "evidence": [
+        "the data could support two different conclusions",
+        "further study was needed"
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-I02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Intermediate",
+      "passage": "Hoping to cultivate a love of reading, the school library began inviting authors to speak with students each month.",
+      "stem": "As used in the text, what does the word “cultivate” most nearly mean?",
+      "choices": [
+        "plow",
+        "harvest",
+        "develop",
+        "purchase"
+      ],
+      "answer": 2,
+      "explanation": "The library wants students to grow a love of reading over time; “cultivate” here means develop.",
+      "distractors": {
+        "A": "This is the farming meaning; a love of reading cannot be plowed.",
+        "B": "Harvesting collects something already grown.",
+        "D": "A love of reading cannot be bought."
+      },
+      "strategy": "Ignore the most familiar (farming) meaning and use the sentence’s subject.",
+      "evidence": [
+        "Hoping to cultivate a love of reading"
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-I03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Intermediate",
+      "passage": "Although the region receives little rainfall, its farmers have ______ the problem by collecting rainwater in underground tanks during the short wet season.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        "ignored",
+        "mitigated",
+        "worsened",
+        "celebrated"
+      ],
+      "answer": 1,
+      "explanation": "“Although” sets up a problem (little rain) and a response (storing rainwater) that lessens it: “mitigated.”",
+      "distractors": {
+        "A": "Collecting rainwater is an active response, not ignoring.",
+        "C": "Storing water helps rather than harms.",
+        "D": "A water shortage is not something to celebrate."
+      },
+      "strategy": "Choose the word that names the relationship between the problem and the response.",
+      "evidence": [
+        "collecting rainwater in underground tanks"
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-I04",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Intermediate",
+      "passage": "The rising number of bicycle lanes in the city reflects a broader change in how residents think about transportation.",
+      "stem": "As used in the text, what does the word “reflects” most nearly mean?",
+      "choices": [
+        "mirrors light from",
+        "thinks carefully about",
+        "sends back",
+        "indicates"
+      ],
+      "answer": 3,
+      "explanation": "The increase in bicycle lanes is evidence of, or indicates, a wider change in attitudes.",
+      "distractors": {
+        "A": "This is the physical meaning, which does not apply to a trend.",
+        "B": "“Reflect on” means consider; the lanes cannot think.",
+        "C": "This physical meaning does not fit the sentence."
+      },
+      "strategy": "Check whether the subject could perform each meaning of the word.",
+      "evidence": [
+        "a broader change in how residents think about transportation"
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-A01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Advanced",
+      "passage": "The novelist’s style is deliberately ______: she rarely explains her characters’ motives, leaving readers to piece them together from small gestures and silences.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        "understated",
+        "sentimental",
+        "verbose",
+        "inconsistent"
+      ],
+      "answer": 0,
+      "explanation": "A style that avoids explanation and relies on small gestures and silences is restrained: understated.",
+      "distractors": {
+        "B": "Sentimental writing displays emotion openly, the opposite of relying on silences.",
+        "C": "Verbose writing uses too many words; she explains little.",
+        "D": "The style is deliberate and consistent."
+      },
+      "strategy": "Precise words matter: several choices describe styles, but only one fits every clue.",
+      "evidence": [
+        "rarely explains her characters’ motives",
+        "small gestures and silences"
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-A02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Advanced",
+      "passage": "The reviewer gave the film qualified praise, admiring its photography but criticizing its slow pacing.",
+      "stem": "As used in the text, what does the word “qualified” most nearly mean?",
+      "choices": [
+        "certified",
+        "enthusiastic",
+        "limited",
+        "expert"
+      ],
+      "answer": 2,
+      "explanation": "Praise mixed with criticism is restricted or partial: “qualified” means limited.",
+      "distractors": {
+        "A": "The meaning “having official qualifications” does not apply to praise.",
+        "B": "The reviewer also criticizes the film.",
+        "D": "The word describes the praise, not the reviewer’s expertise."
+      },
+      "strategy": "Use the rest of the sentence (but criticizing…) to decide which meaning of a familiar word applies.",
+      "evidence": [
+        "admiring its photography but criticizing its slow pacing"
+      ]
+    },
+    {
+      "id": "SAT-ESS-WIC-A03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-words-in-context",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Advanced",
+      "passage": "Historians once regarded the merchants’ trade records as ______, dull lists of goods and prices, but they now treat them as a rich source of information about daily life.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        "fraudulent",
+        "mundane",
+        "invaluable",
+        "mysterious"
+      ],
+      "answer": 1,
+      "explanation": "The phrase after the blank defines it: dull lists of goods and prices. Ordinary and uninteresting = mundane. “But” marks the change to the current view.",
+      "distractors": {
+        "A": "Nothing suggests the records were false.",
+        "C": "This describes the current view, not the earlier one.",
+        "D": "“Dull lists” are not mysterious."
+      },
+      "strategy": "Identify which time period the blank describes before choosing.",
+      "evidence": [
+        "dull lists of goods and prices"
+      ]
+    },
+    {
+      "id": "SAT-ESS-CTC-M01",
+      "exam": "SAT",
+      "bank": "modeled",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Intermediate",
+      "passage": "Text 1: Some urban planners argue that cities should replace parking lots near train stations with apartment buildings. Housing close to stations, they say, allows more residents to commute by train and so reduces traffic.\n\nText 2: A study of commuters in several cities found that residents of new buildings near train stations did take the train more often than residents elsewhere. But the study also found that many of these residents already preferred trains before moving and chose the buildings for that reason. Housing near stations may therefore attract train users more than it creates them.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim presented in Text 1?",
+      "choices": [
+        "By agreeing that apartments near stations eliminate traffic",
+        "By arguing that parking lots near stations should be expanded instead",
+        "By suggesting that the link between station housing and train use may partly reflect who chooses to live there",
+        "By claiming that residents near stations rarely use trains"
+      ],
+      "answer": 2,
+      "explanation": "Text 1 claims station housing causes more train commuting. Text 2 accepts the correlation but adds that many residents already preferred trains, so the housing may attract train users rather than create them.",
+      "distractors": {
+        "A": "Text 2 qualifies the claim; it never says traffic is eliminated.",
+        "B": "Text 2 makes no recommendation about parking.",
+        "D": "Text 2 says they use trains more often."
+      },
+      "strategy": "State each author’s claim in one sentence, then ask how the second author would react to the first author’s specific claim.",
+      "evidence": [
+        "allows more residents to commute by train",
+        "many of these residents already preferred trains before moving"
+      ],
+      "passageTitle": "The research described in these texts is presented for practice and is summarized in general terms.",
+      "steps": [
+        {
+          "title": "Identify the central claim of Text 1",
+          "text": "Text 1: building homes near stations makes more people commute by train (cause → effect).",
+          "highlight": [
+            "allows more residents to commute by train and so reduces traffic"
+          ]
+        },
+        {
+          "title": "Identify the central claim of Text 2",
+          "text": "Text 2: residents near stations do ride trains more, BUT many already preferred trains, so the housing may attract riders rather than create them.",
+          "highlight": [
+            "did take the train more often",
+            "many of these residents already preferred trains before moving"
+          ]
+        },
+        {
+          "title": "Compare: agreement or disagreement?",
+          "text": "Partial agreement: both accept that residents near stations ride trains more. Disagreement: whether the housing causes it.",
+          "highlight": [
+            "Housing near stations may therefore attract train users more than it creates them"
+          ]
+        },
+        {
+          "title": "Eliminate choices that misstate either author",
+          "text": "A exaggerates (eliminate traffic). C proposes something neither text discusses. D contradicts Text 2.",
+          "highlight": [],
+          "eliminate": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "title": "Confirm the response",
+          "text": "B captures Text 2’s point about who chooses to live there. Strategy: keep each author’s position separate and check the exact claim being responded to.",
+          "highlight": [],
+          "highlightChoices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-ESS-CTC-M02",
+      "exam": "SAT",
+      "bank": "modeled",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Advanced",
+      "passage": "Text 1: Historians have often described the printing press as the cause of the rapid spread of new ideas in fifteenth- and sixteenth-century Europe. Before printing, books had to be copied by hand, and few people could afford them.\n\nText 2: The printing press certainly lowered the cost of books. Yet in many regions literacy rose slowly for generations after printing arrived, and much of the new reading material consisted of calendars, religious texts and practical guides rather than new ideas. Printing made the wider spread of ideas possible; whether that spread happened depended on schools, trade networks and political conditions.",
+      "stem": "Which choice best describes how Text 2 relates to Text 1?",
+      "choices": [
+        "Text 2 accepts the technological change described in Text 1 but argues that other conditions determined how widely ideas spread.",
+        "Text 2 rejects the claim that printing lowered the cost of books.",
+        "Text 2 offers additional evidence that printing alone caused ideas to spread.",
+        "Text 2 argues that handwritten books spread ideas faster than printed ones."
+      ],
+      "answer": 0,
+      "explanation": "Text 2 concedes that printing made books cheaper (agreeing with Text 1’s premise) but disputes that printing was the cause: it made spread possible, while schools, trade and politics decided whether it happened.",
+      "distractors": {
+        "B": "Text 2 says printing “certainly lowered the cost of books.”",
+        "C": "Text 2 argues the opposite: other conditions mattered.",
+        "D": "Text 2 makes no such comparison."
+      },
+      "strategy": "Look for concession words (certainly, yet) that show partial agreement before disagreement.",
+      "evidence": [
+        "described the printing press as the cause",
+        "Printing made the wider spread of ideas possible; whether that spread happened depended on schools, trade networks and political conditions"
+      ],
+      "steps": [
+        {
+          "title": "Identify the central claim of Text 1",
+          "text": "Text 1: the printing press caused the rapid spread of new ideas.",
+          "highlight": [
+            "described the printing press as the cause of the rapid spread of new ideas"
+          ]
+        },
+        {
+          "title": "Identify the central claim of Text 2",
+          "text": "Text 2: printing made the spread possible, but other conditions decided whether it happened.",
+          "highlight": [
+            "Printing made the wider spread of ideas possible; whether that spread happened depended on schools, trade networks and political conditions"
+          ]
+        },
+        {
+          "title": "Find points of agreement and disagreement",
+          "text": "Agreement: printing lowered the cost of books (“certainly”). Disagreement: whether printing was THE cause (“Yet…”).",
+          "highlight": [
+            "The printing press certainly lowered the cost of books",
+            "Yet in many regions literacy rose slowly"
+          ]
+        },
+        {
+          "title": "Eliminate choices that confuse the authors’ positions",
+          "text": "A contradicts Text 2’s concession. C reverses Text 2’s argument. D invents a comparison.",
+          "highlight": [],
+          "eliminate": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm the relationship",
+          "text": "A = accepts the change, disputes the cause. Strategy: distinguish ‘necessary condition’ (possible) from ‘sufficient cause’ (made it happen).",
+          "highlight": [],
+          "highlightChoices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-ESS-CTC-F01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Foundation",
+      "passage": "Text 1: Many coaches believe that young athletes should specialize in a single sport as early as possible in order to build advanced skills.\n\nText 2: Reviews of research on youth sports have found that athletes who played several sports as children were less likely to suffer overuse injuries, and many performed as well in later years as those who specialized early.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim presented in Text 1?",
+      "choices": [
+        "By agreeing that early specialization prevents injuries",
+        "By disagreeing, pointing to possible benefits of playing several sports",
+        "By arguing that children should not play sports at all",
+        "By claiming that coaches have no influence on young athletes"
+      ],
+      "answer": 1,
+      "explanation": "Text 1 favors early specialization. Text 2 reports fewer injuries and similar later performance for multi-sport athletes, which challenges Text 1.",
+      "distractors": {
+        "A": "Text 2 links playing several sports to fewer injuries.",
+        "C": "Text 2 supports playing several sports.",
+        "D": "Coaches’ influence is not discussed."
+      },
+      "strategy": "Ask whether Text 2’s evidence supports or undermines Text 1’s claim.",
+      "evidence": [
+        "specialize in a single sport as early as possible",
+        "less likely to suffer overuse injuries"
+      ],
+      "passageTitle": "The research described in these texts is presented for practice and is summarized in general terms."
+    },
+    {
+      "id": "SAT-ESS-CTC-F02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Foundation",
+      "passage": "Text 1: Museums should allow visitors to take photographs. Photos shared online act as free advertising and encourage others to visit.\n\nText 2: Flash photography can fade delicate paintings over time, but photographs taken without flash pose little risk. Many museums now permit photography while banning flash, and several report that visitors’ posts have increased public interest in their collections.",
+      "stem": "Based on the texts, the authors of both texts would most likely agree that ______",
+      "choices": [
+        "all photography damages paintings.",
+        "flash photography should be allowed in museums.",
+        "museums should ban photography.",
+        "photographs shared by visitors can increase interest in a museum."
+      ],
+      "answer": 3,
+      "explanation": "Text 1 calls shared photos free advertising; Text 2 reports that visitors’ posts increased public interest. Both agree on this point.",
+      "distractors": {
+        "A": "Text 2 says photos without flash pose little risk.",
+        "B": "Text 2 notes that flash can fade paintings.",
+        "C": "Text 1 argues the opposite."
+      },
+      "strategy": "For agreement questions, find a claim that appears in both texts.",
+      "evidence": [
+        "act as free advertising",
+        "visitors’ posts have increased public interest"
+      ]
+    },
+    {
+      "id": "SAT-ESS-CTC-F03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Foundation",
+      "passage": "Text 1: Shared electric scooters can reduce traffic in cities because each scooter trip replaces a short car journey.\n\nText 2: Surveys of scooter riders in several cities found that many scooter trips replaced walking or public transit rather than car trips.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim presented in Text 1?",
+      "choices": [
+        "By questioning whether scooter trips mainly replace car journeys",
+        "By agreeing that scooters greatly reduce car traffic",
+        "By arguing that scooters are unsafe",
+        "By claiming that walking has become less popular"
+      ],
+      "answer": 0,
+      "explanation": "Text 1 assumes each scooter trip replaces a car trip. Text 2’s surveys show many replace walking or transit, undermining that assumption.",
+      "distractors": {
+        "B": "Text 2’s surveys challenge this.",
+        "C": "Safety is not discussed.",
+        "D": "Text 2 does not compare walking over time."
+      },
+      "strategy": "Identify the assumption in Text 1 that Text 2’s evidence tests.",
+      "evidence": [
+        "each scooter trip replaces a short car journey",
+        "replaced walking or public transit rather than car trips"
+      ],
+      "passageTitle": "The research described in these texts is presented for practice and is summarized in general terms."
+    },
+    {
+      "id": "SAT-ESS-CTC-I01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Intermediate",
+      "passage": "Text 1: A good novel should leave its ending open, allowing readers to imagine for themselves what happens to the characters next.\n\nText 2: Open endings can be powerful, but only when the story has prepared readers for them. When it has not, readers are left feeling that the author simply stopped writing.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim presented in Text 1?",
+      "choices": [
+        "By rejecting open endings in all cases",
+        "By arguing that endings matter less than characters",
+        "By accepting that open endings can work while adding that their success depends on how the story prepares readers",
+        "By agreeing that every novel should end openly"
+      ],
+      "answer": 2,
+      "explanation": "Text 2 partially agrees (“can be powerful”) but adds a condition (“only when the story has prepared readers”).",
+      "distractors": {
+        "A": "Text 2 says they “can be powerful.”",
+        "B": "Text 2 does not compare endings with characters.",
+        "D": "Text 2 adds a condition, so it does not accept the claim for every novel."
+      },
+      "strategy": "Watch for conditional agreement: “X, but only when Y.”",
+      "evidence": [
+        "Open endings can be powerful, but only when the story has prepared readers for them"
+      ]
+    },
+    {
+      "id": "SAT-ESS-CTC-I02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Intermediate",
+      "passage": "Text 1: Transplanting coral fragments grown in underwater nurseries can rebuild damaged reefs, restoring habitat for fish and other marine life.\n\nText 2: Transplanted corals often survive well at first, but if water temperatures keep rising, they bleach as readily as wild corals do. Restoration can buy time for reefs; it cannot replace efforts to limit warming.",
+      "stem": "Which choice best describes a difference in how the authors of Text 1 and Text 2 view coral transplantation?",
+      "choices": [
+        "Text 1 doubts that transplanted corals survive, while Text 2 says they always survive.",
+        "Both authors argue that transplantation should be abandoned.",
+        "Text 2 focuses on the cost of transplantation, which Text 1 ignores.",
+        "Text 1 presents it as a way to rebuild reefs, while Text 2 sees it as a temporary measure that depends on addressing rising temperatures."
+      ],
+      "answer": 3,
+      "explanation": "Text 1 is optimistic: transplantation rebuilds reefs. Text 2: it “can buy time” but cannot replace action on warming.",
+      "distractors": {
+        "A": "Text 1 does not doubt survival; Text 2 says they bleach in warm water.",
+        "B": "Neither author says this.",
+        "C": "Cost is not discussed."
+      },
+      "strategy": "Describe each author’s view in a phrase, then compare the phrases.",
+      "evidence": [
+        "can rebuild damaged reefs",
+        "Restoration can buy time for reefs; it cannot replace efforts to limit warming"
+      ],
+      "passageTitle": "The research described in these texts is presented for practice and is summarized in general terms."
+    },
+    {
+      "id": "SAT-ESS-CTC-I03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Intermediate",
+      "passage": "Text 1: Some teachers worry that texting is damaging young people’s writing, as abbreviations and informal spelling creep into schoolwork.\n\nText 2: In one study, researchers compared students’ text messages with their school essays and found that abbreviations appeared in the essays only rarely. The students, the researchers concluded, generally adjusted their writing to suit their audience.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim presented in Text 1?",
+      "choices": [
+        "By agreeing that texting causes frequent errors in essays",
+        "By pointing out that students appear able to switch between informal and formal styles",
+        "By arguing that essays should allow abbreviations",
+        "By claiming that students no longer send text messages"
+      ],
+      "answer": 1,
+      "explanation": "Text 1 fears informal texting habits enter schoolwork. Text 2’s study found that students adjust their writing for different audiences, which challenges that concern.",
+      "distractors": {
+        "A": "Text 2 found abbreviations only rarely in essays.",
+        "C": "Text 2 makes no recommendation.",
+        "D": "Text 2 studied students’ text messages."
+      },
+      "strategy": "Check whether Text 2’s evidence confirms or contradicts Text 1’s worry.",
+      "evidence": [
+        "abbreviations and informal spelling creep into schoolwork",
+        "adjusted their writing to suit their audience"
+      ],
+      "passageTitle": "The research described in these texts is presented for practice and is summarized in general terms."
+    },
+    {
+      "id": "SAT-ESS-CTC-I04",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Intermediate",
+      "passage": "Text 1: Taxes on sugary drinks reduce consumption. In cities that adopted such taxes, sales of sugary drinks within city limits fell sharply.\n\nText 2: After one city introduced a tax on sugary drinks, purchases within its limits declined, but sales in nearby towns without the tax rose, as some residents simply shopped across the border.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely characterize the evidence offered in Text 1?",
+      "choices": [
+        "As possibly overstating the decline in consumption, because some purchases may have moved elsewhere",
+        "As proving that such taxes eliminate consumption",
+        "As irrelevant to the question of health",
+        "As showing that taxes increase consumption"
+      ],
+      "answer": 0,
+      "explanation": "Text 1 relies on falling sales within city limits. Text 2 shows that some purchases moved to nearby towns, so the city-limit figures may exaggerate the real drop in consumption.",
+      "distractors": {
+        "B": "Text 2 suggests consumption partly shifted, not disappeared.",
+        "C": "Text 2 does not discuss health.",
+        "D": "Neither text says consumption increased overall."
+      },
+      "strategy": "Ask whether the evidence in Text 1 measures exactly what its claim says.",
+      "evidence": [
+        "sales of sugary drinks within city limits fell sharply",
+        "sales in nearby towns without the tax rose"
+      ],
+      "passageTitle": "The research described in these texts is presented for practice and is summarized in general terms."
+    },
+    {
+      "id": "SAT-ESS-CTC-A01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Advanced",
+      "passage": "Text 1: In 2006, the International Astronomical Union reclassified Pluto as a dwarf planet because it has not cleared its orbit of other objects. The decision brought needed precision to the definition of a planet.\n\nText 2: The 2006 definition depends on orbital clearing, a property that is harder to achieve the farther a body is from the Sun; by that standard, even Earth might not qualify if it orbited far enough out. A definition based on a body’s own features, such as whether it is massive enough to pull itself into a round shape, would be more consistent.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to Text 1’s assessment of the 2006 decision?",
+      "choices": [
+        "By agreeing that orbital clearing is the most precise criterion",
+        "By arguing that the definition’s main criterion is less consistent than Text 1 suggests",
+        "By claiming that Pluto has cleared its orbit",
+        "By arguing that the definition of a planet is unimportant"
+      ],
+      "answer": 1,
+      "explanation": "Text 1 praises the 2006 definition’s precision. Text 2 argues that its key criterion depends on distance from the Sun and proposes a more consistent alternative.",
+      "distractors": {
+        "A": "Text 2 criticizes orbital clearing.",
+        "C": "Text 2 does not dispute that fact.",
+        "D": "Text 2 proposes a better definition, so it cares about it."
+      },
+      "strategy": "Identify exactly what Text 1 evaluates (the decision’s precision) and Text 2’s view of that same point.",
+      "evidence": [
+        "brought needed precision to the definition of a planet",
+        "would be more consistent"
+      ]
+    },
+    {
+      "id": "SAT-ESS-CTC-A02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Advanced",
+      "passage": "Text 1: The western Roman Empire fell primarily because of repeated invasions by groups from beyond its borders.\n\nText 2: Invasions delivered the final blows, but by the time they succeeded, the empire had already been weakened by economic crisis, political instability and epidemic disease. The invasions succeeded because of those weaknesses.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely view the explanation in Text 1?",
+      "choices": [
+        "As entirely false",
+        "As more complete than its own explanation",
+        "As focused on economics rather than war",
+        "As identifying a real cause but mistaking it for the primary one, when it depended on earlier problems"
+      ],
+      "answer": 3,
+      "explanation": "Text 2 agrees invasions mattered but argues they succeeded only because of prior weaknesses, so Text 1 confuses the final blow with the main cause.",
+      "distractors": {
+        "A": "Text 2 accepts that invasions delivered the final blows.",
+        "B": "Text 2 adds factors Text 1 omits.",
+        "C": "Text 1 focuses on invasions, which are military."
+      },
+      "strategy": "Separate “a cause” from “the primary cause”; authors often disagree about ranking.",
+      "evidence": [
+        "fell primarily because of repeated invasions",
+        "The invasions succeeded because of those weaknesses"
+      ]
+    },
+    {
+      "id": "SAT-ESS-CTC-A03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-cross-text",
+      "domain": "Craft and Structure",
+      "skill": "Cross-Text Connections",
+      "difficulty": "Advanced",
+      "passage": "Text 1: Students learn more when they study worked examples (fully solved problems) before trying problems on their own.\n\nText 2: For beginners, worked examples are highly effective. But research on more experienced learners suggests that worked examples can become redundant, and such learners may benefit more from solving problems directly.",
+      "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim presented in Text 1?",
+      "choices": [
+        "By rejecting worked examples for all learners",
+        "By claiming that experienced learners need more worked examples",
+        "By agreeing in the case of beginners but suggesting that the claim may not hold for experienced learners",
+        "By arguing that beginners should solve problems before seeing examples"
+      ],
+      "answer": 2,
+      "explanation": "Text 1 makes a general claim. Text 2 limits it: true for beginners, possibly not for experienced learners.",
+      "distractors": {
+        "A": "Text 2 calls them highly effective for beginners.",
+        "B": "Text 2 suggests they may need fewer.",
+        "D": "Text 2 supports examples for beginners."
+      },
+      "strategy": "Notice when the second author narrows the scope of the first author’s claim.",
+      "evidence": [
+        "Students learn more when they study worked examples",
+        "For beginners, worked examples are highly effective"
+      ],
+      "passageTitle": "The research described in these texts is presented for practice and is summarized in general terms."
+    },
+    {
+      "id": "SAT-ESS-TRN-M01",
+      "exam": "SAT",
+      "bank": "modeled",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Intermediate",
+      "passage": "Early telescopes made distant objects look larger, but their glass lenses also produced colored fringes around bright objects. ______ Isaac Newton designed a telescope that used a curved mirror instead of a lens, avoiding the problem.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "Similarly,",
+        "In other words,",
+        "Nevertheless,",
+        "For this reason,"
+      ],
+      "answer": 3,
+      "explanation": "Sentence 1 describes a problem (colored fringes from lenses). Sentence 2 describes a response to that problem (a mirror telescope). The relationship is cause and effect: “For this reason.”",
+      "distractors": {
+        "A": "Newton’s design is not similar to the fringes; it responds to them.",
+        "B": "The second sentence does not restate the first.",
+        "C": "There is no contrast; Newton acted because of the problem."
+      },
+      "strategy": "Name the relationship between the two sentences in your own words before looking at the choices.",
+      "evidence": [
+        "also produced colored fringes around bright objects",
+        "avoiding the problem"
+      ],
+      "steps": [
+        {
+          "title": "Read the sentence before the blank",
+          "text": "Problem: early lens telescopes produced colored fringes.",
+          "highlight": [
+            "also produced colored fringes around bright objects"
+          ]
+        },
+        {
+          "title": "Read the sentence after the blank",
+          "text": "Response: Newton used a mirror instead of a lens, “avoiding the problem.”",
+          "highlight": [
+            "used a curved mirror instead of a lens, avoiding the problem"
+          ]
+        },
+        {
+          "title": "Name the relationship",
+          "text": "Sentence 2 happens because of sentence 1: cause → effect.",
+          "highlight": []
+        },
+        {
+          "title": "Eliminate transitions that signal other relationships",
+          "text": "Similarly = comparison; In other words = restatement; Nevertheless = contrast. None fits a problem followed by its solution.",
+          "highlight": [],
+          "eliminate": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Confirm",
+          "text": "“…colored fringes around bright objects. For this reason, Isaac Newton designed a telescope that used a curved mirror…” Strategy: relationship first, transition second.",
+          "highlight": [],
+          "highlightChoices": [
+            3
+          ]
+        }
+      ],
+      "concept": "cause and effect"
+    },
+    {
+      "id": "SAT-ESS-TRN-M02",
+      "exam": "SAT",
+      "bank": "modeled",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Advanced",
+      "passage": "Critics are right that the museum’s new building is expensive to maintain. ______ its visitor numbers have tripled since it opened, and ticket sales now cover most of its running costs.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "For example,",
+        "Even so,",
+        "As a result,",
+        "Likewise,"
+      ],
+      "answer": 1,
+      "explanation": "The first sentence concedes a criticism (“Critics are right…”). The second gives a counterpoint (visitors tripled, costs mostly covered). Concession followed by a counterargument calls for “Even so.”",
+      "distractors": {
+        "A": "Tripled visitor numbers are not an example of high maintenance costs.",
+        "C": "High costs did not cause visitor numbers to rise.",
+        "D": "The second sentence does not make a similar point; it answers the criticism."
+      },
+      "strategy": "When a sentence begins by admitting a point (critics are right, admittedly, it is true that), expect a concession transition next.",
+      "evidence": [
+        "Critics are right that",
+        "ticket sales now cover most of its running costs"
+      ],
+      "steps": [
+        {
+          "title": "Read the sentence before the blank",
+          "text": "The author admits a weakness: the building is expensive to maintain (“Critics are right”).",
+          "highlight": [
+            "Critics are right that the museum’s new building is expensive to maintain"
+          ]
+        },
+        {
+          "title": "Read the sentence after the blank",
+          "text": "The author presents strong points: visitors tripled and ticket sales cover most costs.",
+          "highlight": [
+            "its visitor numbers have tripled since it opened",
+            "ticket sales now cover most of its running costs"
+          ]
+        },
+        {
+          "title": "Name the relationship",
+          "text": "Concession → counterpoint: “Yes, it is expensive, but despite that it succeeds.”",
+          "highlight": []
+        },
+        {
+          "title": "Eliminate transitions that signal other relationships",
+          "text": "For example = illustration; As a result = cause/effect; Likewise = similarity.",
+          "highlight": [],
+          "eliminate": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm",
+          "text": "“Critics are right… Even so, its visitor numbers have tripled…” Strategy: concession transitions (even so, nonetheless, still) follow an admitted point.",
+          "highlight": [],
+          "highlightChoices": [
+            1
+          ]
+        }
+      ],
+      "concept": "concession"
+    },
+    {
+      "id": "SAT-ESS-TRN-F01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Foundation",
+      "passage": "Bamboo grows quickly, often reaching its full height within a few months. ______ it absorbs carbon dioxide efficiently, which makes it attractive for restoring damaged land.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "However,",
+        "For example,",
+        "In addition,",
+        "Instead,"
+      ],
+      "answer": 2,
+      "explanation": "Both sentences list advantages of bamboo; the second adds another: “In addition.” Relationship: addition.",
+      "distractors": {
+        "A": "The second sentence adds another advantage; there is no contrast.",
+        "B": "Absorbing carbon is not an example of growing quickly.",
+        "D": "Nothing is being replaced."
+      },
+      "strategy": "Decide the relationship between the sentences (addition, contrast, concession, cause, example, comparison, sequence, clarification, conclusion), then choose the transition that signals it.",
+      "evidence": [
+        "absorbs carbon dioxide efficiently"
+      ],
+      "concept": "addition"
+    },
+    {
+      "id": "SAT-ESS-TRN-F02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Foundation",
+      "passage": "Most bats hunt at night using echolocation. ______ the large fruit bats known as flying foxes rely mainly on their eyesight and keen sense of smell.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "In contrast,",
+        "Similarly,",
+        "As a result,",
+        "For instance,"
+      ],
+      "answer": 0,
+      "explanation": "Sentence 2 describes bats that behave differently from most bats: contrast. Relationship: contrast.",
+      "distractors": {
+        "B": "Flying foxes do something different, not similar.",
+        "C": "Other bats’ echolocation does not cause flying foxes’ eyesight.",
+        "D": "Flying foxes are an exception, not an example of echolocation."
+      },
+      "strategy": "Decide the relationship between the sentences (addition, contrast, concession, cause, example, comparison, sequence, clarification, conclusion), then choose the transition that signals it.",
+      "evidence": [
+        "Most bats hunt at night using echolocation",
+        "rely mainly on their eyesight"
+      ],
+      "concept": "contrast"
+    },
+    {
+      "id": "SAT-ESS-TRN-F03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Foundation",
+      "passage": "To prepare a sample for the microscope, the student first placed a thin slice of onion skin on a glass slide. ______ she added a drop of iodine to stain the cells.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "Conversely,",
+        "Next,",
+        "In conclusion,",
+        "Nevertheless,"
+      ],
+      "answer": 1,
+      "explanation": "“First” sets up a sequence of steps; the following step takes “Next.” Relationship: sequence.",
+      "distractors": {
+        "A": "There is no opposite idea.",
+        "C": "The second sentence is a step, not a summary.",
+        "D": "There is no contrast."
+      },
+      "strategy": "Decide the relationship between the sentences (addition, contrast, concession, cause, example, comparison, sequence, clarification, conclusion), then choose the transition that signals it.",
+      "evidence": [
+        "first placed a thin slice"
+      ],
+      "concept": "sequence"
+    },
+    {
+      "id": "SAT-ESS-TRN-I01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Intermediate",
+      "passage": "Many everyday products grew out of space research. ______ memory foam, now common in mattresses, was developed in the 1960s under a NASA program to improve aircraft seat cushioning.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "In contrast,",
+        "Therefore,",
+        "Meanwhile,",
+        "For example,"
+      ],
+      "answer": 3,
+      "explanation": "The first sentence makes a general claim; memory foam is a specific instance: exemplification. Relationship: exemplification.",
+      "distractors": {
+        "A": "Memory foam supports the claim; it does not contrast with it.",
+        "B": "Memory foam is an instance of the claim, not a result of it.",
+        "C": "This signals events at the same time, not an example."
+      },
+      "strategy": "Decide the relationship between the sentences (addition, contrast, concession, cause, example, comparison, sequence, clarification, conclusion), then choose the transition that signals it.",
+      "evidence": [
+        "Many everyday products grew out of space research"
+      ],
+      "concept": "exemplification"
+    },
+    {
+      "id": "SAT-ESS-TRN-I02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Intermediate",
+      "passage": "The new dam upstream reduced the amount of sediment flowing down the river. ______ the delta at the river’s mouth, which had been built up by that sediment for centuries, began to shrink.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "Consequently,",
+        "Similarly,",
+        "Nonetheless,",
+        "For instance,"
+      ],
+      "answer": 0,
+      "explanation": "Less sediment (cause) → a delta built from sediment shrinks (effect). Relationship: cause and effect.",
+      "distractors": {
+        "B": "The delta shrinking is a result, not a parallel example.",
+        "C": "There is no contrast: less sediment would be expected to shrink the delta.",
+        "D": "The shrinking delta is a consequence, not an instance."
+      },
+      "strategy": "Decide the relationship between the sentences (addition, contrast, concession, cause, example, comparison, sequence, clarification, conclusion), then choose the transition that signals it.",
+      "evidence": [
+        "reduced the amount of sediment",
+        "which had been built up by that sediment for centuries"
+      ],
+      "concept": "cause and effect"
+    },
+    {
+      "id": "SAT-ESS-TRN-I03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Intermediate",
+      "passage": "Elephants can recognize the voices of dozens of family members, responding differently to calls from relatives than to calls from strangers. ______ some species of whales appear to identify individual members of their group by their distinct calls.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "In contrast,",
+        "Therefore,",
+        "Similarly,",
+        "In conclusion,"
+      ],
+      "answer": 2,
+      "explanation": "Both sentences describe animals recognizing individuals by their calls: comparison. Relationship: comparison.",
+      "distractors": {
+        "A": "Whales are described doing something similar, not different.",
+        "B": "Elephants’ abilities do not cause whales’ abilities.",
+        "D": "The second sentence adds a parallel case, not a summary."
+      },
+      "strategy": "Decide the relationship between the sentences (addition, contrast, concession, cause, example, comparison, sequence, clarification, conclusion), then choose the transition that signals it.",
+      "evidence": [
+        "recognize the voices of dozens of family members",
+        "identify individual members of their group by their distinct calls"
+      ],
+      "concept": "comparison"
+    },
+    {
+      "id": "SAT-ESS-TRN-I04",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Intermediate",
+      "passage": "The researchers described the difference between the two groups as “statistically significant.” ______ the difference was unlikely to have occurred by chance alone.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "By contrast,",
+        "Moreover,",
+        "In other words,",
+        "For example,"
+      ],
+      "answer": 2,
+      "explanation": "The second sentence restates a technical term in plain language: clarification. Relationship: clarification.",
+      "distractors": {
+        "A": "The second sentence explains the first; it does not contrast with it.",
+        "B": "No new point is added; the term is explained.",
+        "D": "The second sentence defines the term rather than giving an example."
+      },
+      "strategy": "Decide the relationship between the sentences (addition, contrast, concession, cause, example, comparison, sequence, clarification, conclusion), then choose the transition that signals it.",
+      "evidence": [
+        "“statistically significant.”",
+        "unlikely to have occurred by chance alone"
+      ],
+      "concept": "clarification"
+    },
+    {
+      "id": "SAT-ESS-TRN-A01",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Advanced",
+      "passage": "Admittedly, the new subway line cost twice its original estimate. ______ it now carries more than 200,000 passengers a day and has reduced congestion on the city’s busiest roads.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "Nevertheless,",
+        "Similarly,",
+        "For instance,",
+        "Consequently,"
+      ],
+      "answer": 0,
+      "explanation": "“Admittedly” concedes a weakness; the next sentence answers it with strengths: concession → “Nevertheless.” Relationship: concession.",
+      "distractors": {
+        "B": "Ridership is not a similar point to cost overruns.",
+        "C": "High ridership is not an example of cost overruns.",
+        "D": "The cost overrun did not cause the ridership."
+      },
+      "strategy": "Decide the relationship between the sentences (addition, contrast, concession, cause, example, comparison, sequence, clarification, conclusion), then choose the transition that signals it.",
+      "evidence": [
+        "Admittedly",
+        "carries more than 200,000 passengers a day"
+      ],
+      "concept": "concession"
+    },
+    {
+      "id": "SAT-ESS-TRN-A02",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Advanced",
+      "passage": "According to some ecologists, wolves reintroduced to a national park reduced the number of elk grazing near rivers. With less grazing, willows and aspens along the riverbanks grew taller, and beavers, which depend on those trees, returned. ______ the return of a single predator may have set off changes throughout the ecosystem.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "For example,",
+        "In contrast,",
+        "Meanwhile,",
+        "In short,"
+      ],
+      "answer": 3,
+      "explanation": "The last sentence sums up the chain of effects already described: conclusion. Relationship: conclusion.",
+      "distractors": {
+        "A": "The final sentence summarizes the chain; it is not an example.",
+        "B": "Nothing in the final sentence contrasts with the earlier ones.",
+        "C": "The final sentence is not a simultaneous event."
+      },
+      "strategy": "Decide the relationship between the sentences (addition, contrast, concession, cause, example, comparison, sequence, clarification, conclusion), then choose the transition that signals it.",
+      "evidence": [
+        "wolves reintroduced to a national park",
+        "beavers, which depend on those trees, returned"
+      ],
+      "concept": "conclusion"
+    },
+    {
+      "id": "SAT-ESS-TRN-A03",
+      "exam": "SAT",
+      "bank": "essentials",
+      "module": "sat-transitions",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Advanced",
+      "passage": "Many people assume that deserts are defined by heat. ______ a desert is defined by how little precipitation it receives, which is why the cold, icy interior of Antarctica is classified as one.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "For example,",
+        "In fact,",
+        "Similarly,",
+        "As a result,"
+      ],
+      "answer": 1,
+      "explanation": "The second sentence corrects a common assumption with the actual definition: “In fact.” Relationship: clarification (correction).",
+      "distractors": {
+        "A": "The second sentence corrects the assumption rather than illustrating it.",
+        "C": "The second sentence disagrees with the assumption.",
+        "D": "The definition is not a result of what people assume."
+      },
+      "strategy": "Decide the relationship between the sentences (addition, contrast, concession, cause, example, comparison, sequence, clarification, conclusion), then choose the transition that signals it.",
+      "evidence": [
+        "Many people assume that deserts are defined by heat"
+      ],
+      "concept": "clarification (correction)"
+    }
+  ]
+}

@@ -1,0 +1,1201 @@
+{
+  "meta": {
+    "exam": "SAT",
+    "week": 2,
+    "skill": "Command of Evidence: Textual",
+    "note": "Original SAT-style practice items written for New Vision Schools. Literary works quoted are original practice texts, not published works. Research scenarios are hypothetical. Not official College Board material."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "SAT-W2-D01",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "diagnostic",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "After protected bicycle lanes were added to Harbor Street, the number of cyclists counted there doubled within a year. A city planner argues that the lanes did more than attract cyclists who were already riding on other routes: they persuaded some residents who used to drive along Harbor Street to start cycling instead.",
+      "stem": "Which finding, if true, would most directly support the planner’s argument?",
+      "choices": [
+        "Cyclist counts on streets parallel to Harbor Street fell after the lanes opened.",
+        "Most residents surveyed said the new lanes made Harbor Street more attractive.",
+        "The cost of building the lanes was lower than the city had predicted.",
+        "Car traffic on Harbor Street decreased, and many of the new cyclists there reported that they had previously made the same trips by car."
+      ],
+      "answer": 3,
+      "explanation": "The planner’s specific claim is that former drivers switched to cycling. Choice D supplies evidence for both halves of that claim: fewer cars on Harbor Street, and new cyclists who say they used to make the same trips by car.",
+      "distractors": {
+        "A": "Falling counts on parallel streets suggest cyclists moved over from other routes — the explanation the planner is arguing against.",
+        "B": "Residents finding the street attractive says nothing about whether drivers became cyclists.",
+        "C": "Construction cost is unrelated to who uses the lanes."
+      },
+      "strategy": "Underline the exact claim, including any “rather than” contrast. The best evidence supports the claim and rules out the alternative.",
+      "evidence": [
+        "persuaded some residents who used to drive along Harbor Street to start cycling instead"
+      ]
+    },
+    {
+      "id": "SAT-W2-M01",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "modeled",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passageTitle": "Original practice text",
+      "passage": "In the story “The Clockmaker’s Apprentice,” Sami’s grandfather is portrayed as patient with honest mistakes but unwilling to tolerate carelessness.",
+      "stem": "Which quotation from “The Clockmaker’s Apprentice” most effectively illustrates the claim?",
+      "choices": [
+        "“The workshop smelled of oil and old wood, and every drawer was labeled in his small, careful handwriting.”",
+        "“Grandfather rarely spoke while he worked, and Sami learned to read his moods from the speed of his hands.”",
+        "“When Sami bent a gear, Grandfather simply handed him another; but when Sami left the case open and dust settled on the movement, he made him clean every part twice.”",
+        "“Sami was certain that his grandfather could repair any clock in the city, no matter how old.”"
+      ],
+      "answer": 2,
+      "explanation": "The claim has two parts: patience with honest mistakes and intolerance of carelessness. Choice C shows both — a bent gear is calmly replaced, but leaving the case open (carelessness) earns a strict consequence.",
+      "distractors": {
+        "A": "The labeled drawers show that the grandfather is orderly, but the quotation says nothing about how he reacts to Sami’s mistakes.",
+        "B": "This describes his silence and Sami’s attention to his moods; it does not contrast mistakes with carelessness.",
+        "D": "This shows Sami’s admiration for his grandfather’s skill, not his attitude toward errors."
+      },
+      "strategy": "When a claim has two parts joined by “but” or “and,” the correct quotation must illustrate both parts.",
+      "evidence": [
+        "patient with honest mistakes",
+        "unwilling to tolerate carelessness"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "This is a literary Command of Evidence question. The text gives you a claim about a character; your job is to find the quotation that shows that claim in action.",
+          "highlight": []
+        },
+        {
+          "title": "Break the claim into parts",
+          "text": "The claim has two parts: (1) patient with honest mistakes and (2) unwilling to tolerate carelessness. A quotation that proves only one part is not the best evidence.",
+          "highlight": [
+            "patient with honest mistakes",
+            "unwilling to tolerate carelessness"
+          ]
+        },
+        {
+          "title": "Predict what the evidence must show",
+          "text": "Look for a moment where the grandfather reacts to two different kinds of error — gently to one and strictly to the other.",
+          "highlight": [
+            "patient with honest mistakes",
+            "unwilling to tolerate carelessness"
+          ]
+        },
+        {
+          "title": "Test each quotation against both parts",
+          "text": "A describes the workshop. B describes his silence. D describes Sami’s admiration. None shows a reaction to mistakes, so each fails part 1 and part 2.",
+          "highlight": [],
+          "eliminate": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "C pairs a calm reaction (handing over another gear) with a strict one (cleaning every part twice). Strategy: check every quotation against every part of the claim.",
+          "highlight": [],
+          "highlightChoices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W2-M02",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "modeled",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passage": "A biology student noticed that young sunflowers in the school garden faced east each morning and turned west as the day went on. She hypothesized that this movement is driven by an internal daily rhythm, not simply by a direct response to the light around the plants. To test her idea, she moved several young sunflowers indoors under a lamp that stayed in one fixed position, switched on for the same twelve hours each day.",
+      "stem": "Which finding, if true, would most directly support the student’s hypothesis?",
+      "choices": [
+        "Under the fixed lamp, the plants continued to bend east and then west in a daily cycle for several days.",
+        "Under the fixed lamp, the plants grew taller than the sunflowers left in the school garden.",
+        "Under the fixed lamp, the plants leaned steadily toward the lamp and did not change direction.",
+        "The sunflowers in the school garden bloomed earlier in the summer than the indoor sunflowers did."
+      ],
+      "answer": 0,
+      "explanation": "Under a lamp that never moves, a plant responding only to light should simply lean toward the lamp. If the plants still swing east and west on a daily schedule, the movement must come from something inside the plant — the internal rhythm the student proposed.",
+      "distractors": {
+        "B": "Height is a different variable; it tells us nothing about why the plants turn.",
+        "C": "Leaning steadily toward a fixed light is what a direct response to light predicts, so this would weaken the hypothesis.",
+        "D": "Blooming time is unrelated to the daily turning movement being tested."
+      },
+      "strategy": "Ask what each explanation predicts in the test conditions. The supporting finding is the one only the hypothesis can explain.",
+      "evidence": [
+        "driven by an internal daily rhythm, not simply by a direct response to the light around the plants",
+        "a lamp that stayed in one fixed position"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "“Which finding, if true…” asks you to imagine each result and judge which one would give the strongest support. You are not asked whether the findings actually happened.",
+          "highlight": []
+        },
+        {
+          "title": "Locate the exact hypothesis — and its rival",
+          "text": "The student is choosing between two explanations: an internal rhythm versus a simple response to light. Good evidence must favor the first over the second.",
+          "highlight": [
+            "driven by an internal daily rhythm, not simply by a direct response to the light around the plants"
+          ]
+        },
+        {
+          "title": "Use the experimental set-up to predict",
+          "text": "The lamp never moves. If plants only follow light, they should lean toward the lamp and stay there. If they have an internal rhythm, they should keep swinging east and west anyway.",
+          "highlight": [
+            "a lamp that stayed in one fixed position"
+          ]
+        },
+        {
+          "title": "Eliminate irrelevant and opposite findings",
+          "text": "B (height) and D (bloom time) measure the wrong variables. C describes exactly what the light-response explanation predicts, so it would weaken the hypothesis.",
+          "highlight": [],
+          "eliminate": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "A matches the internal-rhythm prediction and cannot be explained by light alone. Strategy: predict the result for each competing explanation, then choose the finding that only the hypothesis predicts.",
+          "highlight": [],
+          "highlightChoices": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SAT-W2-G01",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "guided",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passageTitle": "Original practice text",
+      "passage": "In the poem “Night Shift,” the speaker describes the city at night as calm and almost gentle.",
+      "stem": "Which quotation from “Night Shift” most effectively illustrates the claim?",
+      "choices": [
+        "“The morning trains will shake the bridges awake.”",
+        "“At midnight the streets lie down like tired dogs, / and the traffic lights blink slowly, half asleep.”",
+        "“I count the hours until my shift is done.”",
+        "“By noon the market shouts in every language.”"
+      ],
+      "answer": 1,
+      "explanation": "The claim concerns the city at night. Choice B is set “at midnight” and uses gentle, sleepy images — streets lying down like tired dogs and lights “half asleep.”",
+      "distractors": {
+        "A": "This describes the morning, and “shake the bridges” suggests energy rather than calm.",
+        "C": "This expresses the speaker’s own impatience, not a description of the city.",
+        "D": "This describes the city at noon, and “shouts” suggests noise."
+      },
+      "strategy": "Check the setting of each quotation: a claim about night requires a quotation about night.",
+      "evidence": [
+        "the city at night as calm and almost gentle"
+      ]
+    },
+    {
+      "id": "SAT-W2-G02",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "guided",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passage": "A school librarian claims that the library’s new extended evening hours are used mainly by students who do not have a quiet place to study at home.",
+      "stem": "Which finding, if true, would most directly support the librarian’s claim?",
+      "choices": [
+        "The number of books borrowed increased after the evening hours were introduced.",
+        "Students who visit in the evening tend to stay longer than students who visit at lunchtime.",
+        "Most teachers support keeping the library open in the evening.",
+        "In a survey of evening visitors, most said they came because their homes were too crowded or noisy for studying."
+      ],
+      "answer": 3,
+      "explanation": "The claim is about who uses the evening hours and why. Choice D directly reports that most evening visitors come because they lack a quiet study space at home.",
+      "distractors": {
+        "A": "More borrowing shows the library is busier, not who the evening visitors are.",
+        "B": "Length of stay does not reveal why students come.",
+        "C": "Teachers’ opinions do not describe the students who use the hours."
+      },
+      "strategy": "Identify the precise subject of the claim (here: the evening users’ reasons) and reject evidence about anything else.",
+      "evidence": [
+        "used mainly by students who do not have a quiet place to study at home"
+      ]
+    },
+    {
+      "id": "SAT-W2-G03",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "guided",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "A member of the school nutrition club claims that students have bought fewer sugary drinks since the cafeteria began placing water bottles at the front of the drinks fridge and sugary drinks at the back.",
+      "stem": "Which finding, if true, would most directly weaken the claim?",
+      "choices": [
+        "Sales of sugary drinks in the cafeteria were the same in the months before and after the change.",
+        "Many students said they had noticed the new arrangement of the fridge.",
+        "Sales of water bottles increased slightly after the change.",
+        "Several other schools in the city have also rearranged their cafeteria fridges."
+      ],
+      "answer": 0,
+      "explanation": "The claim is that sugary-drink purchases fell. If sales were unchanged before and after the rearrangement, the claimed decrease did not happen — the most direct weakening possible.",
+      "distractors": {
+        "B": "Noticing the arrangement does not show whether purchases changed.",
+        "C": "More water sales would be consistent with the claim, not against it.",
+        "D": "What other schools did is irrelevant to sales at this cafeteria."
+      },
+      "strategy": "For “weaken” questions, look for evidence that the claimed result did not happen or has a different cause.",
+      "evidence": [
+        "students have bought fewer sugary drinks"
+      ]
+    },
+    {
+      "id": "SAT-W2-G04",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "guided",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passageTitle": "Original practice text",
+      "passage": "In the novel excerpt “The Debate Season,” the narrator, Hessa, is shown to be more confident in her own judgment than she was at the start of the school year.",
+      "stem": "Which quotation from “The Debate Season” most effectively illustrates the claim?",
+      "choices": [
+        "“Hessa still remembered the first week of school, when she had asked her sister to choose even her pencils.”",
+        "“The new teacher wrote the debate topics on the board in large, slanted letters.”",
+        "“This time, when the group disagreed with her plan, Hessa listened carefully and then explained, without apologizing, why she would keep it.”",
+        "“Her friends often said that Hessa was the kindest person in their class.”"
+      ],
+      "answer": 2,
+      "explanation": "The claim is about Hessa’s present confidence compared with earlier. Choice C shows her standing by her own plan “without apologizing,” and “This time” signals the contrast with the past.",
+      "distractors": {
+        "A": "This shows only her earlier lack of confidence; it is insufficient because it gives no evidence of how she has changed.",
+        "B": "This describes the teacher and classroom, not Hessa.",
+        "D": "Kindness is a different trait from confidence in her own judgment."
+      },
+      "strategy": "Claims about change need evidence of the “after” state. A quotation showing only the “before” state is incomplete.",
+      "evidence": [
+        "more confident in her own judgment than she was at the start of the school year"
+      ]
+    },
+    {
+      "id": "SAT-W2-G05",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "guided",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passage": "A student hypothesizes that seedlings grown beside a constantly running fan will develop thicker stems than seedlings grown in still air. She suggests that the repeated bending caused by the moving air, rather than any other effect of the fan, triggers the stems to strengthen.",
+      "stem": "Which finding, if true, would most directly support the student’s hypothesis?",
+      "choices": [
+        "Seedlings beside the fan grew taller than seedlings in still air.",
+        "Seedlings beside the fan developed thicker stems, and seedlings in still air that were gently bent by hand each day also developed thicker stems.",
+        "Seedlings in still air produced more leaves than seedlings beside the fan.",
+        "Seedlings beside the fan needed watering more often because the moving air dried the soil."
+      ],
+      "answer": 1,
+      "explanation": "The hypothesis has two parts: fan-grown seedlings get thicker stems, and bending is the cause. Choice B supports both — thicker stems near the fan, and thicker stems even in still air when the plants are bent by hand, which isolates bending as the cause.",
+      "distractors": {
+        "A": "Height is not stem thickness, so this does not address the hypothesis.",
+        "C": "Leaf number is irrelevant to stem thickness.",
+        "D": "This points to a different effect of the fan (drier soil), which, if anything, suggests an alternative explanation rather than supporting the bending explanation."
+      },
+      "strategy": "When a hypothesis names a cause (“rather than any other effect”), the strongest evidence isolates that cause.",
+      "evidence": [
+        "will develop thicker stems than seedlings grown in still air",
+        "the repeated bending caused by the moving air, rather than any other effect of the fan"
+      ]
+    },
+    {
+      "id": "SAT-W2-F01",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passageTitle": "Original practice text",
+      "passage": "In the poem “Grandmother’s Kitchen,” the speaker associates the kitchen with warmth and comfort.",
+      "stem": "Which quotation from “Grandmother’s Kitchen” most effectively illustrates the claim?",
+      "choices": [
+        "“The clock above the door had stopped at seven, years ago.”",
+        "“Outside, the wind rattled the gate all winter long.”",
+        "“Her kitchen held the heat of bread and the slow sound of tea, / and I would sit there till the cold forgot me.”",
+        "“I have not visited that house since I moved away.”"
+      ],
+      "answer": 2,
+      "explanation": "Choice C fills the kitchen with warm, comforting images — “the heat of bread,” “the slow sound of tea” — and shows the speaker resting there until “the cold forgot me.”",
+      "distractors": {
+        "A": "A stopped clock is a detail of the room but expresses neither warmth nor comfort.",
+        "B": "This describes the cold outside, not the kitchen.",
+        "D": "This states a fact about the speaker’s life, not a feeling about the kitchen."
+      },
+      "strategy": "Match the key words of the claim (warmth, comfort) to the images in each quotation.",
+      "evidence": [
+        "associates the kitchen with warmth and comfort"
+      ]
+    },
+    {
+      "id": "SAT-W2-F02",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passage": "A student claims that the school’s new recycling bins, which have picture labels showing exactly what belongs in each bin, have reduced the amount of paper thrown into general waste bins.",
+      "stem": "Which finding, if true, would most directly support the student’s claim?",
+      "choices": [
+        "The weight of paper found in general waste bins fell after the picture labels were added.",
+        "Students said the new bins were more colorful than the old ones.",
+        "The school bought the new bins from a local company.",
+        "The amount of plastic collected for recycling stayed the same."
+      ],
+      "answer": 0,
+      "explanation": "The claim is that less paper ends up in general waste. Choice A measures exactly that and shows a decrease after the labels were added.",
+      "distractors": {
+        "B": "Colorfulness says nothing about where paper ends up.",
+        "C": "The supplier is irrelevant to student behavior.",
+        "D": "Plastic is a different material; the claim concerns paper."
+      },
+      "strategy": "The best evidence measures the exact thing the claim says has changed.",
+      "evidence": [
+        "reduced the amount of paper thrown into general waste bins"
+      ]
+    },
+    {
+      "id": "SAT-W2-F03",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passageTitle": "Original practice text",
+      "passage": "In the story “Market Day,” the fruit seller Faisal is portrayed as generous.",
+      "stem": "Which quotation from “Market Day” most effectively illustrates the claim?",
+      "choices": [
+        "“Faisal arrived at the market before sunrise to set up his stall.”",
+        "“Faisal could add up a customer’s total faster than any calculator.”",
+        "“Faisal’s stall was known for selling the sweetest dates in town.”",
+        "“When the old man could not pay, Faisal filled his bag anyway and waved away the coins he offered the next week.”"
+      ],
+      "answer": 3,
+      "explanation": "Generosity means giving freely. Choice D shows Faisal giving food to a man who cannot pay and then refusing payment later.",
+      "distractors": {
+        "A": "Arriving early shows that Faisal is hardworking, not generous.",
+        "B": "Quick arithmetic shows skill, not generosity.",
+        "C": "This describes the quality of his products, not his character."
+      },
+      "strategy": "Look for an action that demonstrates the trait, not just a positive detail about the character.",
+      "evidence": [
+        "portrayed as generous"
+      ]
+    },
+    {
+      "id": "SAT-W2-F04",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passage": "The coach of a school volleyball team believes that players who complete a stretching routine before practice are less likely to be injured during the season.",
+      "stem": "Which finding, if true, would most directly support the coach’s belief?",
+      "choices": [
+        "Players who stretched before practice also reported enjoying practice more.",
+        "Over the season, players who stretched before practice had fewer injuries than players who did not.",
+        "Most injuries on the team happened during matches rather than during practice.",
+        "The coach has used the same stretching routine for many years."
+      ],
+      "answer": 1,
+      "explanation": "The belief links stretching to fewer injuries. Choice B compares injury rates for players who did and did not stretch and finds fewer injuries among those who stretched.",
+      "distractors": {
+        "A": "Enjoyment is not injury risk.",
+        "C": "Where injuries happen does not show whether stretching reduces them.",
+        "D": "How long the coach has used the routine does not show that it works."
+      },
+      "strategy": "To support “X leads to Y,” look for a comparison between people with and without X.",
+      "evidence": [
+        "less likely to be injured during the season"
+      ]
+    },
+    {
+      "id": "SAT-W2-F05",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passage": "The owner of a small bookshop claims that the large new sign she placed outside the shop has attracted more customers.",
+      "stem": "Which finding, if true, would most directly weaken the owner’s claim?",
+      "choices": [
+        "The number of customers per day was the same in the month before and the month after the sign was installed.",
+        "Several customers said they liked the colors of the new sign.",
+        "The sign cost more than the owner had expected.",
+        "A nearby café also installed a new sign."
+      ],
+      "answer": 0,
+      "explanation": "If daily customer numbers did not change after the sign went up, there is no evidence that the sign attracted more customers. Choice A directly contradicts the claimed effect.",
+      "distractors": {
+        "B": "Liking the colors does not show whether more customers came.",
+        "C": "Cost is irrelevant to the sign’s effect on customers.",
+        "D": "Another business’s sign tells us nothing about this shop’s customer numbers."
+      },
+      "strategy": "To weaken a claim that something increased, look for evidence that it did not increase.",
+      "evidence": [
+        "has attracted more customers"
+      ]
+    },
+    {
+      "id": "SAT-W2-F06",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passageTitle": "Original practice text",
+      "passage": "In the story “The Recital,” Lina feels nervous just before she performs.",
+      "stem": "Which quotation from “The Recital” most effectively illustrates the claim?",
+      "choices": [
+        "“Lina had practiced the piece every evening for a month.”",
+        "“The hall was larger than any room Lina had played in before.”",
+        "“Backstage, Lina’s hands would not stop trembling, and she read the first line of music again and again.”",
+        "“After the last note, the audience stood and applauded.”"
+      ],
+      "answer": 2,
+      "explanation": "Choice C is set “backstage” just before the performance and shows physical signs of nervousness: trembling hands and anxious rereading.",
+      "distractors": {
+        "A": "This describes her preparation in the past, not her feelings before performing.",
+        "B": "A large hall might make someone nervous, but the quotation shows no feeling — it describes only the setting.",
+        "D": "This happens after the performance, not before it."
+      },
+      "strategy": "Reject quotations that only make the claim possible; choose the one that shows it.",
+      "evidence": [
+        "feels nervous just before she performs"
+      ]
+    },
+    {
+      "id": "SAT-W2-F07",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passage": "A student hypothesizes that tomato plants grow taller when they receive more hours of light each day.",
+      "stem": "Which finding, if true, would most directly support the student’s hypothesis?",
+      "choices": [
+        "Tomato plants grown outdoors produced more fruit than tomato plants grown indoors.",
+        "Different varieties of tomato plants grew to different heights.",
+        "Tomato plants watered every day grew taller than tomato plants watered once a week.",
+        "Tomato plants of the same variety given 16 hours of light per day grew taller than those given 10 hours of light per day."
+      ],
+      "answer": 3,
+      "explanation": "Choice D changes only the hours of light, keeps the variety the same, and measures height — exactly the relationship the hypothesis predicts.",
+      "distractors": {
+        "A": "This measures fruit, not height, and outdoor and indoor plants differ in many ways besides light.",
+        "B": "Variety, not light, is the variable here.",
+        "C": "This tests water, not light."
+      },
+      "strategy": "Good evidence varies the factor named in the hypothesis and measures the outcome it names.",
+      "evidence": [
+        "grow taller when they receive more hours of light each day"
+      ]
+    },
+    {
+      "id": "SAT-W2-F08",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passage": "A town council member argues that the new weekend farmers’ market has benefited businesses on the surrounding streets.",
+      "stem": "Which finding, if true, would most directly support the council member’s argument?",
+      "choices": [
+        "The farmers’ market has more than forty stalls.",
+        "Cafés and shops near the market reported higher weekend sales after the market opened than before.",
+        "Many visitors to the market travel from other towns.",
+        "The council approved the market after a long debate."
+      ],
+      "answer": 1,
+      "explanation": "The argument is about benefits to nearby businesses. Choice B shows those businesses earning more on weekends after the market opened.",
+      "distractors": {
+        "A": "The size of the market does not show any effect on nearby businesses.",
+        "C": "Visitors from other towns might spend money nearby, but this finding does not show that they did — it is insufficient on its own.",
+        "D": "How the market was approved is irrelevant to its effects."
+      },
+      "strategy": "Prefer evidence that shows the result directly over evidence that only makes the result seem likely.",
+      "evidence": [
+        "has benefited businesses on the surrounding streets"
+      ]
+    },
+    {
+      "id": "SAT-W2-F09",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passageTitle": "Original practice text",
+      "passage": "In the story “Moving Day,” the narrator feels sad about leaving her childhood home.",
+      "stem": "Which quotation from “Moving Day” most effectively illustrates the claim?",
+      "choices": [
+        "“The moving truck arrived exactly at nine o’clock.”",
+        "“My brother was excited to have a bigger room in the new house.”",
+        "“We packed the books first because they were the heaviest.”",
+        "“I walked through each empty room one last time, touching the doorframes as if they could remember me.”"
+      ],
+      "answer": 3,
+      "explanation": "Choice D shows the narrator lingering in each room and touching the doorframes “as if they could remember me” — an action that expresses sadness about leaving.",
+      "distractors": {
+        "A": "This is a neutral detail about timing.",
+        "B": "This describes the brother’s feelings, and they are happy ones.",
+        "C": "This explains a practical packing decision."
+      },
+      "strategy": "Make sure the quotation is about the right character — distractors often describe someone else’s feelings.",
+      "evidence": [
+        "feels sad about leaving her childhood home"
+      ]
+    },
+    {
+      "id": "SAT-W2-F10",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Foundation",
+      "passage": "A student claims that playing calm instrumental music in the classroom during independent work helps her classmates concentrate.",
+      "stem": "Which finding, if true, would most directly support the student’s claim?",
+      "choices": [
+        "On days with calm music, students completed more problems correctly than on days without music, with all other conditions kept the same.",
+        "Most students said they enjoyed listening to the music.",
+        "The teacher chose music without lyrics.",
+        "Students talked less during lunch on days when music was played in class."
+      ],
+      "answer": 0,
+      "explanation": "Choice A compares performance with and without music while keeping other conditions the same, and finds better work with music — direct evidence of improved concentration.",
+      "distractors": {
+        "B": "Enjoying music is not the same as concentrating better.",
+        "C": "The type of music chosen does not show any effect.",
+        "D": "Lunchtime behavior is not independent work in class."
+      },
+      "strategy": "“All other conditions kept the same” is a signal of strong evidence: it rules out other explanations.",
+      "evidence": [
+        "helps her classmates concentrate"
+      ]
+    },
+    {
+      "id": "SAT-W2-I01",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passageTitle": "Original practice text",
+      "passage": "In the story “Two Bridges,” the narrator describes his older brother, Adel, as confident in public but uncertain in private.",
+      "stem": "Which quotation from “Two Bridges” most effectively illustrates the claim?",
+      "choices": [
+        "“In front of the whole school, Adel gave his speech without looking once at his notes.”",
+        "“Adel accepted the award with an easy smile, but that night I heard him rehearsing his thank-you over and over, asking the empty room whether he had sounded foolish.”",
+        "“Adel had always been taller than the other boys his age.”",
+        "“Our parents told everyone that Adel would become a lawyer.”"
+      ],
+      "answer": 1,
+      "explanation": "Choice B contrasts Adel’s public ease (“an easy smile”) with his private doubt (rehearsing alone and asking whether he “sounded foolish”), illustrating both parts of the claim.",
+      "distractors": {
+        "A": "This shows only public confidence; it says nothing about private uncertainty.",
+        "C": "Height is a physical detail, not confidence or uncertainty.",
+        "D": "This describes the parents’ expectations, not Adel’s behavior."
+      },
+      "strategy": "“But” in a claim usually means the evidence needs a contrast too.",
+      "evidence": [
+        "confident in public but uncertain in private"
+      ]
+    },
+    {
+      "id": "SAT-W2-I02",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "An ecology student observing a population of desert lizards hypothesizes that the lizards adjust the time of day at which they hunt according to temperature, starting to hunt earlier in the morning on days that will be hotter.",
+      "stem": "Which finding, if true, would most directly support the student’s hypothesis?",
+      "choices": [
+        "The lizards caught more insects in spring than in autumn.",
+        "The lizards rested in the shade during the hottest part of every day.",
+        "On cooler days, the lizards were seen more often near rocks than near plants.",
+        "On days when afternoon temperatures were highest, the lizards began hunting earlier in the morning than they did on milder days."
+      ],
+      "answer": 3,
+      "explanation": "The hypothesis links hotter days to an earlier start of hunting. Choice D reports exactly that pattern.",
+      "distractors": {
+        "A": "Seasonal catch size does not show a change in hunting time.",
+        "B": "Resting in the shade every day is consistent with avoiding heat, but it does not show that hunting starts earlier on hotter days — the evidence is insufficient.",
+        "C": "Location on cooler days is not the timing of hunting."
+      },
+      "strategy": "Watch for evidence that is consistent with a hypothesis but does not test its specific prediction.",
+      "evidence": [
+        "starting to hunt earlier in the morning on days that will be hotter"
+      ]
+    },
+    {
+      "id": "SAT-W2-I03",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "A newspaper columnist claims that free online news websites are the main reason fewer printed newspapers are sold in her city than a decade ago.",
+      "stem": "Which finding, if true, would most directly weaken the columnist’s claim?",
+      "choices": [
+        "Sales of printed newspapers in the city began falling several years before free online news websites became widely used there.",
+        "Many residents of the city read both printed newspapers and free online news.",
+        "Visits to free online news websites in the city have increased every year for a decade.",
+        "Printed newspaper sales have also fallen in several other cities."
+      ],
+      "answer": 0,
+      "explanation": "A cause cannot come after its effect. If printed sales were already falling before online news became popular, something else must have started the decline, so online news cannot be the main reason.",
+      "distractors": {
+        "B": "Reading both is compatible with the claim and does not show that online news is unimportant.",
+        "C": "Rising online use is consistent with the claim; it strengthens rather than weakens it.",
+        "D": "Declines elsewhere could have the same cause, so this does not weaken the claim."
+      },
+      "strategy": "A strong way to weaken a causal claim is to show that the effect began before the supposed cause.",
+      "evidence": [
+        "the main reason fewer printed newspapers are sold"
+      ]
+    },
+    {
+      "id": "SAT-W2-I04",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passageTitle": "Original practice text",
+      "passage": "In the poem “Harbor Light,” the speaker suggests that her home city has changed so much that she hardly recognizes it.",
+      "stem": "Which quotation from “Harbor Light” most effectively illustrates the claim?",
+      "choices": [
+        "“I still remember the taste of salt on the evening wind.”",
+        "“The gulls follow the fishing boats as they always have.”",
+        "“Where my school once stood, glass towers I cannot name / return my reflection like a stranger’s face.”",
+        "“My mother walked these same streets before me.”"
+      ],
+      "answer": 2,
+      "explanation": "Choice C shows a familiar place replaced by unfamiliar towers that the speaker “cannot name,” and the image of her reflection as “a stranger’s face” expresses her failure to recognize the city.",
+      "distractors": {
+        "A": "This is a memory of the past, not evidence of change.",
+        "B": "“As they always have” emphasizes continuity — the opposite of the claim.",
+        "D": "This connects the speaker to her mother, not to a change in the city."
+      },
+      "strategy": "Watch for quotations that point in the opposite direction from the claim — words like “always” can signal this.",
+      "evidence": [
+        "has changed so much that she hardly recognizes it"
+      ]
+    },
+    {
+      "id": "SAT-W2-I05",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "An English teacher predicts that students who explain new vocabulary words to a classmate will remember those words longer than students who only read the definitions.",
+      "stem": "Which finding, if true, would most directly support the teacher’s prediction?",
+      "choices": [
+        "Students who explained the words to a classmate finished the lesson more quickly.",
+        "Students who only read the definitions said the activity was less tiring.",
+        "One month later, students who had explained the words recalled more of them than students who had only read the definitions.",
+        "Immediately after the lesson, both groups scored about the same on a vocabulary quiz."
+      ],
+      "answer": 2,
+      "explanation": "The prediction is about remembering words longer. Choice C tests memory a month later and finds an advantage for students who explained the words.",
+      "distractors": {
+        "A": "Speed is not long-term memory.",
+        "B": "Tiredness is not memory.",
+        "D": "An immediate quiz with equal scores says nothing about long-term retention; on its own it does not support the prediction."
+      },
+      "strategy": "Notice time words in a claim (“longer,” “over time”). The evidence must measure the right time frame.",
+      "evidence": [
+        "will remember those words longer"
+      ]
+    },
+    {
+      "id": "SAT-W2-I06",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "A student observes that moss on the trees around her school grows mostly on their north sides. She hypothesizes that this happens because the north sides receive the least direct sunlight and therefore stay damp longer.",
+      "stem": "Which finding, if true, would most directly weaken the student’s hypothesis?",
+      "choices": [
+        "On a row of trees whose south sides are permanently shaded by a tall wall, moss still grows mainly on the north sides.",
+        "Moss generally grows best in damp conditions.",
+        "The moss on the north sides of the trees becomes thicker after rainy months.",
+        "All of the trees around the school belong to the same species."
+      ],
+      "answer": 0,
+      "explanation": "If shade causes moss growth, trees with permanently shaded south sides should have moss there too. Finding moss mainly on the north sides even then suggests that something other than shade explains the pattern.",
+      "distractors": {
+        "B": "Moss preferring damp conditions is consistent with the hypothesis.",
+        "C": "Thicker moss after rain is also consistent with a moisture-based explanation.",
+        "D": "Tree species does not test whether sunlight explains the pattern."
+      },
+      "strategy": "Find a case where the proposed cause is present but the predicted effect is missing — that weakens a hypothesis most directly.",
+      "evidence": [
+        "the north sides receive the least direct sunlight and therefore stay damp longer"
+      ]
+    },
+    {
+      "id": "SAT-W2-I07",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "In an essay written for this practice set, a student argues that city parks provide benefits that go beyond recreation.",
+      "stem": "Which quotation from the essay most effectively supports the student’s argument?",
+      "choices": [
+        "“The largest park in our city covers almost forty hectares.”",
+        "“Beyond offering a place to play, the park’s trees shade nearby streets, and its open lawns absorb rainwater that would otherwise flood the roads.”",
+        "“Many families visit the park on Friday afternoons to play football.”",
+        "“The park was designed by a team of architects in the 1990s.”"
+      ],
+      "answer": 1,
+      "explanation": "The argument is about benefits other than recreation. Choice B names two: shade for nearby streets and flood prevention through absorbing rainwater.",
+      "distractors": {
+        "A": "Size is a fact about the park, not a benefit.",
+        "C": "Playing football is recreation — exactly what the argument says parks go beyond.",
+        "D": "Who designed the park is not a benefit."
+      },
+      "strategy": "If the claim says “beyond X,” evidence about X itself does not support it.",
+      "evidence": [
+        "provide benefits that go beyond recreation"
+      ]
+    },
+    {
+      "id": "SAT-W2-I08",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passageTitle": "Original practice text",
+      "passage": "In the story “The Results,” Mariam hides her disappointment from her friends after she is not chosen for the science team.",
+      "stem": "Which quotation from “The Results” most effectively illustrates the claim?",
+      "choices": [
+        "“Mariam had hoped for weeks to be chosen for the science team.”",
+        "“When the list was posted, Mariam’s name was not on it.”",
+        "“Mariam told her mother everything as soon as she got home.”",
+        "“‘It’s fine—I’ll have more time for art,’ Mariam told her friends brightly, folding the letter into a tiny square in her pocket.”"
+      ],
+      "answer": 3,
+      "explanation": "Choice D shows Mariam speaking “brightly” to her friends while hiding the letter in her pocket — outward cheerfulness that conceals disappointment.",
+      "distractors": {
+        "A": "This shows her hope beforehand, not her hiding of disappointment.",
+        "B": "This states the event but not her response to it.",
+        "C": "Telling her mother everything is open sharing, and the claim concerns her friends."
+      },
+      "strategy": "Claims about hiding a feeling need evidence of both the hidden feeling and the outward cover.",
+      "evidence": [
+        "hides her disappointment from her friends"
+      ]
+    },
+    {
+      "id": "SAT-W2-I09",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "A city official claims that a new bus route has made it easier for residents of the Al Noor neighborhood to reach the city’s main hospital.",
+      "stem": "Which finding, if true, would most directly support the official’s claim?",
+      "choices": [
+        "The average public-transport travel time from Al Noor to the main hospital fell from 55 minutes to 25 minutes after the route opened.",
+        "The buses on the new route are larger and more comfortable than older buses.",
+        "The main hospital recently opened a new emergency department.",
+        "Residents of several neighborhoods ride the new route."
+      ],
+      "answer": 0,
+      "explanation": "The claim concerns access from Al Noor to the hospital. Choice A measures that exact journey and shows a large reduction in travel time.",
+      "distractors": {
+        "B": "Comfort does not show that reaching the hospital is easier for Al Noor residents.",
+        "C": "A new department is a change at the hospital, not in access to it.",
+        "D": "This is too general — it does not mention Al Noor or the hospital."
+      },
+      "strategy": "Match every specific element of the claim (who, where, what changed) to the evidence.",
+      "evidence": [
+        "easier for residents of the Al Noor neighborhood to reach the city’s main hospital"
+      ]
+    },
+    {
+      "id": "SAT-W2-I10",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passage": "A student claims that moving the school day to a later start time has caused students to arrive at school less tired.",
+      "stem": "Which finding, if true, would most directly weaken the student’s claim?",
+      "choices": [
+        "Students reported enjoying the extra time at home in the morning.",
+        "The later start time was introduced at the beginning of the second semester.",
+        "Students’ average hours of sleep and their morning tiredness ratings did not change after the start time moved later.",
+        "Several teachers said they also preferred the later start."
+      ],
+      "answer": 2,
+      "explanation": "The claim is that students now arrive less tired. If tiredness ratings (and sleep) did not change, the claimed effect is not happening.",
+      "distractors": {
+        "A": "Enjoying the extra time is not the same as being less tired, and it does not contradict the claim.",
+        "B": "When the change happened is background information.",
+        "D": "Teachers’ preferences say nothing about students’ tiredness."
+      },
+      "strategy": "Measures of the exact outcome in the claim are the strongest evidence, for or against.",
+      "evidence": [
+        "caused students to arrive at school less tired"
+      ]
+    },
+    {
+      "id": "SAT-W2-A01",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passageTitle": "Original practice text",
+      "passage": "In the novel excerpt “The Quiet House,” the narrator comes to understand that her father’s strictness came from fear for his children’s safety rather than from a desire to control them.",
+      "stem": "Which quotation from “The Quiet House” most effectively illustrates the claim?",
+      "choices": [
+        "“Father set our curfew at eight, and no excuse, however clever, ever moved it.”",
+        "“He rarely smiled, and visitors often mistook his silence for coldness.”",
+        "“We obeyed him, but we never truly understood his rules.”",
+        "“Only years later did I learn that he had lost a brother on that same road after dark, and understood why he waited by the window until all of us were home.”"
+      ],
+      "answer": 3,
+      "explanation": "The claim involves both a later understanding and a specific motive: fear for safety. Choice D reveals the cause of his fear (losing a brother on the road after dark) and the narrator’s eventual understanding of his watchfulness.",
+      "distractors": {
+        "A": "This shows that he was strict but gives no reason for his strictness.",
+        "B": "This describes his manner, not the motive behind his rules.",
+        "C": "This shows that the children did not understand him — the opposite of the understanding the claim describes."
+      },
+      "strategy": "When a claim explains why a character acts, the evidence must reveal the motive, not just the behavior.",
+      "evidence": [
+        "fear for his children’s safety rather than from a desire to control them"
+      ]
+    },
+    {
+      "id": "SAT-W2-A02",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passage": "Some archaeologists have proposed that a ring of standing stones in a desert valley was built to mark the seasons. If the proposal is correct, certain stones should line up with the position of the rising sun on astronomically significant dates, such as the longest day of the year.",
+      "stem": "Which finding, if true, would most directly support the archaeologists’ proposal?",
+      "choices": [
+        "The stones were carried to the valley from a quarry several kilometers away.",
+        "At sunrise on the longest day of the year, the sun appears directly between the two tallest stones when viewed from the center of the ring.",
+        "Similar stone rings have been found in several other desert valleys.",
+        "Pottery found near the ring dates from the same period as the stones."
+      ],
+      "answer": 1,
+      "explanation": "The text states the proposal’s own prediction: stones should align with sunrise on significant dates. Choice B confirms that prediction for the longest day of the year.",
+      "distractors": {
+        "A": "Transporting heavy stones shows the ring mattered, but not that it marked the seasons.",
+        "C": "Other rings exist, but that says nothing about this ring’s purpose.",
+        "D": "This dates the site but does not show what it was used for."
+      },
+      "strategy": "If the text tells you what a hypothesis predicts, look for the finding that confirms that exact prediction.",
+      "evidence": [
+        "certain stones should line up with the position of the rising sun on astronomically significant dates"
+      ]
+    },
+    {
+      "id": "SAT-W2-A03",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passage": "A student notices that students who eat the free breakfast at school have higher grades, on average, than students who do not. She concludes that eating breakfast at school improves students’ grades.",
+      "stem": "Which finding, if true, would most directly weaken the student’s conclusion?",
+      "choices": [
+        "Students who eat breakfast at school also tend to arrive at school on time.",
+        "The school breakfast menu includes fruit and whole grains.",
+        "Students who eat breakfast at school already had higher grades before the breakfast program began, and their grades did not change after they started eating it.",
+        "Most students who skip breakfast say they are not hungry in the morning."
+      ],
+      "answer": 2,
+      "explanation": "The conclusion claims breakfast causes better grades. Choice C shows that these students’ grades were already higher before the program and stayed the same afterward, so breakfast did not produce the difference.",
+      "distractors": {
+        "A": "Punctuality hints that another factor might be involved, but it does not show that breakfast has no effect, so it weakens the conclusion less directly than C.",
+        "B": "A healthy menu, if anything, makes the conclusion more plausible.",
+        "D": "Why other students skip breakfast does not address whether breakfast affects grades."
+      },
+      "strategy": "Correlation is not causation. The most direct weakener shows that the difference existed before the supposed cause.",
+      "evidence": [
+        "eating breakfast at school improves students’ grades"
+      ]
+    },
+    {
+      "id": "SAT-W2-A04",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passageTitle": "Original practice text",
+      "passage": "In the poem “Inheritance,” the speaker suggests that what she inherited from her grandmother is a way of seeing the world rather than any physical possession.",
+      "stem": "Which quotation from “Inheritance” most effectively illustrates the claim?",
+      "choices": [
+        "“She left me no rings, no silver, no house by the sea— / only the habit of stopping to name every bird I see.”",
+        "“Her silver bracelet still hangs on the hook by my door.”",
+        "“I visit her grave each spring and leave a branch of jasmine.”",
+        "“My mother says I have my grandmother’s eyes.”"
+      ],
+      "answer": 0,
+      "explanation": "Choice A explicitly rejects physical inheritance (“no rings, no silver, no house”) and names a habit of attention — stopping to name birds — which is a way of seeing the world.",
+      "distractors": {
+        "B": "A bracelet is a physical possession, which contradicts the claim.",
+        "C": "This shows remembrance, not an inherited way of seeing.",
+        "D": "Inheriting someone’s eyes is a physical resemblance; the wordplay on “eyes” is tempting but does not express a way of seeing."
+      },
+      "strategy": "Beware of quotations that echo a key word (“eyes,” “see”) without matching the meaning of the claim.",
+      "evidence": [
+        "a way of seeing the world rather than any physical possession"
+      ]
+    },
+    {
+      "id": "SAT-W2-A05",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passage": "An economics student argues that a city’s decision to make public transport free on weekends increased the total number of visits to the city center, rather than simply drawing people who would otherwise have visited on weekdays.",
+      "stem": "Which finding, if true, would most directly support the student’s argument?",
+      "choices": [
+        "Weekend visitor numbers in the city center rose after the policy began.",
+        "Total weekend visits to the city center rose after the policy began, while weekday visits remained about the same.",
+        "Many weekend visitors said that free transport was one reason they came.",
+        "Weekday visits to the city center fell after the policy began."
+      ],
+      "answer": 1,
+      "explanation": "The argument has two parts: weekend visits increased, and the increase was not simply a shift from weekdays. Choice B shows both — weekend visits rose while weekday visits stayed steady, so the extra visits were new.",
+      "distractors": {
+        "A": "This shows a weekend increase but cannot rule out that those visitors would otherwise have come on weekdays — it is insufficient.",
+        "C": "Visitors’ reasons do not reveal whether they would have come on a weekday instead.",
+        "D": "Falling weekday visits suggest people shifted their visits — the alternative the student argues against."
+      },
+      "strategy": "For “rather than” claims, the best evidence both supports the claim and rules out the named alternative.",
+      "evidence": [
+        "increased the total number of visits to the city center, rather than simply drawing people who would otherwise have visited on weekdays"
+      ]
+    },
+    {
+      "id": "SAT-W2-A06",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passageTitle": "Original practice text",
+      "passage": "In the story “The Interpreter,” Nour realizes that her work requires her to understand what speakers intend, not just the words they say.",
+      "stem": "Which quotation from “The Interpreter” most effectively illustrates the claim?",
+      "choices": [
+        "“Nour kept three dictionaries on her desk and consulted them constantly.”",
+        "“The two businessmen spoke quickly, and Nour struggled to keep up.”",
+        "“Nour had studied four languages at university.”",
+        "“When Mr. Haddad said, ‘We will consider it,’ Nour translated the sentence correctly—then quietly told her client that, in this room, the phrase meant no.”"
+      ],
+      "answer": 3,
+      "explanation": "In Choice D, Nour goes beyond a correct word-for-word translation to explain what the speaker meant (“the phrase meant no”), showing her understanding of intention.",
+      "distractors": {
+        "A": "Dictionaries emphasize words, which is the opposite emphasis from the claim.",
+        "B": "Struggling to keep up concerns speed, not intention.",
+        "C": "Her education shows qualifications, not the realization the claim describes."
+      },
+      "strategy": "When a claim contrasts two things (“intentions, not just words”), the evidence should display that contrast.",
+      "evidence": [
+        "understand what speakers intend, not just the words they say"
+      ]
+    },
+    {
+      "id": "SAT-W2-A07",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passage": "A physics student hypothesizes that the color of a container affects how quickly the water inside it warms in sunlight, with darker containers warming the water faster.",
+      "stem": "Which finding, if true, would most directly support the student’s hypothesis?",
+      "choices": [
+        "Identical metal containers painted black, gray, and white were filled with equal amounts of water from the same source and placed side by side in the sun; after an hour, the water in the black container was warmest and the water in the white container was coolest.",
+        "A black metal container warmed water faster than a white plastic container did.",
+        "Water in a black container placed in the sun became warmer than water in a white container placed in the shade.",
+        "By evening, the water in containers of every color had reached the same temperature."
+      ],
+      "answer": 0,
+      "explanation": "Choice A changes only the color while keeping the material, amount of water, starting water and location the same. The temperatures order exactly by darkness, which directly supports the hypothesis.",
+      "distractors": {
+        "B": "Metal and plastic conduct heat differently, so material — not color — could explain the result.",
+        "C": "Sun versus shade is a far larger difference than color, so the comparison is unfair.",
+        "D": "Equal final temperatures say nothing about how quickly each container warmed."
+      },
+      "strategy": "Strong experimental evidence changes one variable at a time. Reject findings with an uncontrolled second difference.",
+      "evidence": [
+        "darker containers warming the water faster"
+      ]
+    },
+    {
+      "id": "SAT-W2-A08",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passage": "In an essay written for this practice set, a student claims that the spread of refrigeration changed not only how food was stored but also where people could live.",
+      "stem": "Which quotation from the essay most effectively supports the claim that refrigeration changed where people could live?",
+      "choices": [
+        "“Before refrigeration, families preserved meat with salt and smoke.”",
+        "“The first household refrigerators were large, noisy, and expensive.”",
+        "“Once food could be shipped long distances without spoiling, towns could grow in regions far from farms and fishing grounds.”",
+        "“Today, almost every home in many countries has a refrigerator.”"
+      ],
+      "answer": 2,
+      "explanation": "The question targets the second half of the claim: where people could live. Choice C explains how refrigerated shipping allowed towns to grow far from food sources.",
+      "distractors": {
+        "A": "This concerns how food was stored, the first half of the claim — not the half the question asks about.",
+        "B": "This describes early refrigerators, not where people lived.",
+        "D": "How common refrigerators are today does not show a change in where people could live."
+      },
+      "strategy": "Read the question stem carefully: it may target only one part of a larger claim.",
+      "evidence": [
+        "but also where people could live"
+      ]
+    },
+    {
+      "id": "SAT-W2-A09",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passage": "A wildlife biologist claims that a population of mountain goats has shifted to higher elevations during summer because rising temperatures have made the lower slopes too warm for them.",
+      "stem": "Which finding, if true, would most directly weaken the biologist’s claim?",
+      "choices": [
+        "Summer temperatures on the lower slopes have risen over the past thirty years.",
+        "The goats moved upward in the same years that new hiking trails opened on the lower slopes, and goats in a nearby range with similar warming but no new trails did not move.",
+        "Mountain goats are well adapted to cold conditions.",
+        "The goats spend winters at lower elevations than they do summers."
+      ],
+      "answer": 1,
+      "explanation": "Choice B offers an alternative cause (new hiking trails) and a comparison group: goats facing the same warming but no new trails stayed put. That suggests warming alone does not explain the shift, which directly weakens the claim.",
+      "distractors": {
+        "A": "Rising temperatures support the biologist’s explanation.",
+        "C": "Cold adaptation is consistent with goats avoiding warmth.",
+        "D": "Seasonal movement is normal behavior and does not address the long-term shift."
+      },
+      "strategy": "A comparison group that experiences the proposed cause without the effect is powerful evidence against a causal claim.",
+      "evidence": [
+        "because rising temperatures have made the lower slopes too warm for them"
+      ]
+    },
+    {
+      "id": "SAT-W2-A10",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "independent",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Advanced",
+      "passageTitle": "Original practice text",
+      "passage": "In the story “Harvest,” the narrator’s attitude toward her family’s farm changes from resentment to appreciation.",
+      "stem": "Which quotation from “Harvest” most effectively illustrates the claim?",
+      "choices": [
+        "“Every summer I complained about the dust, the early mornings, and the endless rows of beans.”",
+        "“The farm had belonged to my family for three generations.”",
+        "“Now I live in the city and rarely think about the farm.”",
+        "“I used to count the days until I could leave the fields; now, in my small apartment, I keep a jar of that same dust on my windowsill.”"
+      ],
+      "answer": 3,
+      "explanation": "A change requires a before and an after. Choice D shows both: past impatience to leave the fields, and present appreciation symbolized by keeping a jar of the farm’s dust.",
+      "distractors": {
+        "A": "This shows only the early resentment, with no later appreciation.",
+        "B": "This is background about the farm, not the narrator’s attitude.",
+        "C": "Rarely thinking about the farm suggests indifference, not appreciation."
+      },
+      "strategy": "For claims about change, choose the quotation that contains both the earlier and the later attitude.",
+      "evidence": [
+        "changes from resentment to appreciation"
+      ]
+    },
+    {
+      "id": "SAT-W2-X01",
+      "exam": "SAT",
+      "week": 2,
+      "bank": "exit",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Textual",
+      "difficulty": "Intermediate",
+      "passageTitle": "Original practice text",
+      "passage": "In the story “The Last Ferry,” Rana is portrayed as someone who notices small details that others overlook.",
+      "stem": "Which quotation from “The Last Ferry” most effectively illustrates the claim?",
+      "choices": [
+        "“Rana was the only passenger who saw that the captain had tied the rope with a knot meant for still water, not for the river’s current.”",
+        "“The ferry left the dock twenty minutes late, and most passengers complained loudly.”",
+        "“Rana had taken the ferry every Thursday for three years.”",
+        "“Rana believed that the river was more beautiful in winter than in summer.”"
+      ],
+      "answer": 0,
+      "explanation": "Choice A shows Rana noticing a small detail (the wrong kind of knot) that no other passenger saw — both parts of the claim.",
+      "distractors": {
+        "B": "This describes the other passengers’ complaints, not Rana’s observation.",
+        "C": "Taking the ferry regularly is a habit, not evidence of noticing details.",
+        "D": "This is an opinion about the river, not an overlooked detail."
+      },
+      "strategy": "Check both parts of the claim: Rana notices something, and others overlook it.",
+      "evidence": [
+        "notices small details that others overlook"
+      ]
+    }
+  ]
+}

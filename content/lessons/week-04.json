@@ -1,0 +1,220 @@
+{
+  "week": 4,
+  "title": "Structure and Relationships",
+  "status": "ready",
+  "sat": {
+    "domain": "Craft and Structure",
+    "skill": "Text Structure and Purpose"
+  },
+  "gat": {
+    "domain": "Verbal Analogies",
+    "skill": "Verbal Analogy"
+  },
+  "objectives": [
+    "Identify the main purpose and overall structure of a short text.",
+    "Explain the function of an underlined sentence or portion by separating what it says from what it does.",
+    "State the relationship in a verbal analogy as a full sentence and test every pair, including its direction."
+  ],
+  "diagnostic": {
+    "sat": "SAT-W4-D01",
+    "gat": "GAT-W4-D01"
+  },
+  "instruction": {
+    "sat": {
+      "title": "Text Structure and Purpose",
+      "summary": "These questions ask why a text was written, how it is organized, or what job one underlined sentence does. The answer is about the author’s choices, not just the topic. A choice can describe the content accurately and still be wrong because it describes the wrong job, the wrong sentence or only part of the text.",
+      "stems": [
+        "Which choice best states the main purpose of the text?",
+        "Which choice best describes the overall structure of the text?",
+        "Which choice best describes the function of the underlined sentence in the text as a whole?",
+        "Which choice best describes the function of the underlined portion in the text as a whole?"
+      ],
+      "strategy": [
+        {
+          "step": "Name the question type",
+          "detail": "Purpose = why the whole text exists. Structure = the order of its parts. Function = the job of the underlined part."
+        },
+        {
+          "step": "Say what it SAYS",
+          "detail": "Paraphrase the text (or the underlined part) literally, in a few words."
+        },
+        {
+          "step": "Decide what it DOES",
+          "detail": "Use verbs: introduces, explains, contrasts, illustrates, qualifies, corrects, sets up. Look at the sentences before and after an underlined part."
+        },
+        {
+          "step": "Outline before you choose",
+          "detail": "For structure, write a two- or three-part outline (claim → evidence → qualification) and match it in order."
+        },
+        {
+          "step": "Reject partial and outside answers",
+          "detail": "Eliminate choices that describe only one sentence, add ideas the text does not contain or describe the wrong sentence."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Right content, wrong job",
+          "desc": "The choice summarizes the underlined sentence accurately but does not say what it does."
+        },
+        {
+          "name": "Wrong sentence",
+          "desc": "The choice describes the sentence before or after the underlined portion."
+        },
+        {
+          "name": "Too narrow",
+          "desc": "A purpose answer that covers only one detail of the text."
+        },
+        {
+          "name": "Too strong",
+          "desc": "“Argues,” “proves” or “rejects” when the text only describes, suggests or qualifies."
+        },
+        {
+          "name": "Literal reading of fiction",
+          "desc": "Treating a revealing action (straightening an envelope) as a plain fact instead of a clue to emotion."
+        }
+      ]
+    },
+    "gat": {
+      "title": "Advanced Verbal Analogies",
+      "summary": "Verbal Analogies is one of the four official GAT verbal domains (17% of the full test). You see a pair of words and choose the pair with the same relationship, in the same order. The official guide names synonyms, antonyms, cause and effect, part and whole, classification and associations; Week 4 also practices common subtypes such as tool–function, instrument–measurement, object–material, agent–action, adult–offspring and place–activity.",
+      "stems": [
+        "Choose the pair of words whose relationship is most similar to that of the given pair."
+      ],
+      "strategy": [
+        {
+          "step": "Make a sentence",
+          "detail": "Turn the given pair into a precise sentence: “An odometer is an instrument that measures distance,” not “an odometer goes with distance.”"
+        },
+        {
+          "step": "Test every pair",
+          "detail": "Put each choice into the same sentence, word for word."
+        },
+        {
+          "step": "Check the direction",
+          "detail": "The order matters. “Weight : scale” has the right words in the wrong order."
+        },
+        {
+          "step": "Refine if needed",
+          "detail": "If two pairs fit, make the sentence more specific (“a young animal” vs. “an animal”)."
+        },
+        {
+          "step": "Ignore shared topics",
+          "detail": "A choice about the same subject (birds, weather, books) is often a trap."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Reversed pair",
+          "desc": "The right relationship in the opposite order (flood : rainfall for drought : famine)."
+        },
+        {
+          "name": "Topic match",
+          "desc": "A pair from the same subject area with a different relationship (dove : bird for olive branch : peace)."
+        },
+        {
+          "name": "Loose association",
+          "desc": "Choosing a pair that is only “related” when the given pair has a precise relationship."
+        },
+        {
+          "name": "Part vs. type",
+          "desc": "Confusing part–whole (petal : flower) with classification (tulip : flower)."
+        }
+      ]
+    }
+  },
+  "modeled": {
+    "sat": [
+      "SAT-W4-M01",
+      "SAT-W4-M02"
+    ],
+    "gat": [
+      "GAT-W4-M01",
+      "GAT-W4-M02"
+    ]
+  },
+  "guided": {
+    "sat": [
+      "SAT-W4-G01",
+      "SAT-W4-G02",
+      "SAT-W4-G03",
+      "SAT-W4-G04",
+      "SAT-W4-G05"
+    ],
+    "gat": [
+      "GAT-W4-G01",
+      "GAT-W4-G02",
+      "GAT-W4-G03",
+      "GAT-W4-G04",
+      "GAT-W4-G05"
+    ],
+    "defaultSelection": [
+      "SAT-W4-G02",
+      "SAT-W4-G04",
+      "GAT-W4-G01",
+      "GAT-W4-G04",
+      "GAT-W4-G05"
+    ]
+  },
+  "independent": {
+    "note": "Each pathway contains 30 questions (10 Foundation, 10 Intermediate, 10 Advanced). Students complete what they can in class and continue at home; progress is saved on their own browser."
+  },
+  "review": {
+    "recap": [
+      "Purpose = why the whole text exists; structure = the order of its parts; function = the job of one part.",
+      "Say what it says, then decide what it does.",
+      "In analogies, a precise sentence beats a vague link.",
+      "Test every pair, and check that the order matches."
+    ],
+    "misconceptions": [
+      {
+        "myth": "If a choice describes the underlined sentence accurately, it must be correct.",
+        "fix": "Function questions ask for the job of the sentence. An accurate summary of its content is often a trap."
+      },
+      {
+        "myth": "A purpose answer can be about any detail in the text.",
+        "fix": "The purpose must cover the whole text, from first sentence to last."
+      },
+      {
+        "myth": "Pairs from the same topic must have the same relationship.",
+        "fix": "Dove : bird and olive branch : peace share a topic but not a relationship."
+      },
+      {
+        "myth": "Order doesn’t matter if the words are related correctly.",
+        "fix": "Weight : scale is wrong for odometer : distance because the order is reversed."
+      }
+    ],
+    "exit": {
+      "sat": "SAT-W4-X01",
+      "gat": "GAT-W4-X01"
+    }
+  },
+  "teacher": {
+    "stages": [
+      {
+        "stage": "Diagnostic & Objectives",
+        "minutes": 5,
+        "notes": "Display the SAT diagnostic (Hassan Fathy). Ask: “Why did the author write this?” before showing choices. Run the GAT diagnostic (OVEN : BAKE) as a quick vote. Read the objectives aloud."
+      },
+      {
+        "stage": "Expert Modeling",
+        "minutes": 10,
+        "notes": "SAT M01: keep the underlined sentence visible and write two headings on the board, SAYS and DOES, before revealing step 3. SAT M02: students write a three-part outline first. GAT M01: insist on a full sentence (“measures”), then test all four pairs aloud. GAT M02: pause at step 3 and ask which pair is reversed."
+      },
+      {
+        "stage": "Guided Practice",
+        "minutes": 10,
+        "notes": "Choose 3–5 questions in the Teacher Panel. SAT G02 and G04 practice function; GAT G04 (reversed material pair) and G05 (topic trap) generate good discussion. Ask students to say their relationship sentence before voting."
+      },
+      {
+        "stage": "Independent Practice",
+        "minutes": 15,
+        "notes": "Students choose a path (Question Bank → Week 4) or use printed worksheets; underlined portions print with a solid underline. Suggest 6–8 questions in class, mixed across levels."
+      },
+      {
+        "stage": "Performance Review",
+        "minutes": 5,
+        "notes": "Review the recap and misconceptions. Students answer the exit challenge individually; collect one relationship sentence for the GAT exit as a quick check."
+      }
+    ]
+  }
+}

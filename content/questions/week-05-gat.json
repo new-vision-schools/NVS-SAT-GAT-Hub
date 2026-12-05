@@ -1,0 +1,1166 @@
+{
+  "meta": {
+    "exam": "GAT",
+    "week": 5,
+    "skill": "Sentence Completion",
+    "note": "Original GAT-style sentence completion items written for New Vision Schools. Not official ETEC material."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "GAT-W5-D01",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "diagnostic",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "The museum’s new layout was so ______ that many visitors needed a map just to find the exit.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "confusing",
+        "attractive",
+        "familiar",
+        "simple"
+      ],
+      "answer": 0,
+      "explanation": "The clue is the result: visitors needed a map just to find the exit. Predict a word meaning “hard to understand.” “Confusing” fits.",
+      "distractors": {
+        "B": "An attractive layout would not explain why visitors got lost.",
+        "C": "A familiar layout would make the exit easy to find.",
+        "D": "A simple layout is the opposite of what the clue requires."
+      },
+      "strategy": "Find the clue (often after “so… that” or “because”), predict the meaning, then test each choice.",
+      "evidence": [
+        "needed a map just to find the exit"
+      ]
+    },
+    {
+      "id": "GAT-W5-M01",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "modeled",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "Engineers declared the old bridge ______ after inspectors found deep cracks in its main supports, and it was closed to traffic immediately.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "sturdy",
+        "historic",
+        "decorative",
+        "unsound"
+      ],
+      "answer": 3,
+      "explanation": "Clues: deep cracks in the main supports and immediate closure. The missing word must mean “not safe or strong.” “Unsound” (structurally weak) fits; all four choices are adjectives, so grammar cannot decide; meaning must.",
+      "distractors": {
+        "A": "Sturdy means strong, the opposite of what the cracks show.",
+        "B": "A bridge can be historic, but being historic would not cause an immediate closure after cracks are found.",
+        "C": "Decorative describes appearance, not safety."
+      },
+      "strategy": "Predict the meaning in your own words before looking at the choices; then reject words that fit the grammar but not the logic.",
+      "evidence": [
+        "deep cracks in its main supports",
+        "closed to traffic immediately"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "Single-blank sentence completion. All four choices are adjectives, so every choice is grammatically possible. The answer depends on meaning and logic.",
+          "highlight": []
+        },
+        {
+          "title": "Find the clues",
+          "text": "Two clues: inspectors found deep cracks in the main supports, and the bridge was closed immediately.",
+          "highlight": [
+            "deep cracks in its main supports",
+            "closed to traffic immediately"
+          ]
+        },
+        {
+          "title": "Predict the meaning",
+          "text": "Cover the choices. A bridge with deep cracks that is closed at once is “unsafe” or “weak.” That is the prediction.",
+          "highlight": []
+        },
+        {
+          "title": "Test each choice in the sentence",
+          "text": "“Declared the bridge sturdy… and it was closed” contradicts itself. “Historic” and “decorative” do not explain an immediate closure.",
+          "eliminate": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Confirm and extract the strategy",
+          "text": "“Engineers declared the old bridge unsound after inspectors found deep cracks” makes complete sense. Strategy: predict, then read the whole sentence again with your choice.",
+          "highlightChoices": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAT-W5-M02",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "modeled",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "Although the theory first seemed ______ to many scientists, later experiments ______ it, and it is now widely accepted.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "convincing — disproved",
+        "implausible — confirmed",
+        "ridiculous — rejected",
+        "obvious — supported"
+      ],
+      "answer": 1,
+      "explanation": "“Although” signals a contrast between the first reaction and the final result. The ending (“now widely accepted”) means the experiments must have supported the theory, so blank 2 = “confirmed.” For a contrast, blank 1 must be negative: “implausible” (hard to believe). Both blanks fit only in B.",
+      "distractors": {
+        "A": "Blank 2 fails: a disproved theory would not be widely accepted.",
+        "C": "Blank 1 fits, but blank 2 (“rejected”) contradicts “now widely accepted.”",
+        "D": "Blank 2 fits, but blank 1 (“obvious”) removes the contrast that “Although” requires."
+      },
+      "strategy": "In double blanks, start with the blank that has the strongest clue, eliminate, then test the other blank.",
+      "evidence": [
+        "Although",
+        "now widely accepted"
+      ],
+      "steps": [
+        {
+          "title": "Identify the question type",
+          "text": "Double-blank completion. Both words in a choice must fit. A choice with one perfect word and one wrong word is wrong.",
+          "highlight": []
+        },
+        {
+          "title": "Find the signal word and the strongest clue",
+          "text": "“Although” signals a contrast. The strongest clue is at the end: the theory is now widely accepted.",
+          "highlight": [
+            "Although",
+            "now widely accepted"
+          ]
+        },
+        {
+          "title": "Predict blank 2 first",
+          "text": "If the theory is now accepted, experiments must have supported it. Blank 2 ≈ “supported/proved.” This eliminates A (disproved) and C (rejected).",
+          "eliminate": [
+            0,
+            2
+          ]
+        },
+        {
+          "title": "Predict blank 1 using the contrast",
+          "text": "“Although” means the first reaction was the opposite of acceptance: doubtful. “Obvious” (D) gives no contrast. “Implausible” means hard to believe.",
+          "eliminate": [
+            3
+          ]
+        },
+        {
+          "title": "Confirm both blanks and extract the strategy",
+          "text": "“Although the theory first seemed implausible… later experiments confirmed it.” Both blanks work. Strategy: solve the easier blank first, then check the remaining choices on the other blank.",
+          "highlightChoices": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAT-W5-G01",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "guided",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "The instructions were written in such technical language that their meaning was ______ to most of the students.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "obvious",
+        "appealing",
+        "obscure",
+        "helpful"
+      ],
+      "answer": 2,
+      "explanation": "“Such technical language that…” signals a result: the students could not understand. “Obscure” (unclear) fits.",
+      "distractors": {
+        "A": "Obvious means easy to understand, the opposite of the clue.",
+        "B": "Appealing describes attraction, not understanding.",
+        "D": "Technical language that students cannot follow is not helpful to them."
+      },
+      "strategy": "“Such… that” and “so… that” introduce a result; the blank must agree with it.",
+      "evidence": [
+        "such technical language"
+      ]
+    },
+    {
+      "id": "GAT-W5-G02",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "guided",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "By the time we reached the station, the train had already ______, so we had to wait an hour for the next one.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "departed",
+        "arrived",
+        "stopped",
+        "slowed"
+      ],
+      "answer": 0,
+      "explanation": "We had to wait for the next train, so the first one had already left. “Departed” fits.",
+      "distractors": {
+        "B": "If the train had arrived, we could have boarded it.",
+        "C": "A stopped train could still be boarded.",
+        "D": "A train that slowed has not left without us."
+      },
+      "strategy": "Use the result clause (“so we had to wait…”) to decide what must have happened.",
+      "evidence": [
+        "so we had to wait an hour for the next one"
+      ]
+    },
+    {
+      "id": "GAT-W5-G03",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "guided",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "The storm was so ______ that the hikers decided to ______ their plan to reach the summit and return to camp.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "mild — abandon",
+        "severe — continue",
+        "brief — celebrate",
+        "severe — abandon"
+      ],
+      "answer": 3,
+      "explanation": "Blank 2: they returned to camp, so they gave up the plan: “abandon.” Blank 1: the storm must have been strong enough to cause this: “severe.” Only D fits both.",
+      "distractors": {
+        "A": "Blank 2 fits, but a mild storm would not make hikers turn back.",
+        "B": "Blank 1 fits, but “continue” contradicts “return to camp.”",
+        "C": "Neither blank fits: a brief storm and a celebration do not explain turning back."
+      },
+      "strategy": "Check each blank separately; one correct word is not enough.",
+      "evidence": [
+        "return to camp"
+      ]
+    },
+    {
+      "id": "GAT-W5-G04",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "guided",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "In the early morning, the birds remained ______ around the feeder, but as the day warmed they spread ______ across the garden.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "scattered — outward",
+        "clustered — outward",
+        "clustered — together",
+        "silent — inward"
+      ],
+      "answer": 1,
+      "explanation": "“But” contrasts morning with later. Later they “spread… across the garden,” so blank 2 = “outward.” In the morning they must have been close together: “clustered.”",
+      "distractors": {
+        "A": "Blank 2 fits, but “scattered” is the same idea as spreading, so the contrast is lost.",
+        "C": "Blank 1 fits, but birds cannot spread “together” across a garden.",
+        "D": "“Silent” is not the opposite of spreading out, and “spread inward” contradicts “across the garden.”"
+      },
+      "strategy": "“But” means the two blanks should express opposite ideas.",
+      "evidence": [
+        "but as the day warmed they spread"
+      ]
+    },
+    {
+      "id": "GAT-W5-G05",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "guided",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "The young researcher’s ______ led her to ask questions that others had ignored, and her findings proved ______ to the project.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "indifference — useless",
+        "curiosity — irrelevant",
+        "curiosity — invaluable",
+        "caution — harmful"
+      ],
+      "answer": 2,
+      "explanation": "Blank 1: asking questions others ignored shows a desire to know: “curiosity.” Blank 2: “and” continues in a positive direction, so her findings helped: “invaluable” (extremely useful).",
+      "distractors": {
+        "A": "Indifference (not caring) would not lead someone to ask new questions.",
+        "B": "Blank 1 fits, but “irrelevant” findings do not continue the positive direction of “and.”",
+        "D": "Caution does not explain asking ignored questions, and “harmful” contradicts the positive tone."
+      },
+      "strategy": "“And” continues the direction of the sentence; “but” or “although” reverses it.",
+      "evidence": [
+        "ask questions that others had ignored"
+      ]
+    },
+    {
+      "id": "GAT-W5-X01",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "exit",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "Karim ______ the decision for weeks, yet once he finally chose, he acted ______.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "rushed — hesitantly",
+        "agonized over — slowly",
+        "agonized over — quickly",
+        "forgot — carefully"
+      ],
+      "answer": 2,
+      "explanation": "“For weeks” shows a long, difficult decision: “agonized over.” “Yet” signals a contrast, so after choosing he acted fast: “quickly.”",
+      "distractors": {
+        "A": "Rushing does not take weeks, and “hesitantly” removes the contrast.",
+        "B": "Blank 1 fits, but “slowly” gives no contrast with weeks of thinking.",
+        "D": "Someone who forgot a decision would not “finally choose.”"
+      },
+      "strategy": "“Yet” and “but” require the second blank to contrast with the first.",
+      "evidence": [
+        "for weeks, yet once he finally chose"
+      ]
+    },
+    {
+      "id": "GAT-W5-F01",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "Mona is a ______ student who finishes every assignment carefully and on time.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "diligent",
+        "careless",
+        "forgetful",
+        "reluctant"
+      ],
+      "answer": 0,
+      "explanation": "Finishing every assignment carefully and on time describes a hard-working student: “diligent.”",
+      "distractors": {
+        "B": "Careless contradicts “carefully.”",
+        "C": "A forgetful student would miss assignments.",
+        "D": "A reluctant student would be unwilling, not reliable."
+      },
+      "strategy": "Use the description after “who” as the definition of the missing word."
+    },
+    {
+      "id": "GAT-W5-F02",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "The ______ weather, with its dark clouds and steady drizzle, made everyone want to stay indoors.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "sunny",
+        "pleasant",
+        "gloomy",
+        "dry"
+      ],
+      "answer": 2,
+      "explanation": "Dark clouds and drizzle describe dull, depressing weather: “gloomy.”",
+      "distractors": {
+        "A": "Contradicts dark clouds.",
+        "B": "Pleasant weather would not keep people indoors.",
+        "D": "Contradicts drizzle."
+      },
+      "strategy": "Descriptive phrases set off by commas often define the blank."
+    },
+    {
+      "id": "GAT-W5-F03",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "After months of practice, the team was ______ to lose the final match by a single point.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "delighted",
+        "disappointed",
+        "relieved",
+        "bored"
+      ],
+      "answer": 1,
+      "explanation": "Months of practice followed by a narrow loss would make the team “disappointed.”",
+      "distractors": {
+        "A": "Losing would not delight them.",
+        "C": "Relief does not fit losing after months of effort.",
+        "D": "Bored does not describe a reaction to a close final."
+      },
+      "strategy": "Ask how a person would logically feel in the situation."
+    },
+    {
+      "id": "GAT-W5-F04",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "Before writing her report, the scientist carefully ______ the data to find any patterns.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "ignored",
+        "deleted",
+        "guessed",
+        "analyzed"
+      ],
+      "answer": 3,
+      "explanation": "To find patterns, a scientist examines the data closely: “analyzed.”",
+      "distractors": {
+        "A": "Ignoring data would not reveal patterns.",
+        "B": "Deleting data destroys it.",
+        "C": "One does not “guess” data to find patterns."
+      },
+      "strategy": "The purpose phrase (“to find any patterns”) tells you the action."
+    },
+    {
+      "id": "GAT-W5-F05",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "The baby was so tired that she fell ______ before the story was finished.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "asleep",
+        "behind",
+        "apart",
+        "upward"
+      ],
+      "answer": 0,
+      "explanation": "A very tired baby falls asleep.",
+      "distractors": {
+        "B": "“Fell behind” means failed to keep up; it does not follow from tiredness here.",
+        "C": "“Fell apart” means broke into pieces or lost control.",
+        "D": "“Fell upward” is illogical."
+      },
+      "strategy": "“So… that” introduces a result of the first idea."
+    },
+    {
+      "id": "GAT-W5-F06",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "The once-bright colors of the old poster had ______ after years in the sun.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "brightened",
+        "faded",
+        "multiplied",
+        "frozen"
+      ],
+      "answer": 1,
+      "explanation": "“Once-bright” tells us the colors are no longer bright; sunlight makes colors fade.",
+      "distractors": {
+        "A": "Contradicts “once-bright.”",
+        "C": "Colors do not multiply in the sun.",
+        "D": "Sunlight does not freeze colors."
+      },
+      "strategy": "Words like “once” and “formerly” signal that something has changed."
+    },
+    {
+      "id": "GAT-W5-F07",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "Out of 300 runners, Sara finished in the ______ ten, earning a medal.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "last",
+        "slowest",
+        "middle",
+        "top"
+      ],
+      "answer": 3,
+      "explanation": "Earning a medal means she was among the best: the “top” ten.",
+      "distractors": {
+        "A": "Finishing last would not earn a medal.",
+        "B": "Same problem as A.",
+        "C": "The middle of 300 runners is around 150th place."
+      },
+      "strategy": "The final phrase (“earning a medal”) is the clue."
+    },
+    {
+      "id": "GAT-W5-F08",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "Ahmed was ______ before his first speech, but he relaxed once he began speaking.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "calm",
+        "bored",
+        "nervous",
+        "confident"
+      ],
+      "answer": 2,
+      "explanation": "“But he relaxed” means he was not relaxed before: “nervous.”",
+      "distractors": {
+        "A": "Calm removes the contrast.",
+        "B": "Bored is not the opposite of relaxed.",
+        "D": "Confident removes the contrast."
+      },
+      "strategy": "“But” signals that the blank is the opposite of the later idea."
+    },
+    {
+      "id": "GAT-W5-F09",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "The room was so ______ that it took us an hour to find the keys; afterward, we decided to keep things ______.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "cluttered — simple",
+        "tidy — simple",
+        "cluttered — messy",
+        "empty — crowded"
+      ],
+      "answer": 0,
+      "explanation": "Blank 1: an hour to find keys means the room was full of things: “cluttered.” Blank 2: the decision afterward must fix the problem: keep things “simple.”",
+      "distractors": {
+        "B": "Blank 2 fits, but a tidy room would not hide keys for an hour.",
+        "C": "Blank 1 fits, but deciding to keep things messy repeats the problem.",
+        "D": "An empty room would make keys easy to find."
+      },
+      "strategy": "In double blanks, both words must fit the sentence’s logic."
+    },
+    {
+      "id": "GAT-W5-F10",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "Fallen rocks ______ the mountain road, so the villagers could not ______ the town for two days.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "cleared — reach",
+        "blocked — avoid",
+        "decorated — visit",
+        "blocked — reach"
+      ],
+      "answer": 3,
+      "explanation": "Blank 1: fallen rocks on a road “blocked” it. Blank 2: because the road was blocked, villagers could not “reach” the town.",
+      "distractors": {
+        "A": "Blank 2 fits, but rocks do not clear a road.",
+        "B": "Blank 1 fits, but a blocked road would not stop them from avoiding the town.",
+        "C": "Rocks do not decorate a road."
+      },
+      "strategy": "“So” shows cause and effect: blank 2 must be the result of blank 1."
+    },
+    {
+      "id": "GAT-W5-I01",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "The scientist’s early work, once ignored, is now considered ______; researchers in many fields cite it regularly.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "obscure",
+        "outdated",
+        "trivial",
+        "influential"
+      ],
+      "answer": 3,
+      "explanation": "“Once ignored… now” signals a change, and “researchers… cite it regularly” shows it has strong impact: “influential.”",
+      "distractors": {
+        "A": "Obscure matches “once ignored,” not “now.”",
+        "B": "Outdated work would not be cited regularly.",
+        "C": "Trivial work would not be cited across many fields."
+      },
+      "strategy": "Words like “once… now” mark a change; the blank describes the new situation."
+    },
+    {
+      "id": "GAT-W5-I02",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "Because the report was based on guesses rather than evidence, its conclusions were largely ______.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "verified",
+        "speculative",
+        "proven",
+        "detailed"
+      ],
+      "answer": 1,
+      "explanation": "Guesses rather than evidence produce conclusions that are not confirmed: “speculative.”",
+      "distractors": {
+        "A": "Verified conclusions require evidence.",
+        "C": "Proven conclusions require evidence.",
+        "D": "Detail is not the issue; the report could be detailed and still be guesswork."
+      },
+      "strategy": "“Because” gives the reason; the blank must follow from it."
+    },
+    {
+      "id": "GAT-W5-I03",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "After losing its funding, the team had no choice but to ______ the project, leaving the half-built prototype in storage.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "expand",
+        "celebrate",
+        "abandon",
+        "complete"
+      ],
+      "answer": 2,
+      "explanation": "No funding and a half-built prototype left in storage show that the project was given up: “abandon.”",
+      "distractors": {
+        "A": "Expanding requires more resources.",
+        "B": "Losing funding is no reason to celebrate.",
+        "D": "The prototype was left half-built, so the project was not completed."
+      },
+      "strategy": "Look for details that confirm the outcome (half-built, in storage)."
+    },
+    {
+      "id": "GAT-W5-I04",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "The audience’s response to the new play was ______: few people clapped, and many left at the intermission.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "unenthusiastic",
+        "rapturous",
+        "deafening",
+        "sincere"
+      ],
+      "answer": 0,
+      "explanation": "The colon introduces evidence: little clapping and people leaving show an “unenthusiastic” response.",
+      "distractors": {
+        "B": "Rapturous means extremely enthusiastic.",
+        "C": "Deafening applause contradicts “few people clapped.”",
+        "D": "Sincere does not describe how positive or negative the response was."
+      },
+      "strategy": "A colon often introduces an explanation of the blank."
+    },
+    {
+      "id": "GAT-W5-I05",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "As the economy went ______, many small businesses closed, and only the ______ companies survived.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "upward — largest",
+        "downhill — largest",
+        "upward — weakest",
+        "downhill — weakest"
+      ],
+      "answer": 1,
+      "explanation": "Blank 1: businesses closing means the economy got worse: “downhill.” Blank 2: in hard times, the companies with the most resources survive: “largest.”",
+      "distractors": {
+        "A": "An economy moving upward is improving, which would not make many small businesses close.",
+        "C": "An economy going upward would not close businesses, and the weakest companies would not be the survivors.",
+        "D": "Blank 1 fits, but the weakest companies are the least likely to survive."
+      },
+      "strategy": "Test each blank against the cause-and-effect logic of the sentence."
+    },
+    {
+      "id": "GAT-W5-I06",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "The result was ______ to the public, but to the experts who had predicted it years earlier, it seemed ______.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "predictable — shocking",
+        "surprising — astonishing",
+        "surprising — obvious",
+        "familiar — mysterious"
+      ],
+      "answer": 2,
+      "explanation": "“But” contrasts the public with the experts. Experts who predicted it found it “obvious”; the public, by contrast, found it “surprising.”",
+      "distractors": {
+        "A": "Reversed: experts who predicted the result would not be shocked.",
+        "B": "Both words have the same meaning, so there is no contrast.",
+        "D": "Experts who predicted it would not find it mysterious."
+      },
+      "strategy": "Identify which group each blank describes before choosing."
+    },
+    {
+      "id": "GAT-W5-I07",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "The new engine is so ______ that it allowed the company to ______ its fuel costs by nearly a third.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "efficient — cut",
+        "efficient — raise",
+        "wasteful — cut",
+        "powerful — double"
+      ],
+      "answer": 0,
+      "explanation": "An engine that uses less fuel is “efficient,” and that would “cut” fuel costs.",
+      "distractors": {
+        "B": "An efficient engine would not raise fuel costs.",
+        "C": "A wasteful engine would not cut fuel costs.",
+        "D": "Doubling costs is not something an engine “allows” a company to do as a benefit, and “by nearly a third” does not fit doubling."
+      },
+      "strategy": "Both blanks must point in the same logical direction when linked by “so… that.”"
+    },
+    {
+      "id": "GAT-W5-I08",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "Known for his ______, the diplomat could deliver unwelcome news without offending anyone.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "bluntness",
+        "arrogance",
+        "carelessness",
+        "tact"
+      ],
+      "answer": 3,
+      "explanation": "Delivering bad news without offending anyone requires sensitivity in dealing with people: “tact.”",
+      "distractors": {
+        "A": "Bluntness often offends.",
+        "B": "Arrogance would offend.",
+        "C": "Carelessness would likely offend."
+      },
+      "strategy": "The main clause describes the quality the blank names."
+    },
+    {
+      "id": "GAT-W5-I09",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "The floods threatened to ______ the old wall, so the engineers ______ it with steel beams.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "strengthen — reinforced",
+        "weaken — reinforced",
+        "weaken — demolished",
+        "repair — damaged"
+      ],
+      "answer": 1,
+      "explanation": "Floods are a threat, so they could “weaken” the wall. Engineers respond by protecting it: “reinforced.”",
+      "distractors": {
+        "A": "Floods do not threaten to strengthen a wall.",
+        "C": "Blank 1 fits, but demolishing the wall with steel beams does not respond to the threat.",
+        "D": "Floods do not repair walls, and engineers would not damage it."
+      },
+      "strategy": "Read the response (“so the engineers…”) as a solution to the problem."
+    },
+    {
+      "id": "GAT-W5-I10",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "As interest in the festival ______, organizers ______ a larger stage to accommodate the crowds.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "declined — built",
+        "swelled — removed",
+        "swelled — built",
+        "faded — dismantled"
+      ],
+      "answer": 2,
+      "explanation": "Needing to accommodate crowds means interest grew: “swelled.” A larger stage had to be “built.”",
+      "distractors": {
+        "A": "Declining interest would not create crowds.",
+        "B": "Blank 1 fits, but removing a larger stage would not accommodate crowds.",
+        "D": "Fading interest contradicts “crowds.”"
+      },
+      "strategy": "The purpose phrase (“to accommodate the crowds”) controls both blanks."
+    },
+    {
+      "id": "GAT-W5-A01",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "The journal is known for its ______ review process: each article is examined by several experts and revised many times before publication.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "casual",
+        "hasty",
+        "rigorous",
+        "superficial"
+      ],
+      "answer": 2,
+      "explanation": "Multiple experts and many revisions describe a thorough, demanding process: “rigorous.”",
+      "distractors": {
+        "A": "Casual contradicts several experts and many revisions.",
+        "B": "Hasty contradicts many revisions.",
+        "D": "Superficial means shallow, the opposite of the description."
+      },
+      "strategy": "Advanced vocabulary is defined by the explanation after the colon."
+    },
+    {
+      "id": "GAT-W5-A02",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "Far from being ______, the instructions were so ______ that no two students interpreted them in the same way.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "precise — vague",
+        "clear — precise",
+        "vague — precise",
+        "precise — exact"
+      ],
+      "answer": 0,
+      "explanation": "No two students interpreted the instructions the same way, so they were “vague” (blank 2). “Far from being” introduces the opposite, so blank 1 = “precise.”",
+      "distractors": {
+        "B": "Precise instructions would not be interpreted in many ways.",
+        "C": "Reversed: this pair says the instructions were precise, which contradicts the result.",
+        "D": "Both words mean the same; there is no contrast, and the result contradicts both."
+      },
+      "strategy": "“Far from being X” means “the opposite of X.” Solve the blank with the clearest clue first."
+    },
+    {
+      "id": "GAT-W5-A03",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "The doctor’s words were meant to be ______, yet the family remained ______ until the test results arrived.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "alarming — anxious",
+        "reassuring — concerned",
+        "reassuring — calm",
+        "alarming — relieved"
+      ],
+      "answer": 1,
+      "explanation": "“Yet” signals that the family did not react as intended. “Until the test results arrived” suggests continuing worry, so blank 2 = “concerned.” The intended effect was the opposite: “reassuring.”",
+      "distractors": {
+        "A": "There is no contrast: alarming words would naturally make people anxious.",
+        "C": "There is no contrast; also, “until the results arrived” implies a feeling that ended, which fits worry better than calm.",
+        "D": "Relief does not contrast logically with words meant to alarm and does not fit waiting for results."
+      },
+      "strategy": "“Meant to… yet” sets up an intended effect and a different actual effect."
+    },
+    {
+      "id": "GAT-W5-A04",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "The island’s ecosystem is ______ isolated, which makes its native species ______ to newly introduced predators.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "entirely — resilient",
+        "never — fragile",
+        "occasionally — prosperous",
+        "entirely — vulnerable"
+      ],
+      "answer": 3,
+      "explanation": "Species that evolved in complete isolation have no defenses against predators they have never met, so they are “vulnerable.” “Entirely” isolated explains why.",
+      "distractors": {
+        "A": "Blank 1 fits, but isolation would not make species resilient to new predators.",
+        "B": "“Never isolated” would not explain a special weakness to new predators.",
+        "C": "Neither word explains the relationship to predators; “prosperous to predators” is illogical."
+      },
+      "strategy": "Use “which makes” to connect cause (blank 1) and effect (blank 2)."
+    },
+    {
+      "id": "GAT-W5-A05",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "For decades the composer’s work was ______ by critics, until a young scholar ______ it in a forgotten archive.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "celebrated — discovered",
+        "overlooked — rediscovered",
+        "praised — rediscovered",
+        "overlooked — ignored"
+      ],
+      "answer": 1,
+      "explanation": "“Forgotten archive” and “until” show the work had been neglected: “overlooked.” The scholar found it again: “rediscovered.”",
+      "distractors": {
+        "A": "Celebrated work would not end up forgotten in an archive.",
+        "C": "Blank 2 fits, but praised work would not need rediscovery from a forgotten archive.",
+        "D": "Blank 1 fits, but “until” signals a change, so the scholar did not also ignore it."
+      },
+      "strategy": "“Until” signals a change between the two blanks."
+    },
+    {
+      "id": "GAT-W5-A06",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "The argument sounded convincing at first, but on close inspection it proved ______, ______ of any real evidence.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "sound — full",
+        "persuasive — full",
+        "specious — devoid",
+        "valid — devoid"
+      ],
+      "answer": 2,
+      "explanation": "“But on close inspection” reverses “sounded convincing”: the argument only seemed true, so it was “specious” (appearing true but false). The second blank explains why: “devoid” (empty) of evidence.",
+      "distractors": {
+        "A": "“Sound” removes the contrast, and “full of real evidence” contradicts the problem.",
+        "B": "Repeats the first impression; no contrast.",
+        "D": "Blank 2 fits, but an argument without evidence would not prove “valid.”"
+      },
+      "strategy": "Advanced items often test precise words like “specious”; the contrast tells you its meaning."
+    },
+    {
+      "id": "GAT-W5-A07",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 1,
+      "passage": "Once new data contradicted every one of its predictions, the old model became ______, and researchers abandoned it.",
+      "stem": "Choose the word that best completes the sentence.",
+      "choices": [
+        "untenable",
+        "indispensable",
+        "unassailable",
+        "fashionable"
+      ],
+      "answer": 0,
+      "explanation": "A model whose predictions are all contradicted can no longer be defended: “untenable.” Researchers abandoning it confirms this.",
+      "distractors": {
+        "B": "Indispensable (essential) contradicts abandoning it.",
+        "C": "Unassailable (impossible to challenge) contradicts the new data.",
+        "D": "Popularity is not the issue; the data are."
+      },
+      "strategy": "Check your choice against both clues: the cause (contradicted predictions) and the result (abandoned)."
+    },
+    {
+      "id": "GAT-W5-A08",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "Unlike most trees, whose branches grow ______ toward the light, this species spreads its branches ______ close to the ground.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "horizontally — vertically",
+        "rapidly — evenly",
+        "downward — upward",
+        "vertically — horizontally"
+      ],
+      "answer": 3,
+      "explanation": "“Toward the light” means up: “vertically.” “Unlike” requires a contrast, and branches “close to the ground” spread sideways: “horizontally.”",
+      "distractors": {
+        "A": "Reversed: branches growing toward the light grow up, not sideways.",
+        "B": "Speed and evenness are not a contrast in direction.",
+        "C": "Branches do not grow downward toward the light, and “upward close to the ground” is contradictory."
+      },
+      "strategy": "Watch for reversed pairs: test each word in its own position."
+    },
+    {
+      "id": "GAT-W5-A09",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "Other laboratories were able to ______ the original results, and the new study ______ them by testing the treatment on a larger group.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "replicate — extends",
+        "dispute — extends",
+        "ignore — repeats",
+        "replicate — contradicts"
+      ],
+      "answer": 0,
+      "explanation": "“Were able to” suggests success: other labs “replicated” (repeated with the same outcome) the results. “And” continues the positive direction, and testing a larger group “extends” the findings.",
+      "distractors": {
+        "B": "“Were able to dispute” followed by “and the new study extends them” is inconsistent.",
+        "C": "Labs are not “able to” ignore results as an achievement.",
+        "D": "Blank 1 fits, but “contradicts” reverses the direction set by “and.”"
+      },
+      "strategy": "Even when every word is possible alone, the connectors (and, but) decide which pair is logical."
+    },
+    {
+      "id": "GAT-W5-A10",
+      "exam": "GAT",
+      "week": 5,
+      "bank": "independent",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Advanced",
+      "format": "completion",
+      "blanks": 2,
+      "passage": "Although the evidence for the hypothesis was ______, researchers were ______ to test it directly because the necessary equipment did not yet exist.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "choices": [
+        "weak — eager",
+        "compelling — eager",
+        "weak — unable",
+        "compelling — unable"
+      ],
+      "answer": 3,
+      "explanation": "Blank 2: the equipment did not exist, so they were “unable” to test it. “Although” requires a contrast, so the evidence was strong: “compelling.”",
+      "distractors": {
+        "A": "Missing equipment does not explain being eager.",
+        "B": "Blank 1 fits, but “because the equipment did not exist” does not explain eagerness.",
+        "C": "Blank 2 fits, but weak evidence and inability to test do not contrast, so “Although” makes no sense."
+      },
+      "strategy": "Use the “because” clause to fix one blank, then use “Although” to fix the other."
+    }
+  ]
+}

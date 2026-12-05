@@ -1,0 +1,224 @@
+{
+  "week": 2,
+  "title": "Evidence and Inference",
+  "status": "ready",
+  "sat": {
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence: Textual"
+  },
+  "gat": {
+    "domain": "Reading Comprehension",
+    "skill": "Inference"
+  },
+  "objectives": [
+    "Break a claim into its exact parts and predict what evidence would prove each part.",
+    "Choose quotations and findings that directly support a claim, and reject evidence that is relevant but insufficient.",
+    "Draw inferences that are one logical step from the text, and reject speculation and unsupported generalizations."
+  ],
+  "diagnostic": {
+    "sat": "SAT-W2-D01",
+    "gat": "GAT-W2-D01"
+  },
+  "instruction": {
+    "sat": {
+      "title": "Command of Evidence: Textual",
+      "summary": "These questions give you a claim — about a character, a poem, a hypothesis or an argument — and ask which quotation or finding best supports or weakens it. Being on topic is not enough: the correct evidence must prove the precise claim, all of it.",
+      "stems": [
+        "Which quotation from the poem / story most effectively illustrates the claim?",
+        "Which finding, if true, would most directly support the researcher’s hypothesis?",
+        "Which finding, if true, would most directly weaken the claim?",
+        "Which quotation from the essay most effectively supports the student’s argument?"
+      ],
+      "strategy": [
+        {
+          "step": "Isolate the precise claim",
+          "detail": "Underline every part, especially words like but, rather than, only, longer and more. A claim with two parts needs evidence for both."
+        },
+        {
+          "step": "Predict what the evidence must show",
+          "detail": "Before reading the choices, describe the scene, behavior or result that would prove the claim."
+        },
+        {
+          "step": "Test relevance",
+          "detail": "Is the choice about the right character, setting, group, variable and time frame? Eliminate anything about someone or something else."
+        },
+        {
+          "step": "Test sufficiency",
+          "detail": "Does the choice prove the claim, or only make it possible? Prefer direct evidence over hints, opinions or background facts."
+        },
+        {
+          "step": "For experiments, check the comparison",
+          "detail": "Strong findings change only the factor in the hypothesis and measure the outcome it names. “If true” means you judge the logic, not whether it really happened."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Relevant but insufficient",
+          "desc": "On the right topic, but proves only one part of the claim, or only the “before” half of a change."
+        },
+        {
+          "name": "Tangential detail",
+          "desc": "An accurate detail about the setting or character that does not show the trait or result claimed."
+        },
+        {
+          "name": "Opposite evidence",
+          "desc": "A finding that supports the rival explanation and therefore weakens the claim."
+        },
+        {
+          "name": "Wrong subject or setting",
+          "desc": "Describes another character, another time of day, or another group."
+        },
+        {
+          "name": "Uncontrolled comparison",
+          "desc": "A finding where a second difference (material, location, variety) could explain the result."
+        }
+      ]
+    },
+    "gat": {
+      "title": "Reading Inference",
+      "summary": "Inference questions ask what the passage implies but does not state directly. A valid inference is one short, logical step from specific words in the text — never a guess, and never a broad generalization.",
+      "stems": [
+        "It can be inferred from the passage / paragraph 2 that…",
+        "The author implies that…",
+        "Which of the following can be concluded from…?",
+        "The author’s argument assumes that…",
+        "The author would most likely agree with which statement?"
+      ],
+      "strategy": [
+        {
+          "step": "Locate the clue",
+          "detail": "Find the exact sentence the question depends on. If no sentence supports a choice, it is speculation."
+        },
+        {
+          "step": "Separate stated from implied",
+          "detail": "Restate what the text says, then ask what must also be true because of it."
+        },
+        {
+          "step": "Take one logical step",
+          "detail": "Stop after one step. If a choice needs extra facts, the word “always”, or a chain of guesses, reject it."
+        },
+        {
+          "step": "Find the hidden assumption",
+          "detail": "For assumption questions, ask what the author must believe for the evidence to matter."
+        },
+        {
+          "step": "Check limits and qualifiers",
+          "detail": "Keep the author’s “some”, “may” and “in brief exchanges”. Choices that drop these limits overgeneralize."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Speculation",
+          "desc": "Plausible, but based on information the passage never gives (prices, laws, motives)."
+        },
+        {
+          "name": "Unsupported generalization",
+          "desc": "Turns “some” or “sometimes” into “all” or “always”."
+        },
+        {
+          "name": "Reversed relationship",
+          "desc": "Swaps cause and effect, earlier and later, or the two groups being compared."
+        },
+        {
+          "name": "Contradicts the passage",
+          "desc": "Directly opposes a stated detail — often hidden in otherwise reasonable wording."
+        }
+      ]
+    }
+  },
+  "modeled": {
+    "sat": [
+      "SAT-W2-M01",
+      "SAT-W2-M02"
+    ],
+    "gat": [
+      "GAT-W2-M01",
+      "GAT-W2-M02"
+    ]
+  },
+  "guided": {
+    "sat": [
+      "SAT-W2-G01",
+      "SAT-W2-G02",
+      "SAT-W2-G03",
+      "SAT-W2-G04",
+      "SAT-W2-G05"
+    ],
+    "gat": [
+      "GAT-W2-G01",
+      "GAT-W2-G02",
+      "GAT-W2-G03",
+      "GAT-W2-G04",
+      "GAT-W2-G05"
+    ],
+    "defaultSelection": [
+      "SAT-W2-G01",
+      "SAT-W2-G04",
+      "GAT-W2-G01",
+      "GAT-W2-G03",
+      "GAT-W2-G05"
+    ]
+  },
+  "independent": {
+    "note": "Each pathway contains 30 questions (10 Foundation, 10 Intermediate, 10 Advanced). Students complete what they can in class and continue at home; progress is saved on their own browser."
+  },
+  "review": {
+    "recap": [
+      "Split the claim into parts — the best evidence proves every part.",
+      "On topic is not enough: check the right character, setting, group and time frame.",
+      "“If true” findings: predict what each explanation would show, then pick the one only the claim predicts.",
+      "Inference = one logical step from a specific clue. No clue, no inference."
+    ],
+    "misconceptions": [
+      {
+        "myth": "Any quotation about the right character is good evidence.",
+        "fix": "The quotation must show the specific trait or change in the claim — details about the character’s job or appearance usually do not."
+      },
+      {
+        "myth": "A finding that is consistent with a hypothesis supports it.",
+        "fix": "Many findings are consistent with several explanations. The strongest support is a result only the hypothesis predicts."
+      },
+      {
+        "myth": "An inference can be anything that might be true.",
+        "fix": "An inference must be supported by the text. If you need outside facts to defend it, it is speculation."
+      },
+      {
+        "myth": "The more extreme answer shows deeper understanding.",
+        "fix": "Correct inferences keep the author’s limits; words like “always” and “never” are usually signs of overgeneralization."
+      }
+    ],
+    "exit": {
+      "sat": "SAT-W2-X01",
+      "gat": "GAT-W2-X01"
+    }
+  },
+  "teacher": {
+    "stages": [
+      {
+        "stage": "Diagnostic & Objectives",
+        "minutes": 5,
+        "notes": "Display the SAT diagnostic. Ask: “What exactly is the planner claiming — and what alternative is he arguing against?” Vote A–D, then reveal. Use the GAT diagnostic if time allows. Read the objectives aloud."
+      },
+      {
+        "stage": "Expert Modeling",
+        "minutes": 10,
+        "notes": "SAT model 1: stop at step 2 and have students underline both halves of the claim. SAT model 2: ask pairs to predict what each explanation would show under a fixed lamp before revealing step 3. For GAT, model the “one logical step” rule on M01; use M02 (assumption) if pacing allows."
+      },
+      {
+        "stage": "Guided Practice",
+        "minutes": 10,
+        "notes": "Use the Teacher Panel to choose 3–5 questions. For every item, students must name the trap type of one wrong choice before you reveal the answer."
+      },
+      {
+        "stage": "Independent Practice",
+        "minutes": 15,
+        "notes": "Students choose a path (Question Bank → Week 2) or use printed worksheets. Suggest 6–8 questions at the level of their choice; the rest continue at home."
+      },
+      {
+        "stage": "Performance Review",
+        "minutes": 5,
+        "notes": "Review the recap and misconceptions. Students answer the exit challenge individually on paper before you reveal it."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1229 @@
+{
+  "meta": {
+    "exam": "GAT",
+    "week": 6,
+    "skill": "Contextual Errors",
+    "note": "Original GAT-style contextual error items written for New Vision Schools. Not official ETEC material. Every error is semantic (meaning), never spelling, grammar or punctuation."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "GAT-W6-D01",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "diagnostic",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "causality",
+      "replacement": "flooded",
+      "passage": "Because the heavy rain **continued** for three days, the river **rose** above its banks and **dried** several low-lying **streets**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "continued",
+        "rose",
+        "dried",
+        "streets"
+      ],
+      "answer": 2,
+      "explanation": "Heavy rain for three days made the river overflow, so the streets would be covered with water. “dried” contradicts this meaning. A contextually appropriate replacement is “flooded.”",
+      "distractors": {
+        "A": "“continued” fits: rain lasting three days is the cause of the flood.",
+        "B": "“rose” fits: a river rises after heavy rain.",
+        "D": "“streets” fits: low-lying streets are the places affected."
+      },
+      "strategy": "Find the cause-and-effect link (because, so, as a result) and check that every effect follows from the cause.",
+      "evidence": [
+        "Because the heavy rain"
+      ]
+    },
+    {
+      "id": "GAT-W6-M01",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "modeled",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "contrast",
+      "replacement": "composure",
+      "passage": "Although the critics had **expected** the young pianist to be nervous, she performed with remarkable **hesitation**, playing even the most **difficult** passages with complete **confidence**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "expected",
+        "hesitation",
+        "difficult",
+        "confidence"
+      ],
+      "answer": 1,
+      "explanation": "“Although” sets up a contrast between what the critics expected (nervousness) and what actually happened: a calm, confident performance. “hesitation” contradicts this meaning. A contextually appropriate replacement is “composure.”",
+      "distractors": {
+        "A": "“expected” fits: it states the critics’ prediction, which the rest of the sentence contradicts.",
+        "C": "“difficult” fits: playing difficult passages confidently emphasizes her skill.",
+        "D": "“confidence” fits: it describes the actual performance and matches the contrast with “nervous.”"
+      },
+      "strategy": "Signal words such as although, despite and but tell you which ideas must contrast; the candidate that breaks the contrast is the error.",
+      "evidence": [
+        "Although the critics had",
+        "with complete confidence"
+      ],
+      "steps": [
+        {
+          "title": "Read the entire sentence first",
+          "text": "Read the whole sentence before looking at the boldfaced words. Do not judge any word on its own.",
+          "highlight": []
+        },
+        {
+          "title": "Determine the intended message",
+          "text": "The message: critics predicted nerves, but the pianist was calm and confident.",
+          "highlight": [
+            "Although the critics had",
+            "with complete confidence"
+          ]
+        },
+        {
+          "title": "Identify the logical relationship",
+          "text": "“Although” signals a contrast. The second half must describe the OPPOSITE of being nervous. “With complete confidence” confirms this.",
+          "highlight": [
+            "Although",
+            "with complete confidence"
+          ]
+        },
+        {
+          "title": "Evaluate each candidate word",
+          "text": "expected — fits (it is the critics’ prediction). difficult — fits (playing hard passages well shows skill). confidence — fits (it is the opposite of nervous). Now test the last candidate: “performed with remarkable hesitation.”",
+          "highlight": [
+            "Although",
+            "with complete confidence"
+          ]
+        },
+        {
+          "title": "Identify the inconsistent word",
+          "text": "“Hesitation” means uncertainty, which is what the critics expected. It removes the contrast and clashes with “complete confidence.” It is the inconsistent word.",
+          "eliminate": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Confirm with a replacement",
+          "text": "Replace it: “she performed with remarkable composure.” Now the contrast works and agrees with “complete confidence.” Answer: hesitation.",
+          "highlightChoices": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAT-W6-M02",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "modeled",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "absolute vs. qualified",
+      "replacement": "appeared",
+      "passage": "The researchers were **careful** to note that their results were **preliminary**: the new treatment **proved** effective in a small group of patients, and larger trials would be **needed** to confirm it.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "careful",
+        "preliminary",
+        "proved",
+        "needed"
+      ],
+      "answer": 2,
+      "explanation": "The sentence is cautious: the results are only preliminary, the group was small and more trials are required. “proved” contradicts this meaning. A contextually appropriate replacement is “appeared.”",
+      "distractors": {
+        "A": "“careful” fits: it introduces the researchers’ cautious attitude.",
+        "B": "“preliminary” fits: early, not final, results match the need for further trials.",
+        "D": "“needed” fits: larger trials are needed precisely because the evidence is not yet conclusive."
+      },
+      "strategy": "Watch for absolute words (proved, always, all, never) in a sentence full of qualifiers (may, preliminary, small sample).",
+      "evidence": [
+        "careful to note",
+        "small group of patients",
+        "would be needed to confirm it"
+      ],
+      "steps": [
+        {
+          "title": "Read the entire sentence first",
+          "text": "Read the whole sentence before looking at the boldfaced words. Do not judge any word on its own.",
+          "highlight": []
+        },
+        {
+          "title": "Determine the intended message",
+          "text": "The message: the researchers are cautious; the treatment looks promising but is not yet confirmed.",
+          "highlight": [
+            "careful to note",
+            "would be needed to confirm it"
+          ]
+        },
+        {
+          "title": "Identify the logical relationship",
+          "text": "The colon introduces an explanation of why the results are only preliminary. Everything after it should be tentative: a small group, more trials needed “to confirm it.”",
+          "highlight": [
+            "small group of patients",
+            "would be needed to confirm it"
+          ]
+        },
+        {
+          "title": "Evaluate each candidate word",
+          "text": "careful — fits the cautious tone. preliminary — fits (early results). needed — fits (more trials are required). Now test “proved effective.”",
+          "highlight": [
+            "small group of patients",
+            "would be needed to confirm it"
+          ]
+        },
+        {
+          "title": "Identify the inconsistent word",
+          "text": "“Proved” is absolute: if the treatment were proved effective, it would not still need confirmation. It contradicts “preliminary” and “to confirm it.”",
+          "eliminate": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "title": "Confirm with a replacement",
+          "text": "Replace it: “the new treatment appeared effective in a small group of patients.” The qualified verb now matches the cautious message. Answer: proved.",
+          "highlightChoices": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GAT-W6-G01",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "guided",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "causality",
+      "replacement": "barely",
+      "passage": "The museum was so **crowded** on opening day that visitors could **easily** move between the exhibits and had to **wait** in line for **hours**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "crowded",
+        "easily",
+        "wait",
+        "hours"
+      ],
+      "answer": 1,
+      "explanation": "A crowded museum makes movement difficult and causes long waits. “easily” contradicts this meaning. A contextually appropriate replacement is “barely.”",
+      "distractors": {
+        "A": "“crowded” fits: it is the cause of every effect in the sentence.",
+        "C": "“wait” fits: waiting in line is a result of crowds.",
+        "D": "“hours” fits: long waits match a very crowded opening."
+      },
+      "strategy": "In “so… that” sentences, every word in the result must follow from the cause.",
+      "evidence": [
+        "on opening day"
+      ]
+    },
+    {
+      "id": "GAT-W6-G02",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "guided",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "sequence",
+      "replacement": "beneath",
+      "passage": "The construction team **completed** the roof only after the walls had been **built**, because a roof must be **supported** by the structure **above** it.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "completed",
+        "built",
+        "supported",
+        "above"
+      ],
+      "answer": 3,
+      "explanation": "The roof is finished last because it rests on the walls under it. “above” contradicts this meaning. A contextually appropriate replacement is “beneath.”",
+      "distractors": {
+        "A": "“completed” fits: the roof is finished at the end of the sequence.",
+        "B": "“built” fits: the walls come first.",
+        "C": "“supported” fits: a roof is held up by what is under it."
+      },
+      "strategy": "Check that time words (after, before, first, finally) and position words agree with the logic of the process.",
+      "evidence": [
+        "only after the walls had been"
+      ]
+    },
+    {
+      "id": "GAT-W6-G03",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "guided",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "general vs. specific",
+      "replacement": "exact",
+      "passage": "Instead of a general overview, the report provided **detailed** figures, **approximate** dates and the names of every **official** involved, giving readers a **thorough** picture of events.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "detailed",
+        "approximate",
+        "official",
+        "thorough"
+      ],
+      "answer": 1,
+      "explanation": "The report is specific rather than general: it gives detailed figures, names and a thorough picture. “approximate” contradicts this meaning. A contextually appropriate replacement is “exact.”",
+      "distractors": {
+        "A": "“detailed” fits: detailed figures are specific, the opposite of a general overview.",
+        "C": "“official” fits: naming every official is a specific detail.",
+        "D": "“thorough” fits: a thorough picture results from precise details."
+      },
+      "strategy": "When a sentence contrasts general and specific information, every detail on the “specific” side must be precise.",
+      "evidence": [
+        "Instead of a general overview"
+      ]
+    },
+    {
+      "id": "GAT-W6-G04",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "guided",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "emphasis",
+      "replacement": "occasional",
+      "passage": "The tiny mountain village is **remarkably** isolated: the **nearest** town is a two-day walk away, and even **frequent** visitors are **rare**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "remarkably",
+        "nearest",
+        "frequent",
+        "rare"
+      ],
+      "answer": 2,
+      "explanation": "The village is extremely isolated, so visitors of any kind are uncommon. “frequent” contradicts this meaning. A contextually appropriate replacement is “occasional.”",
+      "distractors": {
+        "A": "“remarkably” fits: it emphasizes how isolated the village is.",
+        "B": "“nearest” fits: even the closest town is far away.",
+        "D": "“rare” fits: visitors are uncommon in an isolated place."
+      },
+      "strategy": "Emphasis words (even, remarkably, only) intensify a point; the candidate must strengthen, not weaken, that point.",
+      "evidence": [
+        "is a two-day walk away"
+      ]
+    },
+    {
+      "id": "GAT-W6-G05",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "guided",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "complementarity",
+      "replacement": "complementary",
+      "passage": "The two researchers formed an **effective** partnership because their strengths were **identical**: one excelled at gathering **data**, and the other at **interpreting** it.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "effective",
+        "identical",
+        "data",
+        "interpreting"
+      ],
+      "answer": 1,
+      "explanation": "The partnership works because each researcher does a different but connected job. “identical” contradicts this meaning. A contextually appropriate replacement is “complementary.”",
+      "distractors": {
+        "A": "“effective” fits: the partnership succeeds.",
+        "C": "“data” fits: gathering data is one researcher’s strength.",
+        "D": "“interpreting” fits: interpreting data is the other’s strength, which completes the first."
+      },
+      "strategy": "When two parts “complete” each other, look for a candidate that wrongly says they are the same or opposed.",
+      "evidence": [
+        "one excelled at gathering",
+        "and the other at"
+      ]
+    },
+    {
+      "id": "GAT-W6-X01",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "exit",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "continuation",
+      "replacement": "adding",
+      "passage": "Keeping its promise to **expand** public transport, the city has **added** bus routes every year since 2015, and this year it continued that trend by **cancelling** several new **routes**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "expand",
+        "added",
+        "cancelling",
+        "routes"
+      ],
+      "answer": 2,
+      "explanation": "The city promised to expand transport, has added routes every year, and “continued that trend” this year. “cancelling” contradicts this meaning. A contextually appropriate replacement is “adding.”",
+      "distractors": {
+        "A": "“expand” fits: it is the city’s stated promise.",
+        "B": "“added” fits: adding routes keeps the promise.",
+        "D": "“routes” fits: routes are what the city adds each year."
+      },
+      "strategy": "Continuation words (and, also, continued the trend) require the next idea to move in the same direction.",
+      "evidence": [
+        "Keeping its promise to",
+        "continued that trend"
+      ]
+    },
+    {
+      "id": "GAT-W6-F01",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "contradiction",
+      "replacement": "dry",
+      "passage": "The desert receives almost no **rain**, so its plants store **water** in their thick stems to survive the long **wet** months between **storms**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "rain",
+        "water",
+        "wet",
+        "storms"
+      ],
+      "answer": 2,
+      "explanation": "Desert plants store water because rain is rare and the months between storms are dry. “wet” contradicts this meaning. A contextually appropriate replacement is “dry.”",
+      "distractors": {
+        "A": "“rain” fits: the lack of rain is the cause.",
+        "B": "“water” fits: plants store water for dry periods.",
+        "D": "“storms” fits: storms are the rare times when rain falls."
+      },
+      "strategy": "Find the fact that anchors the sentence, then look for the candidate that contradicts it."
+    },
+    {
+      "id": "GAT-W6-F02",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "causality",
+      "replacement": "closed",
+      "passage": "The city **opened** the bridge to traffic because it had been **damaged** in the storm, and engineers needed time to **repair** the **cracks**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "opened",
+        "damaged",
+        "repair",
+        "cracks"
+      ],
+      "answer": 0,
+      "explanation": "A damaged bridge that needs repairs is closed, not opened. “opened” contradicts this meaning. A contextually appropriate replacement is “closed.”",
+      "distractors": {
+        "B": "“damaged” fits: the damage is the reason for the action.",
+        "C": "“repair” fits: repairs follow damage.",
+        "D": "“cracks” fits: cracks are the damage being repaired."
+      },
+      "strategy": "Decide what causes what; the inconsistent word breaks the cause-and-effect chain."
+    },
+    {
+      "id": "GAT-W6-F03",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "contradiction",
+      "replacement": "oldest",
+      "passage": "The **ancient** temple, built more than two thousand years ago, is one of the **newest** buildings in the **city** and attracts many **tourists**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "ancient",
+        "newest",
+        "city",
+        "tourists"
+      ],
+      "answer": 1,
+      "explanation": "A temple built over two thousand years ago is among the oldest buildings. “newest” contradicts this meaning. A contextually appropriate replacement is “oldest.”",
+      "distractors": {
+        "A": "“ancient” fits: it matches “more than two thousand years ago.”",
+        "C": "“city” fits: the temple is located in the city.",
+        "D": "“tourists” fits: old temples attract visitors."
+      },
+      "strategy": "Find the fact that anchors the sentence, then look for the candidate that contradicts it."
+    },
+    {
+      "id": "GAT-W6-F04",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "correct and incorrect word use",
+      "replacement": "extinguished",
+      "passage": "The firefighters **ignited** the blaze quickly, **saving** the old library from **destruction** and protecting its rare **books**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "ignited",
+        "saving",
+        "destruction",
+        "books"
+      ],
+      "answer": 0,
+      "explanation": "The firefighters stopped the fire and saved the library. “ignited” contradicts this meaning. A contextually appropriate replacement is “extinguished.”",
+      "distractors": {
+        "B": "“saving” fits: the library was saved.",
+        "C": "“destruction” fits: the library was saved from destruction.",
+        "D": "“books” fits: the books were protected."
+      },
+      "strategy": "Test each word’s exact meaning against what the sentence says happened."
+    },
+    {
+      "id": "GAT-W6-F05",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "contextual appropriateness",
+      "replacement": "forbids",
+      "passage": "The library asks visitors to speak **softly** so that others can **concentrate**, and it **encourages** loud **conversations** in the study rooms.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "softly",
+        "concentrate",
+        "encourages",
+        "conversations"
+      ],
+      "answer": 2,
+      "explanation": "The library wants quiet so that people can concentrate. “encourages” contradicts this meaning. A contextually appropriate replacement is “forbids.”",
+      "distractors": {
+        "A": "“softly” fits: quiet speech is requested.",
+        "B": "“concentrate” fits: quiet allows concentration.",
+        "D": "“conversations” fits: loud conversations are what a library would forbid."
+      },
+      "strategy": "Ask whether the word fits the situation and purpose described."
+    },
+    {
+      "id": "GAT-W6-F06",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "causality",
+      "replacement": "strong",
+      "passage": "The runner felt **weak** and ready on race morning because she had **trained** hard for months and **slept** well the night **before**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "weak",
+        "trained",
+        "slept",
+        "before"
+      ],
+      "answer": 0,
+      "explanation": "Hard training and good sleep would make the runner feel strong and ready. “weak” contradicts this meaning. A contextually appropriate replacement is “strong.”",
+      "distractors": {
+        "B": "“trained” fits: training is a reason she feels ready.",
+        "C": "“slept” fits: good sleep is another reason.",
+        "D": "“before” fits: the night before the race is the logical time for sleep to matter."
+      },
+      "strategy": "Decide what causes what; the inconsistent word breaks the cause-and-effect chain."
+    },
+    {
+      "id": "GAT-W6-F07",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "sequence",
+      "replacement": "September",
+      "passage": "Leila **planted** the seeds in April, **watered** them throughout the summer and **harvested** the ripe tomatoes in **March**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "planted",
+        "watered",
+        "harvested",
+        "March"
+      ],
+      "answer": 3,
+      "explanation": "The sentence follows the growing season in order: planting in spring, watering in summer, harvesting afterward. “March” contradicts this meaning. A contextually appropriate replacement is “September.”",
+      "distractors": {
+        "A": "“planted” fits: planting comes first.",
+        "B": "“watered” fits: watering continues during growth.",
+        "C": "“harvested” fits: harvesting comes last."
+      },
+      "strategy": "Check that the order of events (first, after, then, finally) is logical."
+    },
+    {
+      "id": "GAT-W6-F08",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "contrast",
+      "replacement": "quiet",
+      "passage": "Omar was unusually **chatty** at the meeting and hardly said a **word**, although he is normally very **talkative** with his **colleagues**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "chatty",
+        "word",
+        "talkative",
+        "colleagues"
+      ],
+      "answer": 0,
+      "explanation": "“Although” contrasts Omar’s usual talkativeness with his silence at the meeting. “chatty” contradicts this meaning. A contextually appropriate replacement is “quiet.”",
+      "distractors": {
+        "B": "“word” fits: “hardly said a word” describes his silence.",
+        "C": "“talkative” fits: it describes his usual behavior.",
+        "D": "“colleagues” fits: they are the people he usually talks to."
+      },
+      "strategy": "Signal words such as although, despite and but tell you which ideas must contrast."
+    },
+    {
+      "id": "GAT-W6-F09",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "critical thinking",
+      "replacement": "efficient",
+      "passage": "To **reduce** their electricity bill, the family replaced old bulbs with **wasteful** ones that use less **power** and **installed** solar panels.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "reduce",
+        "wasteful",
+        "power",
+        "installed"
+      ],
+      "answer": 1,
+      "explanation": "Every action in the sentence is meant to lower electricity costs. “wasteful” contradicts this meaning. A contextually appropriate replacement is “efficient.”",
+      "distractors": {
+        "A": "“reduce” fits: it states the goal.",
+        "C": "“power” fits: using less power lowers the bill.",
+        "D": "“installed” fits: solar panels reduce electricity costs."
+      },
+      "strategy": "Ask whether the claim logically follows from the evidence the sentence gives."
+    },
+    {
+      "id": "GAT-W6-F10",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "contrast",
+      "replacement": "difficult",
+      "passage": "The second test was so **simple** that only a few students **finished** it on time, even though the first test had been quite **easy** for **everyone**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "simple",
+        "finished",
+        "easy",
+        "everyone"
+      ],
+      "answer": 0,
+      "explanation": "“Even though” contrasts the easy first test with a second test that few could finish. “simple” contradicts this meaning. A contextually appropriate replacement is “difficult.”",
+      "distractors": {
+        "B": "“finished” fits: few students finishing shows the test was hard.",
+        "C": "“easy” fits: it describes the first test.",
+        "D": "“everyone” fits: the first test was easy for all students."
+      },
+      "strategy": "Signal words such as although, despite and but tell you which ideas must contrast."
+    },
+    {
+      "id": "GAT-W6-I01",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "contrast",
+      "replacement": "badly",
+      "passage": "Despite the team’s **careful** planning, the expedition went **smoothly**: storms **delayed** the climbers, and equipment **failures** forced them to turn back.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "careful",
+        "smoothly",
+        "delayed",
+        "failures"
+      ],
+      "answer": 1,
+      "explanation": "“Despite” careful planning, the expedition failed: storms and equipment failures stopped it. “smoothly” contradicts this meaning. A contextually appropriate replacement is “badly.”",
+      "distractors": {
+        "A": "“careful” fits: the planning is what makes the failure surprising.",
+        "C": "“delayed” fits: storms caused delays.",
+        "D": "“failures” fits: failures forced the team back."
+      },
+      "strategy": "Signal words such as although, despite and but tell you which ideas must contrast."
+    },
+    {
+      "id": "GAT-W6-I02",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "sequence",
+      "replacement": "examine",
+      "passage": "The archaeologists **dated** the pottery only after they had **cleaned** it, since dirt could **hide** the markings they needed to **ignore**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "dated",
+        "cleaned",
+        "hide",
+        "ignore"
+      ],
+      "answer": 3,
+      "explanation": "The pottery was cleaned first so that its markings could be studied. “ignore” contradicts this meaning. A contextually appropriate replacement is “examine.”",
+      "distractors": {
+        "A": "“dated” fits: dating comes after cleaning.",
+        "B": "“cleaned” fits: cleaning is the first step.",
+        "C": "“hide” fits: dirt would hide the markings."
+      },
+      "strategy": "Check that the order of events (first, after, then, finally) is logical."
+    },
+    {
+      "id": "GAT-W6-I03",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "general vs. specific",
+      "replacement": "narrower",
+      "passage": "Because a vehicle can be a car, a bus, a train or a bicycle, the term “**vehicle**” is more **general** than “**bicycle**,” which names a much **broader** category.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "vehicle",
+        "general",
+        "bicycle",
+        "broader"
+      ],
+      "answer": 3,
+      "explanation": "The opening clause shows that “vehicle” includes many kinds of transport, so it is the general term and “bicycle” is a narrower, specific type. “broader” contradicts this meaning. A contextually appropriate replacement is “narrower.”",
+      "distractors": {
+        "A": "“vehicle” fits: it is the general term defined by the opening clause.",
+        "B": "“general” fits: a word covering cars, buses, trains and bicycles is general.",
+        "C": "“bicycle” fits: it is one specific type of vehicle."
+      },
+      "strategy": "Decide which side of the sentence is general and which is specific; one candidate will sit on the wrong side."
+    },
+    {
+      "id": "GAT-W6-I04",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "correct and incorrect word use",
+      "replacement": "clear",
+      "passage": "The editor **praised** the article for its **clarity**, noting that even readers with no background in physics would find it **confusing** and easy to **follow**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "praised",
+        "clarity",
+        "confusing",
+        "follow"
+      ],
+      "answer": 2,
+      "explanation": "The editor praises the article because it is clear and easy to follow. “confusing” contradicts this meaning. A contextually appropriate replacement is “clear.”",
+      "distractors": {
+        "A": "“praised” fits: the editor approves of the article.",
+        "B": "“clarity” fits: clarity is the reason for the praise.",
+        "D": "“follow” fits: “easy to follow” matches clarity."
+      },
+      "strategy": "Test each word’s exact meaning against what the sentence says happened."
+    },
+    {
+      "id": "GAT-W6-I05",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "causality",
+      "replacement": "rose",
+      "passage": "The price of bread **fell** sharply after the drought **reduced** the wheat harvest and made flour **scarce** and **expensive**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "fell",
+        "reduced",
+        "scarce",
+        "expensive"
+      ],
+      "answer": 0,
+      "explanation": "A drought that makes flour scarce and expensive would push bread prices up. “fell” contradicts this meaning. A contextually appropriate replacement is “rose.”",
+      "distractors": {
+        "B": "“reduced” fits: the drought shrank the harvest.",
+        "C": "“scarce” fits: a smaller harvest means less flour.",
+        "D": "“expensive” fits: scarce flour costs more."
+      },
+      "strategy": "Decide what causes what; the inconsistent word breaks the cause-and-effect chain."
+    },
+    {
+      "id": "GAT-W6-I06",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "emphasis",
+      "replacement": "supported",
+      "passage": "The new law was **extremely** popular: **almost** every resident **opposed** it in the city’s **survey**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "extremely",
+        "almost",
+        "opposed",
+        "survey"
+      ],
+      "answer": 2,
+      "explanation": "The colon introduces evidence of the law’s popularity. “opposed” contradicts this meaning. A contextually appropriate replacement is “supported.”",
+      "distractors": {
+        "A": "“extremely” fits: it emphasizes popularity.",
+        "B": "“almost” fits: “almost every resident” shows wide approval.",
+        "D": "“survey” fits: the survey provides the evidence."
+      },
+      "strategy": "Emphasis words intensify a point; the wrong candidate weakens or reverses it."
+    },
+    {
+      "id": "GAT-W6-I07",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "contextual appropriateness",
+      "replacement": "calm",
+      "passage": "Speaking in a **harsh** tone, the doctor delivered the bad news **gently**, choosing her words **carefully** so that the patient would feel **reassured**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "harsh",
+        "gently",
+        "carefully",
+        "reassured"
+      ],
+      "answer": 0,
+      "explanation": "The doctor is gentle and careful so that the patient feels reassured. “harsh” contradicts this meaning. A contextually appropriate replacement is “calm.”",
+      "distractors": {
+        "B": "“gently” fits: it describes how she delivered the news.",
+        "C": "“carefully” fits: careful word choice shows sensitivity.",
+        "D": "“reassured” fits: reassurance is her goal."
+      },
+      "strategy": "Ask whether the word fits the situation and purpose described."
+    },
+    {
+      "id": "GAT-W6-I08",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "complementarity",
+      "replacement": "usually",
+      "passage": "Salt and pepper are called **complementary** seasonings because cooks **rarely** use them **together** in the same **dishes**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "complementary",
+        "rarely",
+        "together",
+        "dishes"
+      ],
+      "answer": 1,
+      "explanation": "Complementary seasonings are ones that go well together and are often used together. “rarely” contradicts this meaning. A contextually appropriate replacement is “usually.”",
+      "distractors": {
+        "A": "“complementary” fits: it names the relationship.",
+        "C": "“together” fits: complementary things are used together.",
+        "D": "“dishes” fits: the seasonings are used in the same dishes."
+      },
+      "strategy": "Complementary parts are different but complete each other."
+    },
+    {
+      "id": "GAT-W6-I09",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "continuation",
+      "replacement": "Impressing",
+      "passage": "**Disappointing** critics, the author’s second book **repeated** the success of her first novel and **sold** even more **copies**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "Disappointing",
+        "repeated",
+        "sold",
+        "copies"
+      ],
+      "answer": 0,
+      "explanation": "The second book continued the first book’s success. “Disappointing” contradicts this meaning. A contextually appropriate replacement is “Impressing.”",
+      "distractors": {
+        "B": "“repeated” fits: it continues the earlier success.",
+        "C": "“sold” fits: strong sales show success.",
+        "D": "“copies” fits: more copies sold means more success."
+      },
+      "strategy": "Continuation signals require the next idea to move in the same direction."
+    },
+    {
+      "id": "GAT-W6-I10",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "contrast",
+      "replacement": "faded",
+      "passage": "At first, the villagers **distrusted** the new well, but after they **tasted** its clean water, their **suspicion** quickly **grew**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "distrusted",
+        "tasted",
+        "suspicion",
+        "grew"
+      ],
+      "answer": 3,
+      "explanation": "“But” marks a change: tasting the clean water ended their distrust. “grew” contradicts this meaning. A contextually appropriate replacement is “faded.”",
+      "distractors": {
+        "A": "“distrusted” fits: it is their first attitude.",
+        "B": "“tasted” fits: tasting is the turning point.",
+        "C": "“suspicion” fits: suspicion is what changes."
+      },
+      "strategy": "Signal words such as although, despite and but tell you which ideas must contrast."
+    },
+    {
+      "id": "GAT-W6-A01",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "critical thinking",
+      "replacement": "persuasive",
+      "passage": "Her argument was **unconvincing** precisely because it was **meticulous**: every claim was **supported** by evidence, and no step in the reasoning was **skipped**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "unconvincing",
+        "meticulous",
+        "supported",
+        "skipped"
+      ],
+      "answer": 0,
+      "explanation": "“Precisely because” links the argument’s quality to its meticulous, well-supported reasoning. “unconvincing” contradicts this meaning. A contextually appropriate replacement is “persuasive.”",
+      "distractors": {
+        "B": "“meticulous” fits: careful thoroughness is the cause.",
+        "C": "“supported” fits: evidence for every claim shows care.",
+        "D": "“skipped” fits: no skipped steps shows thoroughness."
+      },
+      "strategy": "Ask whether the claim logically follows from the evidence the sentence gives."
+    },
+    {
+      "id": "GAT-W6-A02",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "absolute vs. qualified",
+      "replacement": "some",
+      "passage": "Because the study involved only twenty **participants**, the authors **cautiously** suggested that the drug **might** reduce symptoms in **every** patient.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "participants",
+        "cautiously",
+        "might",
+        "every"
+      ],
+      "answer": 3,
+      "explanation": "A small study leads the authors to a cautious, limited claim. “every” contradicts this meaning. A contextually appropriate replacement is “some.”",
+      "distractors": {
+        "A": "“participants” fits: the small number explains the caution.",
+        "B": "“cautiously” fits: it describes the qualified claim.",
+        "C": "“might” fits: it qualifies the claim."
+      },
+      "strategy": "Cautious sentences cannot contain absolute words; strong claims cannot rest on hedged evidence."
+    },
+    {
+      "id": "GAT-W6-A03",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "critical thinking",
+      "replacement": "considers",
+      "passage": "The historian’s account is **balanced**: she presents the king’s **achievements** alongside his **failures**, and she **dismisses** every criticism of his rule.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "balanced",
+        "achievements",
+        "failures",
+        "dismisses"
+      ],
+      "answer": 3,
+      "explanation": "A balanced account weighs both strengths and weaknesses fairly. “dismisses” contradicts this meaning. A contextually appropriate replacement is “considers.”",
+      "distractors": {
+        "A": "“balanced” fits: it is the claim the rest supports.",
+        "B": "“achievements” fits: one side of the record.",
+        "C": "“failures” fits: the other side of the record."
+      },
+      "strategy": "Ask whether the claim logically follows from the evidence the sentence gives."
+    },
+    {
+      "id": "GAT-W6-A04",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "causality",
+      "replacement": "succeeded",
+      "passage": "**Paradoxically**, the town’s campaign to **attract** tourists **failed** so completely that the resulting **crowds** began to drive visitors away.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "Paradoxically",
+        "attract",
+        "failed",
+        "crowds"
+      ],
+      "answer": 2,
+      "explanation": "The paradox is that success created crowds that discouraged visitors. “failed” contradicts this meaning. A contextually appropriate replacement is “succeeded.”",
+      "distractors": {
+        "A": "“Paradoxically” fits: it signals an unexpected result.",
+        "B": "“attract” fits: attracting tourists was the campaign’s aim.",
+        "D": "“crowds” fits: crowds are the result of success."
+      },
+      "strategy": "Decide what causes what; the inconsistent word breaks the cause-and-effect chain."
+    },
+    {
+      "id": "GAT-W6-A05",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "absolute vs. qualified",
+      "replacement": "unclear",
+      "passage": "The evidence **strongly** suggests a link between sleep and memory, but researchers **acknowledge** that the exact mechanism remains **certain** and requires further **investigation**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "strongly",
+        "acknowledge",
+        "certain",
+        "investigation"
+      ],
+      "answer": 2,
+      "explanation": "“But” qualifies the strong evidence: the mechanism is still not understood. “certain” contradicts this meaning. A contextually appropriate replacement is “unclear.”",
+      "distractors": {
+        "A": "“strongly” fits: the evidence for a link is strong.",
+        "B": "“acknowledge” fits: researchers admit a limitation.",
+        "D": "“investigation” fits: further study is needed because questions remain."
+      },
+      "strategy": "Cautious sentences cannot contain absolute words; strong claims cannot rest on hedged evidence."
+    },
+    {
+      "id": "GAT-W6-A06",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "general vs. specific",
+      "replacement": "vague",
+      "passage": "The committee’s statement was deliberately **ambiguous**: it offered only **precise** promises, avoided **specific** commitments and could be **interpreted** in many ways.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "ambiguous",
+        "precise",
+        "specific",
+        "interpreted"
+      ],
+      "answer": 1,
+      "explanation": "The statement was intentionally unclear and open to many interpretations. “precise” contradicts this meaning. A contextually appropriate replacement is “vague.”",
+      "distractors": {
+        "A": "“ambiguous” fits: it states the main idea.",
+        "C": "“specific” fits: avoiding specific commitments fits ambiguity.",
+        "D": "“interpreted” fits: many interpretations show ambiguity."
+      },
+      "strategy": "Decide which side of the sentence is general and which is specific; one candidate will sit on the wrong side."
+    },
+    {
+      "id": "GAT-W6-A07",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "contrast",
+      "replacement": "advantages",
+      "passage": "**Admittedly**, the new policy has some **drawbacks**; **nevertheless**, its **disadvantages** clearly outweigh its benefits, which is why the council adopted it.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "Admittedly",
+        "drawbacks",
+        "nevertheless",
+        "disadvantages"
+      ],
+      "answer": 3,
+      "explanation": "The sentence concedes some drawbacks but argues the policy is worth adopting. “disadvantages” contradicts this meaning. A contextually appropriate replacement is “advantages.”",
+      "distractors": {
+        "A": "“Admittedly” fits: it concedes a weakness.",
+        "B": "“drawbacks” fits: the conceded weakness.",
+        "C": "“nevertheless” fits: it turns from the concession to the main point."
+      },
+      "strategy": "Signal words such as although, despite and but tell you which ideas must contrast."
+    },
+    {
+      "id": "GAT-W6-A08",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "sequence",
+      "replacement": "gradually",
+      "passage": "Antibiotic resistance usually develops **suddenly**: bacteria that survive **repeated** exposure pass on their **defenses**, so each generation becomes harder to **kill**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "suddenly",
+        "repeated",
+        "defenses",
+        "kill"
+      ],
+      "answer": 0,
+      "explanation": "The colon explains a slow, generation-by-generation process. “suddenly” contradicts this meaning. A contextually appropriate replacement is “gradually.”",
+      "distractors": {
+        "B": "“repeated” fits: resistance builds through repeated exposure.",
+        "C": "“defenses” fits: surviving bacteria pass on defenses.",
+        "D": "“kill” fits: each generation is harder to kill."
+      },
+      "strategy": "Check that the order of events (first, after, then, finally) is logical."
+    },
+    {
+      "id": "GAT-W6-A09",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "emphasis",
+      "replacement": "central",
+      "passage": "The choice of setting is **peripheral** to the novel: it **shapes** the characters’ decisions, **drives** the main conflict and gives the story its **atmosphere**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "peripheral",
+        "shapes",
+        "drives",
+        "atmosphere"
+      ],
+      "answer": 0,
+      "explanation": "The colon lists ways the setting matters a great deal to the novel. “peripheral” contradicts this meaning. A contextually appropriate replacement is “central.”",
+      "distractors": {
+        "B": "“shapes” fits: the setting influences decisions.",
+        "C": "“drives” fits: the setting moves the conflict.",
+        "D": "“atmosphere” fits: the setting creates mood."
+      },
+      "strategy": "Emphasis words intensify a point; the wrong candidate weakens or reverses it."
+    },
+    {
+      "id": "GAT-W6-A10",
+      "exam": "GAT",
+      "week": 6,
+      "bank": "independent",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "complementarity",
+      "replacement": "confirms",
+      "passage": "The two studies **reinforce** each other: the first **identifies** a pattern in the data, and the second **contradicts** that pattern by explaining its **causes**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "reinforce",
+        "identifies",
+        "contradicts",
+        "causes"
+      ],
+      "answer": 2,
+      "explanation": "The studies support each other: one finds a pattern and the other explains it. “contradicts” contradicts this meaning. A contextually appropriate replacement is “confirms.”",
+      "distractors": {
+        "A": "“reinforce” fits: it states that the studies support each other.",
+        "B": "“identifies” fits: the first study finds the pattern.",
+        "D": "“causes” fits: explaining causes builds on the pattern."
+      },
+      "strategy": "Complementary parts are different but complete each other."
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "week": 3,
+  "title": "Reading Data and Dense Texts",
+  "status": "ready",
+  "sat": {
+    "domain": "Information and Ideas",
+    "skill": "Command of Evidence: Quantitative"
+  },
+  "gat": {
+    "domain": "Reading Comprehension",
+    "skill": "Reading Comprehension"
+  },
+  "objectives": [
+    "Read tables, bar charts and line graphs accurately, including titles, axes, units and legends.",
+    "Select data that support the exact claim — comparison, trend, threshold or “first time” — and recognize when data cannot prove a cause.",
+    "Analyze complex passages for main idea, purpose, relationships between paragraphs and the meaning of words in context."
+  ],
+  "diagnostic": {
+    "sat": "SAT-W3-D01",
+    "gat": "GAT-W3-D01"
+  },
+  "instruction": {
+    "sat": {
+      "title": "Command of Evidence: Quantitative",
+      "summary": "These questions pair a short text with a table, bar chart or line graph. The correct choice must be accurate according to the data AND must support (or weaken) the specific claim in the text. Many wrong choices are perfectly accurate — they simply answer a different question.",
+      "stems": [
+        "Which choice most effectively uses data from the graph / table to support the claim?",
+        "Which choice most effectively uses data from the table to complete the statement?",
+        "Which choice describes data from the graph that weaken the claim?",
+        "Which choice most logically completes the text? (data-based conclusion)"
+      ],
+      "strategy": [
+        {
+          "step": "Read the claim first",
+          "detail": "Decide what kind of claim it is: a comparison, a largest or smallest value, a trend, a change over time, a threshold (“more than twice”) or a cause."
+        },
+        {
+          "step": "Read the graphic carefully",
+          "detail": "Check the title, axis labels, units, scale and legend. Identify which series and which categories the claim is about."
+        },
+        {
+          "step": "Check accuracy",
+          "detail": "Verify every number in a choice against the data. One wrong value eliminates the choice."
+        },
+        {
+          "step": "Check relevance",
+          "detail": "Does the choice address the exact claim? “Every year” needs every year; “largest gap” needs every gap; “first time” needs the year before."
+        },
+        {
+          "step": "Separate correlation from causation",
+          "detail": "Two quantities rising together do not prove that one causes the other. Look for comparison groups and timing."
+        }
+      ],
+      "traps": [
+        {
+          "name": "True but irrelevant",
+          "desc": "An accurate number about the wrong category, series or year."
+        },
+        {
+          "name": "Misread value",
+          "desc": "Uses the wrong series, row or column — or confuses a value with a difference."
+        },
+        {
+          "name": "Endpoints only",
+          "desc": "Compares the first and last values when the claim describes every step of a trend."
+        },
+        {
+          "name": "Correlation as causation",
+          "desc": "Concludes that one variable causes another from a pattern alone."
+        },
+        {
+          "name": "Averages overgeneralized",
+          "desc": "Treats a group average as true for every individual in the group."
+        }
+      ]
+    },
+    "gat": {
+      "title": "Advanced Reading Comprehension",
+      "summary": "Week 3 GAT passages are longer and more academic, covering science, technology, economics, history and society. Each passage tests several skills: main idea, detail, author purpose, inference, relationships between paragraphs, words in context and evaluating conclusions.",
+      "stems": [
+        "Which of the following best summarizes / expresses the main idea of the passage?",
+        "The main purpose of paragraph 3 is to…",
+        "The word “X” in paragraph 2 is closest in meaning to…",
+        "What is the relationship between paragraph 3 and paragraph 4?",
+        "Which conclusion is best supported…? / Which finding would most strengthen…?",
+        "The author’s attitude toward X can best be described as…"
+      ],
+      "strategy": [
+        {
+          "step": "Map each paragraph’s job",
+          "detail": "Label paragraphs by function — claim, explanation, example, counterpoint, problem, solution — not just by topic."
+        },
+        {
+          "step": "Track signal words",
+          "detail": "However, even so, for this reason, not… but and none of this means… show how ideas relate and where the author’s view appears."
+        },
+        {
+          "step": "Predict word meanings from context",
+          "detail": "Cover the choices, find clues in the surrounding sentences, predict a word, then substitute each choice."
+        },
+        {
+          "step": "Ask why for purpose questions",
+          "detail": "Ask “Why did the author include this?” Purpose answers start with verbs: explain, correct, illustrate, qualify, propose."
+        },
+        {
+          "step": "Keep conclusions within the evidence",
+          "detail": "Best-supported conclusions match the author’s qualifiers (“may”, “remains uncertain”) and do not extend to “all” or “always”."
+        }
+      ],
+      "traps": [
+        {
+          "name": "Right detail, wrong paragraph",
+          "desc": "The answer is true of the passage but not of the paragraph the question names."
+        },
+        {
+          "name": "Familiar meaning",
+          "desc": "For vocabulary, the most common meaning of a word is often not its meaning in context."
+        },
+        {
+          "name": "One-sided summary",
+          "desc": "In balanced passages, summaries that present only benefits or only problems are incomplete."
+        },
+        {
+          "name": "Ignored qualifiers",
+          "desc": "Overstating the author’s tone or certainty — calling cautious interest “enthusiasm”."
+        }
+      ]
+    }
+  },
+  "modeled": {
+    "sat": [
+      "SAT-W3-M01",
+      "SAT-W3-M02"
+    ],
+    "gat": [
+      "GAT-W3-M01",
+      "GAT-W3-M02"
+    ]
+  },
+  "guided": {
+    "sat": [
+      "SAT-W3-G01",
+      "SAT-W3-G02",
+      "SAT-W3-G03",
+      "SAT-W3-G04",
+      "SAT-W3-G05"
+    ],
+    "gat": [
+      "GAT-W3-G01",
+      "GAT-W3-G02",
+      "GAT-W3-G03",
+      "GAT-W3-G04",
+      "GAT-W3-G05"
+    ],
+    "defaultSelection": [
+      "SAT-W3-G02",
+      "SAT-W3-G04",
+      "GAT-W3-G01",
+      "GAT-W3-G03",
+      "GAT-W3-G04"
+    ]
+  },
+  "independent": {
+    "note": "Each pathway contains 30 questions (10 Foundation, 10 Intermediate, 10 Advanced). Students complete what they can in class and continue at home; progress is saved on their own browser."
+  },
+  "review": {
+    "recap": [
+      "Claim first, graph second: decide what the evidence has to show before you read the numbers.",
+      "Accurate is not enough — the data must match the exact claim.",
+      "“Every”, “largest”, “first time” and “more than twice” each need a specific kind of evidence.",
+      "For dense passages, map each paragraph’s job and follow the signal words."
+    ],
+    "misconceptions": [
+      {
+        "myth": "If every number in a choice is correct, the choice is correct.",
+        "fix": "Most wrong answers on these questions are accurate. They fail because they do not address the claim."
+      },
+      {
+        "myth": "The largest value and the largest change are the same thing.",
+        "fix": "A category can have the biggest value but the smallest increase. Calculate differences when the claim is about change."
+      },
+      {
+        "myth": "When two things rise together, one must cause the other.",
+        "fix": "A third factor may drive both. Data show causation only with fair comparisons and the right timing."
+      },
+      {
+        "myth": "Words in context mean what they usually mean.",
+        "fix": "Always check the surrounding sentences: “jammed” can mean blocked, not crowded."
+      }
+    ],
+    "exit": {
+      "sat": "SAT-W3-X01",
+      "gat": "GAT-W3-X01"
+    }
+  },
+  "teacher": {
+    "stages": [
+      {
+        "stage": "Diagnostic & Objectives",
+        "minutes": 5,
+        "notes": "Display the SAT diagnostic table. Ask students to state the claim in their own words before voting. Use the GAT diagnostic (paragraph relationships) if time allows. Read the objectives aloud."
+      },
+      {
+        "stage": "Expert Modeling",
+        "minutes": 10,
+        "notes": "SAT model 1: let students calculate the four gaps on mini-whiteboards before revealing step 3 (television is a close second). SAT model 2: ask why the comparison town matters. GAT: model purpose (M01) and word in context (M02) with explicit prediction before the choices."
+      },
+      {
+        "stage": "Guided Practice",
+        "minutes": 10,
+        "notes": "Choose 3–5 questions in the Teacher Panel. G04 (correlation vs. causation) is a strong discussion item. Insist on the number or sentence that proves each answer."
+      },
+      {
+        "stage": "Independent Practice",
+        "minutes": 15,
+        "notes": "Students choose a path (Question Bank → Week 3) or use printed worksheets; charts print in black and white with patterns and value labels. Suggest 6–8 questions in class."
+      },
+      {
+        "stage": "Performance Review",
+        "minutes": 5,
+        "notes": "Review the recap and misconceptions. Students answer the exit challenge individually on paper before you reveal it."
+      }
+    ]
+  }
+}

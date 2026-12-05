@@ -1,0 +1,802 @@
+{
+  "meta": { "exam": "GAT", "week": 1, "skill": "Main Ideas and Supporting Details", "note": "Original GAT-style verbal reasoning items written for New Vision Schools. Not official Qiyas/ETEC material." },
+  "passages": [
+    {
+      "id": "GAT-W1-PD", "title": "Falconry in Arabia",
+      "text": "Falconry has been practiced in the Arabian Peninsula for thousands of years. In the past, Bedouin hunters trained falcons to catch birds and small animals, providing food in a harsh environment.\n\nToday, falconry is no longer necessary for survival, yet it remains an important part of cultural life: falcons are featured in festivals and competitions, and specialized hospitals care for them. In 2010, UNESCO added falconry to its list of the Intangible Cultural Heritage of Humanity."
+    },
+    {
+      "id": "GAT-W1-PM", "title": "The Forgetting Curve",
+      "text": "In the 1880s, the German psychologist Hermann Ebbinghaus conducted a series of experiments on his own memory. He memorized lists of nonsense syllables, such as “DAX” and “BUP,” and then tested himself after different intervals of time. By using meaningless syllables, he hoped to measure memory without the influence of prior knowledge.\n\nHis results showed a clear pattern. Much of what he had learned was forgotten within the first day, after which the rate of forgetting slowed considerably. Plotted on a graph, this decline became known as the forgetting curve.\n\nEbbinghaus also discovered that reviewing material changes the shape of this curve. Each time he relearned a list, he needed less effort than before, and the information faded more slowly afterward. Modern educators apply this finding when they advise students to review new material within a day of learning it and then again at increasing intervals, a technique often called spaced repetition."
+    },
+    {
+      "id": "GAT-W1-PG", "title": "The Travels of Ibn Battuta",
+      "text": "In 1325, a twenty-one-year-old scholar named Ibn Battuta left his home in Tangier, Morocco, intending to perform the pilgrimage to Makkah. He could not have known that he would not return home for nearly a quarter of a century, or that his journeys would eventually take him across much of the known world.\n\nAfter completing the pilgrimage, Ibn Battuta continued traveling. Over the following decades, he visited East Africa, Persia, Anatolia, Central Asia, India, and China, as well as many lands in between. Because he was trained in Islamic law, he was often welcomed by rulers and sometimes appointed as a judge, which allowed him to support himself during his long years abroad.\n\nWhen he finally settled in Morocco, the sultan asked him to describe his travels. A writer named Ibn Juzayy recorded his account, which became known as the Rihla. Although historians note that some passages may contain exaggerations or borrowed material, the Rihla remains a valuable source of information about the societies, customs, and trade networks of the fourteenth century."
+    },
+    {
+      "id": "GAT-W1-P1", "title": "The Camel",
+      "text": "For thousands of years, camels have made it possible for people to live and travel in the deserts of Arabia and North Africa. Few animals are as well suited to hot, dry environments.\n\nContrary to a common belief, a camel’s hump does not store water. Instead, it stores fat, which the camel can use for energy when food is scarce. Camels also lose very little water through their bodies, and they can drink a large amount of water quickly when they find it.\n\nOther features protect camels from heat and sand. Their thick eyelashes and closable nostrils keep out blowing sand, and their wide, padded feet help them walk across soft ground without sinking. Together, these adaptations explain why the camel has long been called the “ship of the desert.”"
+    },
+    {
+      "id": "GAT-W1-P2", "title": "Students as Volunteers",
+      "text": "Many secondary schools encourage students to volunteer in their communities, whether by tutoring younger children, helping at food banks, or taking part in environmental clean-ups. Although volunteering is unpaid, students often find that they gain a great deal from it.\n\nOne benefit is the development of practical skills. Volunteers learn to work in teams, communicate with people of different ages, and solve problems when plans do not go as expected. These skills are useful in university and in almost any career.\n\nVolunteering can also help students explore their interests. A student who helps at a hospital may discover a passion for medicine, while another who organizes a charity event may find that she enjoys planning and leadership. Finally, volunteering strengthens communities by connecting people who might otherwise never meet."
+    },
+    {
+      "id": "GAT-W1-P3", "title": "The Journey of Paper",
+      "text": "Paper is so common today that it is easy to forget it was once a rare and valuable invention. According to Chinese tradition, a court official named Cai Lun improved the process of papermaking around the year 105 CE, using materials such as tree bark, old rags, and fishing nets. Archaeological finds suggest that simpler forms of paper existed even earlier, but Cai Lun’s methods helped make paper more practical to produce.\n\nFor several centuries, the techniques of papermaking remained largely within East Asia. By the eighth century, however, paper was being produced in Samarkand in Central Asia, and soon afterward a paper mill was established in Baghdad. Paper was cheaper and easier to produce than parchment, which was made from animal skins, and its spread supported the growth of libraries, government record-keeping, and scholarship across the Islamic world.\n\nFrom the Middle East and North Africa, papermaking eventually reached Spain and Italy, and from there it spread throughout Europe. When the printing press appeared in the fifteenth century, a reliable supply of paper was already available — an essential condition for the rapid spread of printed books."
+    },
+    {
+      "id": "GAT-W1-P4", "title": "Noise in the City",
+      "text": "When people think of pollution, they usually picture smoke or litter. Noise, however, is also a form of pollution, and in large cities it is almost constant. Traffic, construction, aircraft, and crowded public spaces combine to produce sound levels that many residents no longer even notice.\n\nNot noticing noise does not mean being unaffected by it. Health organizations have linked long-term exposure to loud environmental noise with disturbed sleep and increased stress. Students in noisy schools may also find it harder to concentrate, particularly on tasks that require careful reading or listening.\n\nHumans are not the only ones affected. Researchers have observed that some birds living in cities sing at higher pitches or at different times of day than birds of the same species in quieter areas, apparently so that their songs can be heard above the noise. Recognizing these effects, some cities have begun planting trees, building sound barriers, and setting limits on nighttime construction."
+    },
+    {
+      "id": "GAT-W1-P5", "title": "Attention in a Digital Age",
+      "text": "Many of the digital tools people use every day are designed to capture as much of their attention as possible. Notifications, endlessly scrolling feeds, and automatically playing videos are not accidental features; they reflect business models in which a user’s time is a valuable resource. Critics argue that these designs make it difficult for people to focus on demanding tasks such as studying, reading long texts, or holding uninterrupted conversations.\n\nSome respond to this concern by recommending a complete retreat from technology — deleting social media accounts or abandoning smartphones altogether. For most people, however, such a solution is neither practical nor desirable. Digital tools are deeply woven into education, work, and family life, and they provide genuine benefits, from instant access to information to easy communication with distant relatives.\n\nA more realistic approach is to use technology deliberately rather than reflexively. This might mean turning off nonessential notifications, setting specific times for checking messages, or keeping phones out of reach during periods of concentrated work. The goal is not to reject digital tools but to ensure that they serve the user’s purposes, rather than the other way around."
+    },
+    {
+      "id": "GAT-W1-P6", "title": "Desalination in the Gulf",
+      "text": "Few regions depend on desalination as heavily as the Arabian Gulf. With limited rainfall and scarce groundwater, countries such as Saudi Arabia, the United Arab Emirates, and Kuwait rely on removing salt from seawater to supply much of the drinking water used by their growing cities. Without desalination plants, modern urban life in much of the region would be difficult to sustain.\n\nDesalination, however, carries significant costs. Traditional thermal methods, which boil seawater and collect the vapor, require large amounts of energy, much of which has historically come from fossil fuels. The process also produces brine — highly concentrated salt water — that is usually returned to the sea, where it can raise local salinity and affect marine organisms near the discharge points.\n\nIn response, engineers and policymakers have pursued several improvements. Many newer plants use reverse osmosis, which pushes seawater through fine membranes and generally requires less energy than thermal methods. Others are experimenting with solar power and with ways to dilute or reuse brine. These developments suggest that the question facing the region is not whether to rely on desalination, but how to make that reliance more sustainable."
+    },
+    {
+      "id": "GAT-W1-PX", "title": "Beyond Recycling",
+      "text": "Recycling is often presented as the most important action individuals can take to reduce waste. Recycling is certainly useful, but it requires energy to collect, sort, and process materials, and some items can be recycled only a limited number of times.\n\nFor this reason, many environmental experts describe recycling as the last of three steps: first reduce the amount of material you use, then reuse items whenever possible, and only then recycle what remains."
+    }
+  ],
+  "questions": [
+    {
+      "id": "GAT-W1-D01", "exam": "GAT", "week": 1, "bank": "diagnostic", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-PD",
+      "stem": "Which of the following best states the main idea of the passage?",
+      "choices": [
+        "Falcons are difficult to train because they live in harsh environments.",
+        "Bedouin hunters depended on falcons more than on any other animal.",
+        "Falcon hospitals are the most important development in modern falconry.",
+        "Falconry has changed from a means of survival into a valued cultural tradition."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 1 describes falconry’s past role in providing food; paragraph 2 explains that it is “no longer necessary for survival, yet it remains an important part of cultural life.” Choice D connects both paragraphs.",
+      "distractors": {
+        "A": "The passage says hunters lived in a harsh environment; it says nothing about falcons being difficult to train.",
+        "B": "No comparison with other animals is made.",
+        "C": "Hospitals are one supporting detail, and nothing ranks them as most important."
+      },
+      "strategy": "A main idea must cover every paragraph. Summarize each paragraph in a few words, then join them.",
+      "evidence": ["providing food in a harsh environment", "no longer necessary for survival, yet it remains an important part of cultural life"]
+    },
+    {
+      "id": "GAT-W1-M01", "exam": "GAT", "week": 1, "bank": "modeled", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-PM",
+      "stem": "Which of the following is the best title for the passage?",
+      "choices": [
+        "The Life of Hermann Ebbinghaus",
+        "Why Nonsense Syllables Are Hard to Remember",
+        "How Memory Fades and How Review Slows Forgetting",
+        "Modern Methods for Teaching Psychology"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 1 introduces Ebbinghaus’s memory experiments, paragraph 2 describes the forgetting curve, and paragraph 3 explains how review slows forgetting. Choice C covers both key findings — forgetting and the effect of review.",
+      "distractors": {
+        "A": "Too broad and off-focus: the passage describes one set of experiments, not Ebbinghaus’s life.",
+        "B": "Too narrow and distorted: nonsense syllables are the method, not the subject, and the passage does not claim they are especially hard to remember.",
+        "D": "Off-topic: the passage is about memory, not about teaching psychology."
+      },
+      "strategy": "A best title is a main idea in a few words. Test each title against every paragraph: if one paragraph does not fit, reject the title.",
+      "evidence": ["conducted a series of experiments on his own memory", "this decline became known as the forgetting curve", "reviewing material changes the shape of this curve"],
+      "steps": [
+        { "title": "Identify the question type", "text": "“Best title” is a main-idea question in disguise. The title must fit the whole passage — not just the first paragraph, and not a single example.", "highlight": [] },
+        { "title": "Build a paragraph map", "text": "Read the topic sentence of each paragraph and label it. P1: the experiment. P2: the forgetting curve. P3: review slows forgetting.", "highlight": ["conducted a series of experiments on his own memory", "His results showed a clear pattern.", "reviewing material changes the shape of this curve"] },
+        { "title": "Predict an umbrella title", "text": "Join the labels: “How we forget, and how review helps.” Any correct title must include both forgetting and review.", "highlight": ["Much of what he had learned was forgotten within the first day", "the information faded more slowly afterward"] },
+        { "title": "Eliminate titles that fail the paragraph test", "text": "A (a biography) fails P2 and P3. B focuses only on the method in P1 and adds a claim the passage never makes. D does not match any paragraph.", "highlight": [], "eliminate": [0, 1, 3] },
+        { "title": "Confirm and extract the strategy", "text": "C fits all three paragraphs. Strategy: Map → Predict → Test. A title that fits only one paragraph is too narrow; a title that goes beyond the passage is too broad.", "highlight": [], "highlightChoices": [2] }
+      ]
+    },
+    {
+      "id": "GAT-W1-M02", "exam": "GAT", "week": 1, "bank": "modeled", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-PM",
+      "stem": "The author mentions the advice that students review new material “within a day of learning it” in order to ______.",
+      "choices": [
+        "show how Ebbinghaus’s findings are applied in education today",
+        "argue that Ebbinghaus’s experiments were poorly designed",
+        "explain why Ebbinghaus chose to use nonsense syllables",
+        "suggest that students forget less than Ebbinghaus did"
+      ],
+      "answer": 0,
+      "explanation": "The sentence begins “Modern educators apply this finding,” so the advice is an example of Ebbinghaus’s research being used in education. Choice A states this function.",
+      "distractors": {
+        "B": "The passage presents the experiments neutrally and never criticizes their design.",
+        "C": "The reason for nonsense syllables is given in paragraph 1 and is unrelated to this advice.",
+        "D": "The passage makes no comparison between students and Ebbinghaus."
+      },
+      "strategy": "For “in order to” questions, ask what the detail is doing in its paragraph, not what it says.",
+      "evidence": ["Modern educators apply this finding"],
+      "steps": [
+        { "title": "Identify the question type", "text": "“The author mentions X in order to…” asks about the purpose of a supporting detail. You need its job in the paragraph, not just its meaning.", "highlight": [] },
+        { "title": "Locate the detail and its signal", "text": "The phrase appears at the end of paragraph 3. The words just before it — “Modern educators apply this finding” — explain why it is there.", "highlight": ["Modern educators apply this finding", "within a day of learning it"] },
+        { "title": "Connect it to the paragraph’s main point", "text": "Paragraph 3 is about how review slows forgetting. The advice is a present-day application of that finding.", "highlight": ["reviewing material changes the shape of this curve"] },
+        { "title": "Predict and eliminate", "text": "Prediction: “to show a real-world use of the finding.” B adds criticism the passage never makes. C refers to paragraph 1. D invents a comparison.", "highlight": [], "eliminate": [1, 2, 3] },
+        { "title": "Confirm and extract the strategy", "text": "A matches the prediction. Strategy: purpose questions are usually answered by the words immediately surrounding the detail — look for signals such as “apply,” “for example” or “however.”", "highlight": ["Modern educators apply this finding"], "highlightChoices": [0] }
+      ]
+    },
+    {
+      "id": "GAT-W1-G01", "exam": "GAT", "week": 1, "bank": "guided", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-PG",
+      "stem": "The passage is mainly about ______.",
+      "choices": [
+        "the history of the pilgrimage to Makkah",
+        "Ibn Battuta’s extensive travels and the account that preserved them",
+        "the rulers who governed Morocco in the fourteenth century",
+        "the dangers of traveling in the medieval world"
+      ],
+      "answer": 1,
+      "explanation": "Paragraphs 1 and 2 describe Ibn Battuta’s long journeys, and paragraph 3 explains how they were recorded in the Rihla. Choice B covers both.",
+      "distractors": {
+        "A": "The pilgrimage is only the starting point of his journey.",
+        "C": "The sultan appears in one sentence; Moroccan rulers are not the topic.",
+        "D": "Dangers of travel are never discussed."
+      },
+      "strategy": "Check that your answer includes the topic of the final paragraph, not just the first.",
+      "evidence": ["his journeys would eventually take him across much of the known world", "which became known as the Rihla"]
+    },
+    {
+      "id": "GAT-W1-G02", "exam": "GAT", "week": 1, "bank": "guided", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-PG",
+      "stem": "According to the passage, how was Ibn Battuta able to support himself during his travels?",
+      "choices": [
+        "He worked as a merchant trading goods between China and India.",
+        "He received regular payments from the sultan of Morocco.",
+        "He sold copies of the Rihla to the rulers he visited.",
+        "His training in Islamic law led to appointments such as judge."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 states that his training in Islamic law meant he was “sometimes appointed as a judge, which allowed him to support himself.” Choice D paraphrases this.",
+      "distractors": {
+        "A": "Trade is mentioned only as a topic of the Rihla, not as his work.",
+        "B": "The sultan appears only after Ibn Battuta returned home.",
+        "C": "The Rihla was recorded after his travels ended, so he could not have sold it during them."
+      },
+      "strategy": "Scan for the question’s key idea (“support himself”) and read the full sentence around it.",
+      "evidence": ["sometimes appointed as a judge, which allowed him to support himself"]
+    },
+    {
+      "id": "GAT-W1-G03", "exam": "GAT", "week": 1, "bank": "guided", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-PG",
+      "stem": "According to the passage, the Rihla provides information about all of the following EXCEPT ______.",
+      "choices": [
+        "the military strategies of fourteenth-century armies",
+        "the customs of fourteenth-century societies",
+        "the trade networks of the fourteenth century",
+        "the societies of the fourteenth century"
+      ],
+      "answer": 0,
+      "explanation": "The final sentence lists “the societies, customs, and trade networks of the fourteenth century.” Military strategies are not mentioned, so choice A is the exception.",
+      "distractors": {
+        "B": "Customs are listed in the final sentence.",
+        "C": "Trade networks are listed in the final sentence.",
+        "D": "Societies are listed in the final sentence."
+      },
+      "strategy": "For EXCEPT/NOT questions, find the list in the passage and tick off three choices. The one you cannot tick is the answer.",
+      "evidence": ["the societies, customs, and trade networks of the fourteenth century"]
+    },
+    {
+      "id": "GAT-W1-G04", "exam": "GAT", "week": 1, "bank": "guided", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-PG",
+      "stem": "The phrase “nearly a quarter of a century” in paragraph 1 emphasizes ______.",
+      "choices": [
+        "how young Ibn Battuta was when he left Tangier",
+        "how quickly Ibn Battuta completed the pilgrimage",
+        "how much longer his journey lasted than he originally intended",
+        "how difficult it was to travel from Morocco to Makkah"
+      ],
+      "answer": 2,
+      "explanation": "Ibn Battuta set out intending to make the pilgrimage, but “he could not have known” he would be away for nearly twenty-five years. The phrase stresses the gap between his plan and what happened. Choice C states this.",
+      "distractors": {
+        "A": "His age is given separately (“twenty-one-year-old”); this phrase describes the length of his absence.",
+        "B": "The phrase concerns his whole absence, not the speed of the pilgrimage.",
+        "D": "Difficulty of travel is not discussed."
+      },
+      "strategy": "Read the whole sentence around a quoted phrase: words like “could not have known” reveal its purpose.",
+      "evidence": ["intending to perform the pilgrimage to Makkah", "He could not have known that he would not return home for nearly a quarter of a century"]
+    },
+    {
+      "id": "GAT-W1-G05", "exam": "GAT", "week": 1, "bank": "guided", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-PG",
+      "stem": "It can be understood from paragraph 3 that historians regard the Rihla as ______.",
+      "choices": [
+        "entirely reliable in every detail",
+        "a work of fiction with little historical value",
+        "less useful than other fourteenth-century sources",
+        "valuable despite some possible inaccuracies"
+      ],
+      "answer": 3,
+      "explanation": "The sentence uses a concession: “Although historians note that some passages may contain exaggerations…, the Rihla remains a valuable source.” Choice D captures both parts of this balanced view.",
+      "distractors": {
+        "A": "Historians note possible exaggerations, so they do not see it as entirely reliable.",
+        "B": "The passage calls it “a valuable source,” not fiction.",
+        "C": "No comparison with other sources is made."
+      },
+      "strategy": "“Although X, Y” signals a balanced view. The correct answer keeps both the limitation (X) and the main judgment (Y).",
+      "evidence": ["Although historians note that some passages may contain exaggerations or borrowed material, the Rihla remains a valuable source"]
+    },
+    {
+      "id": "GAT-W1-F01", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-P1",
+      "stem": "The passage is mainly about ______.",
+      "choices": [
+        "the features that help camels survive in desert environments",
+        "the history of trade routes across Arabia and North Africa",
+        "the different kinds of food that camels eat",
+        "the reasons people stopped traveling by camel"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 1 says camels are well suited to deserts, and paragraphs 2 and 3 describe the features that make this possible. Choice A summarizes the passage.",
+      "distractors": {
+        "B": "Travel is mentioned, but trade routes are not discussed.",
+        "C": "Food is mentioned only in connection with stored fat; types of food are not described.",
+        "D": "The passage never says people stopped traveling by camel."
+      },
+      "strategy": "Look for the sentence that the rest of the passage explains — here, “Few animals are as well suited to hot, dry environments.”",
+      "evidence": ["Few animals are as well suited to hot, dry environments", "these adaptations explain why"]
+    },
+    {
+      "id": "GAT-W1-F02", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-P1",
+      "stem": "According to the passage, a camel’s hump stores ______.",
+      "choices": [
+        "water for long journeys",
+        "extra muscle for carrying loads",
+        "fat that can be used for energy",
+        "heat absorbed during the day"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 2 states that the hump “stores fat, which the camel can use for energy when food is scarce.” Choice C restates this.",
+      "distractors": {
+        "A": "This is the “common belief” the passage corrects: the hump does not store water.",
+        "B": "Muscle is not mentioned.",
+        "D": "Heat storage is not mentioned."
+      },
+      "strategy": "Beware of answers that repeat a belief the passage rejects.",
+      "evidence": ["it stores fat, which the camel can use for energy when food is scarce"]
+    },
+    {
+      "id": "GAT-W1-F03", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-P1",
+      "stem": "Which of the following is NOT mentioned in the passage as a feature that helps camels cope with sand?",
+      "choices": [
+        "thick eyelashes",
+        "a thick coat of fur",
+        "closable nostrils",
+        "wide, padded feet"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 3 mentions eyelashes and nostrils that keep out blowing sand, and wide, padded feet for walking on soft ground. A thick coat of fur is never mentioned.",
+      "distractors": {
+        "A": "Thick eyelashes are mentioned in paragraph 3.",
+        "C": "Closable nostrils are mentioned in paragraph 3.",
+        "D": "Wide, padded feet are mentioned in paragraph 3 (for walking on soft, sandy ground)."
+      },
+      "strategy": "For NOT questions, verify each choice in the passage. Do not rely on what you know about camels.",
+      "evidence": ["Their thick eyelashes and closable nostrils keep out blowing sand", "their wide, padded feet"]
+    },
+    {
+      "id": "GAT-W1-F04", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-P1",
+      "stem": "The author mentions “a common belief” in paragraph 2 in order to ______.",
+      "choices": [
+        "show that most people understand camels well",
+        "explain why camels need to drink often",
+        "describe how camels find water in the desert",
+        "correct a widespread misunderstanding about camels"
+      ],
+      "answer": 3,
+      "explanation": "“Contrary to a common belief” introduces the correction that the hump stores fat, not water. Choice D describes this purpose.",
+      "distractors": {
+        "A": "The opposite: the phrase introduces something many people get wrong.",
+        "B": "The passage says camels lose little water and can drink a lot quickly, not that they drink often.",
+        "C": "How camels find water is not explained."
+      },
+      "strategy": "“Contrary to…” almost always introduces a correction of a mistaken idea.",
+      "evidence": ["Contrary to a common belief, a camel’s hump does not store water"]
+    },
+    {
+      "id": "GAT-W1-F05", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-P1",
+      "stem": "Which of the following is the best title for the passage?",
+      "choices": [
+        "Camels Drink Water Quickly",
+        "Animals of Arabia and North Africa",
+        "The Camel: Built for the Desert",
+        "How to Ride a Camel Safely"
+      ],
+      "answer": 2,
+      "explanation": "The passage explains how camels’ features suit them to the desert. Choice C fits every paragraph.",
+      "distractors": {
+        "A": "Too narrow: this is one detail from paragraph 2.",
+        "B": "Too broad: the passage discusses only camels.",
+        "D": "Off-topic: riding is not discussed."
+      },
+      "strategy": "Sort title choices into too narrow, too broad and off-topic; the one that remains is usually correct.",
+      "evidence": ["Few animals are as well suited to hot, dry environments"]
+    },
+    {
+      "id": "GAT-W1-F06", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-P2",
+      "stem": "What is the main idea of the passage?",
+      "choices": [
+        "Students should be paid for the work they do as volunteers.",
+        "Volunteering offers students several important benefits while also helping communities.",
+        "Food banks depend mainly on secondary school students.",
+        "Volunteering is required for admission to most universities."
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 1 says students “gain a great deal” from volunteering, and paragraphs 2 and 3 list the benefits — skills, exploring interests, and stronger communities. Choice B summarizes them.",
+      "distractors": {
+        "A": "The passage notes volunteering is unpaid but never argues students should be paid.",
+        "C": "Food banks are one example; the passage does not say they depend on students.",
+        "D": "University admission requirements are not mentioned."
+      },
+      "strategy": "When a passage lists benefits, the main idea names the benefits as a group.",
+      "evidence": ["students often find that they gain a great deal from it"]
+    },
+    {
+      "id": "GAT-W1-F07", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-P2",
+      "stem": "According to the passage, which of the following skills can students develop through volunteering?",
+      "choices": [
+        "speaking several foreign languages",
+        "using advanced computer software",
+        "managing financial investments",
+        "working in teams and solving problems"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 states that volunteers “learn to work in teams… and solve problems.” Choice D matches.",
+      "distractors": {
+        "A": "Foreign languages are not mentioned.",
+        "B": "Computer software is not mentioned.",
+        "C": "Financial investments are not mentioned."
+      },
+      "strategy": "Detail questions are answered in one specific place — find it before you look at the choices.",
+      "evidence": ["Volunteers learn to work in teams", "solve problems when plans do not go as expected"]
+    },
+    {
+      "id": "GAT-W1-F08", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-P2",
+      "stem": "The example of the student who helps at a hospital is used to show that volunteering can ______.",
+      "choices": [
+        "help students discover their interests",
+        "prepare students for difficult medical exams",
+        "replace the need for university study",
+        "connect students with people from other countries"
+      ],
+      "answer": 0,
+      "explanation": "The example follows the topic sentence “Volunteering can also help students explore their interests.” It illustrates that point, so choice A is correct.",
+      "distractors": {
+        "B": "Medical exams are not mentioned.",
+        "C": "The passage says the skills are useful in university; it never suggests replacing university.",
+        "D": "People from other countries are not mentioned."
+      },
+      "strategy": "An example supports the sentence right before it. Read the topic sentence of the example’s paragraph.",
+      "evidence": ["Volunteering can also help students explore their interests"]
+    },
+    {
+      "id": "GAT-W1-F09", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-P2",
+      "stem": "Which of the following is NOT mentioned as a type of volunteer activity?",
+      "choices": [
+        "tutoring younger children",
+        "helping at food banks",
+        "building houses",
+        "taking part in environmental clean-ups"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 1 lists tutoring, food banks and environmental clean-ups. Building houses is not mentioned.",
+      "distractors": {
+        "A": "Mentioned in paragraph 1.",
+        "B": "Mentioned in paragraph 1.",
+        "D": "Mentioned in paragraph 1."
+      },
+      "strategy": "Find the list, tick off each item, and choose the one left over.",
+      "evidence": ["tutoring younger children, helping at food banks, or taking part in environmental clean-ups"]
+    },
+    {
+      "id": "GAT-W1-F10", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Foundation", "passageId": "GAT-W1-P2",
+      "stem": "According to paragraph 3, volunteering strengthens communities by ______.",
+      "choices": [
+        "connecting people who might otherwise never meet",
+        "raising money for local governments",
+        "reducing the number of students in schools",
+        "encouraging people to move to new neighborhoods"
+      ],
+      "answer": 0,
+      "explanation": "The final sentence says volunteering “strengthens communities by connecting people who might otherwise never meet.” Choice A repeats this exactly.",
+      "distractors": {
+        "B": "Fundraising for governments is not mentioned.",
+        "C": "This is not mentioned and makes no sense in context.",
+        "D": "Moving to new neighborhoods is not mentioned."
+      },
+      "strategy": "When a question names a paragraph, confine your search to that paragraph.",
+      "evidence": ["volunteering strengthens communities by connecting people who might otherwise never meet"]
+    },
+    {
+      "id": "GAT-W1-I01", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-P3",
+      "stem": "The passage is mainly concerned with ______.",
+      "choices": [
+        "the life and achievements of Cai Lun",
+        "the differences between paper and parchment",
+        "the invention of the printing press in Europe",
+        "the gradual spread of papermaking from East Asia to Europe"
+      ],
+      "answer": 3,
+      "explanation": "The passage follows paper from China (paragraph 1) to Central Asia and Baghdad (paragraph 2) and then to Europe (paragraph 3). Choice D captures this journey.",
+      "distractors": {
+        "A": "Cai Lun appears only in paragraph 1.",
+        "B": "Parchment is mentioned in one comparison in paragraph 2.",
+        "C": "The printing press is mentioned only at the end, as a later consequence."
+      },
+      "strategy": "Notice how the passage is organized. A chronological or geographical sequence often reveals the main idea.",
+      "evidence": ["remained largely within East Asia", "it spread throughout Europe"]
+    },
+    {
+      "id": "GAT-W1-I02", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-P3",
+      "stem": "According to the passage, paper replaced parchment in many uses because paper ______.",
+      "choices": [
+        "was cheaper and easier to produce",
+        "lasted longer than animal skins",
+        "could be printed on more easily",
+        "was produced only in Baghdad"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 2 states that “Paper was cheaper and easier to produce than parchment.” Choice A matches.",
+      "distractors": {
+        "B": "Durability is not compared.",
+        "C": "Printing appears in paragraph 3 and is not linked to replacing parchment.",
+        "D": "Paper was produced in many places, including Samarkand and China."
+      },
+      "strategy": "Comparison words (“cheaper than,” “easier than”) usually mark the detail a comparison question targets.",
+      "evidence": ["Paper was cheaper and easier to produce than parchment"]
+    },
+    {
+      "id": "GAT-W1-I03", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-P3",
+      "stem": "The author mentions archaeological finds in paragraph 1 in order to ______.",
+      "choices": [
+        "prove that Cai Lun did not exist",
+        "show that paper was first made in Baghdad",
+        "indicate that paper may have existed before Cai Lun’s improvements",
+        "explain why paper was expensive in ancient China"
+      ],
+      "answer": 2,
+      "explanation": "The sentence says archaeological finds “suggest that simpler forms of paper existed even earlier,” before Cai Lun’s improvements. Choice C states this purpose.",
+      "distractors": {
+        "A": "The passage still credits Cai Lun with improving the process.",
+        "B": "Baghdad comes later, in paragraph 2.",
+        "D": "Cost in ancient China is not discussed."
+      },
+      "strategy": "A detail introduced by “suggest that… even earlier” qualifies a previous claim. Ask what claim it modifies.",
+      "evidence": ["Archaeological finds suggest that simpler forms of paper existed even earlier"]
+    },
+    {
+      "id": "GAT-W1-I04", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-P3",
+      "stem": "According to the passage, the spread of paper supported all of the following in the Islamic world EXCEPT ______.",
+      "choices": [
+        "the growth of libraries",
+        "the decline of trade routes",
+        "government record-keeping",
+        "scholarship"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 lists libraries, government record-keeping and scholarship. A decline of trade routes is never mentioned.",
+      "distractors": {
+        "A": "Listed in paragraph 2.",
+        "C": "Listed in paragraph 2.",
+        "D": "Listed in paragraph 2."
+      },
+      "strategy": "EXCEPT questions reward patience: confirm three choices in the text before committing to the fourth.",
+      "evidence": ["the growth of libraries, government record-keeping, and scholarship"]
+    },
+    {
+      "id": "GAT-W1-I05", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-P3",
+      "stem": "What point does the author make in paragraph 3?",
+      "choices": [
+        "Papermaking reached Europe before it reached Baghdad.",
+        "The printing press caused papermaking to spread to Spain.",
+        "Europe produced the highest-quality paper in the fifteenth century.",
+        "The earlier spread of paper helped make the rapid growth of printing possible."
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 3 says that when the printing press appeared, “a reliable supply of paper was already available — an essential condition for the rapid spread of printed books.” Choice D states this point.",
+      "distractors": {
+        "A": "Reversed order: paper reached Baghdad first, then Europe.",
+        "B": "Reversed cause: papermaking reached Spain before the printing press appeared.",
+        "C": "Paper quality is not discussed."
+      },
+      "strategy": "Watch for reversed sequences and reversed causes — common traps in history passages.",
+      "evidence": ["a reliable supply of paper was already available — an essential condition for the rapid spread of printed books"]
+    },
+    {
+      "id": "GAT-W1-I06", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-P4",
+      "stem": "The main idea of the passage is that ______.",
+      "choices": [
+        "traffic is the main source of noise in large cities",
+        "birds in cities sing more loudly than birds in the countryside",
+        "urban noise is a form of pollution that affects both people and wildlife",
+        "most city residents are unaware that noise exists"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 1 defines noise as pollution, paragraph 2 describes effects on people, and paragraph 3 describes effects on birds and city responses. Choice C covers all three.",
+      "distractors": {
+        "A": "Traffic is one of several sources, and none is called the main one.",
+        "B": "The passage says some city birds sing at higher pitches or different times — not more loudly — and this is only one detail.",
+        "D": "Residents may not notice noise, but that does not mean they are unaware it exists; and this is a detail, not the main idea."
+      },
+      "strategy": "A main idea that covers only people (or only birds) is too narrow when the passage covers both.",
+      "evidence": ["Noise, however, is also a form of pollution", "Humans are not the only ones affected"]
+    },
+    {
+      "id": "GAT-W1-I07", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-P4",
+      "stem": "According to the passage, health organizations have linked long-term exposure to loud noise with ______.",
+      "choices": [
+        "hearing loss in young children",
+        "disturbed sleep and increased stress",
+        "poor air quality in cities",
+        "lower attendance at schools"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 states that health organizations have linked noise “with disturbed sleep and increased stress.” Choice B matches.",
+      "distractors": {
+        "A": "Hearing loss may be a real effect of noise, but the passage does not mention it.",
+        "C": "Air quality is not discussed.",
+        "D": "The passage mentions concentration in noisy schools, not attendance."
+      },
+      "strategy": "Reject answers that are plausible in real life but absent from the passage.",
+      "evidence": ["linked long-term exposure to loud environmental noise with disturbed sleep and increased stress"]
+    },
+    {
+      "id": "GAT-W1-I08", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-P4",
+      "stem": "The author mentions city birds in paragraph 3 in order to ______.",
+      "choices": [
+        "show that birds prefer living in quiet areas",
+        "argue that cities should protect more bird species",
+        "explain why birds sing in the morning",
+        "illustrate that noise also affects animals"
+      ],
+      "answer": 3,
+      "explanation": "The paragraph opens with “Humans are not the only ones affected,” and the birds are the example that supports this. Choice D states the purpose.",
+      "distractors": {
+        "A": "The passage does not discuss birds’ preferences.",
+        "B": "No argument about protecting bird species is made.",
+        "C": "Morning singing is not mentioned; the passage mentions different times of day only in general."
+      },
+      "strategy": "The topic sentence of a paragraph usually tells you what its examples are meant to show.",
+      "evidence": ["Humans are not the only ones affected"]
+    },
+    {
+      "id": "GAT-W1-I09", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-P4",
+      "stem": "Which of the following is NOT mentioned as a measure some cities have taken to reduce noise?",
+      "choices": [
+        "banning cars from city centers",
+        "planting trees",
+        "building sound barriers",
+        "setting limits on nighttime construction"
+      ],
+      "answer": 0,
+      "explanation": "The last sentence lists planting trees, building sound barriers and limiting nighttime construction. Banning cars is not mentioned.",
+      "distractors": {
+        "B": "Listed in the final sentence.",
+        "C": "Listed in the final sentence.",
+        "D": "Listed in the final sentence."
+      },
+      "strategy": "Even a sensible-sounding measure is the answer to a NOT question if the passage does not mention it.",
+      "evidence": ["planting trees, building sound barriers, and setting limits on nighttime construction"]
+    },
+    {
+      "id": "GAT-W1-I10", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-P4",
+      "stem": "The sentence “Not noticing noise does not mean being unaffected by it” (paragraph 2) mainly serves to ______.",
+      "choices": [
+        "suggest that residents exaggerate the problem of noise",
+        "introduce evidence that noise can harm people even when they ignore it",
+        "explain why construction is necessary in growing cities",
+        "contrast smoke pollution with litter"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 1 ends by saying residents no longer notice noise. This sentence turns that observation into a warning and leads into the evidence about sleep, stress and concentration. Choice B describes this role.",
+      "distractors": {
+        "A": "The sentence implies people underestimate noise, not that they exaggerate it.",
+        "C": "Construction is listed as a source of noise, not defended.",
+        "D": "Smoke and litter appear in paragraph 1 and are not contrasted here."
+      },
+      "strategy": "Topic sentences often act as bridges: they respond to the previous paragraph and introduce the evidence that follows.",
+      "evidence": ["Not noticing noise does not mean being unaffected by it", "Health organizations have linked"]
+    },
+    {
+      "id": "GAT-W1-A01", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-P5",
+      "stem": "Which of the following best expresses the main idea of the passage?",
+      "choices": [
+        "Rather than abandoning technology, people should take deliberate control of how they use it.",
+        "Digital tools offer so many benefits that concerns about attention are exaggerated.",
+        "Technology companies should be required to remove notifications from their products.",
+        "Most people would be happier if they stopped using smartphones completely."
+      ],
+      "answer": 0,
+      "explanation": "The passage presents a problem (paragraph 1), rejects one extreme solution (paragraph 2), and proposes deliberate use (paragraph 3). Choice A states the author’s position.",
+      "distractors": {
+        "B": "The author takes attention concerns seriously; the benefits are mentioned only to reject a complete retreat from technology.",
+        "C": "The author recommends individual choices, not rules for companies.",
+        "D": "This is the extreme solution the author calls “neither practical nor desirable.”"
+      },
+      "strategy": "In problem–solution passages, the main idea is usually the author’s preferred solution, often in the final paragraph.",
+      "evidence": ["such a solution is neither practical nor desirable", "A more realistic approach is to use technology deliberately rather than reflexively"]
+    },
+    {
+      "id": "GAT-W1-A02", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-P5",
+      "stem": "According to paragraph 1, critics believe that attention-capturing designs ______.",
+      "choices": [
+        "help people complete demanding tasks more efficiently",
+        "are mostly the result of accidental programming decisions",
+        "improve the quality of family conversations",
+        "make it harder for people to concentrate on challenging activities"
+      ],
+      "answer": 3,
+      "explanation": "Critics “argue that these designs make it difficult for people to focus on demanding tasks.” Choice D paraphrases this, with “challenging activities” for “demanding tasks.”",
+      "distractors": {
+        "A": "The opposite of what critics argue.",
+        "B": "The passage states these features are “not accidental.”",
+        "C": "Critics say the designs interfere with uninterrupted conversations."
+      },
+      "strategy": "Correct detail answers are usually paraphrases; match meaning, not identical wording.",
+      "evidence": ["make it difficult for people to focus on demanding tasks"]
+    },
+    {
+      "id": "GAT-W1-A03", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-P5",
+      "stem": "The author mentions “easy communication with distant relatives” in paragraph 2 in order to ______.",
+      "choices": [
+        "show that families are the main users of digital tools",
+        "support the claim that digital tools provide real benefits",
+        "explain why social media accounts should be deleted",
+        "argue that relatives should communicate in person"
+      ],
+      "answer": 1,
+      "explanation": "The phrase follows “they provide genuine benefits, from instant access to information to…”. It is an example of those benefits, used to explain why abandoning technology is undesirable. Choice B states this function.",
+      "distractors": {
+        "A": "No claim is made about who uses digital tools most.",
+        "C": "The example argues against deleting accounts or abandoning technology.",
+        "D": "The example presents distant communication positively."
+      },
+      "strategy": "Phrases like “from X to Y” introduce examples of the claim immediately before them.",
+      "evidence": ["they provide genuine benefits"]
+    },
+    {
+      "id": "GAT-W1-A04", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-P5",
+      "stem": "Which of the following is NOT suggested in paragraph 3 as a way to use technology deliberately?",
+      "choices": [
+        "turning off nonessential notifications",
+        "setting specific times for checking messages",
+        "replacing smartphones with older mobile phones",
+        "keeping phones out of reach during focused work"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 3 suggests turning off notifications, setting times for messages and keeping phones out of reach. Replacing smartphones is not suggested — and it resembles the retreat from technology the author rejects.",
+      "distractors": {
+        "A": "Suggested in paragraph 3.",
+        "B": "Suggested in paragraph 3.",
+        "D": "Suggested in paragraph 3."
+      },
+      "strategy": "In advanced NOT questions, the correct answer often sounds consistent with the topic. Verify every choice against the text.",
+      "evidence": ["turning off nonessential notifications, setting specific times for checking messages, or keeping phones out of reach"]
+    },
+    {
+      "id": "GAT-W1-A05", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-P5",
+      "stem": "The author would most likely agree with which of the following statements?",
+      "choices": [
+        "A complete retreat from technology is the only effective solution.",
+        "Business models based on users’ time are beneficial for students.",
+        "The value of a digital tool depends partly on how intentionally it is used.",
+        "Notifications are harmless as long as they are not turned off."
+      ],
+      "answer": 2,
+      "explanation": "The author’s goal is to ensure that tools “serve the user’s purposes,” which happens through deliberate rather than reflexive use. Choice C reflects this view.",
+      "distractors": {
+        "A": "The author calls complete retreat “neither practical nor desirable.”",
+        "B": "The author links these business models to the attention problem.",
+        "D": "The author recommends turning off nonessential notifications."
+      },
+      "strategy": "For “would most likely agree” questions, anchor your answer in the author’s stated position, usually in the conclusion.",
+      "evidence": ["ensure that they serve the user’s purposes, rather than the other way around"]
+    },
+    {
+      "id": "GAT-W1-A06", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-P6",
+      "stem": "The passage is mainly about ______.",
+      "choices": [
+        "the reasons rainfall is limited in the Arabian Gulf",
+        "the region’s dependence on desalination and efforts to reduce its costs",
+        "the advantages of thermal desalination over reverse osmosis",
+        "the effects of brine on all forms of marine life"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 1 establishes the region’s dependence, paragraph 2 describes the costs, and paragraph 3 describes improvements. Choice B includes all three elements.",
+      "distractors": {
+        "A": "Limited rainfall is given as a fact, not explained.",
+        "C": "This reverses the comparison: reverse osmosis generally requires less energy than thermal methods.",
+        "D": "Brine affects organisms “near the discharge points”; “all forms of marine life” overstates a single detail."
+      },
+      "strategy": "For a three-part passage (situation, problem, response), the main idea should reflect the whole arc.",
+      "evidence": ["Few regions depend on desalination as heavily as the Arabian Gulf", "Desalination, however, carries significant costs", "engineers and policymakers have pursued several improvements"]
+    },
+    {
+      "id": "GAT-W1-A07", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-P6",
+      "stem": "According to the passage, reverse osmosis represents an improvement over traditional thermal methods because it ______.",
+      "choices": [
+        "generally requires less energy",
+        "produces no brine at all",
+        "boils seawater more quickly",
+        "removes the need for fossil fuels completely"
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 states that reverse osmosis “generally requires less energy than thermal methods.” Choice A matches, including the qualifier “generally.”",
+      "distractors": {
+        "B": "The passage does not say reverse osmosis eliminates brine; brine is treated as a separate challenge.",
+        "C": "Reverse osmosis pushes water through membranes; boiling describes thermal methods.",
+        "D": "“Completely” overstates the passage; solar power is described as experimental."
+      },
+      "strategy": "Keep the passage’s qualifiers (“generally,” “some”) and reject choices that turn them into absolutes.",
+      "evidence": ["generally requires less energy than thermal methods"]
+    },
+    {
+      "id": "GAT-W1-A08", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-P6",
+      "stem": "According to paragraph 2, brine can affect marine organisms because it ______.",
+      "choices": [
+        "lowers the temperature of nearby seawater",
+        "contains fossil fuels used in the desalination process",
+        "is released far from the coast",
+        "can increase the salinity of water near discharge points"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 2 says brine “can raise local salinity and affect marine organisms near the discharge points.” Choice D restates this.",
+      "distractors": {
+        "A": "Temperature is not mentioned in connection with brine.",
+        "B": "Fossil fuels are linked to energy use, not to brine.",
+        "C": "The passage says brine is returned to the sea; its distance from the coast is not discussed."
+      },
+      "strategy": "Distractors often attach a detail from one sentence (fossil fuels) to the topic of another (brine). Keep details with their own subjects.",
+      "evidence": ["it can raise local salinity and affect marine organisms near the discharge points"]
+    },
+    {
+      "id": "GAT-W1-A09", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-P6",
+      "stem": "Which of the following is NOT mentioned in paragraph 3 as a development in desalination?",
+      "choices": [
+        "the use of reverse osmosis membranes",
+        "experiments with solar power",
+        "transporting fresh water from other regions",
+        "methods for diluting or reusing brine"
+      ],
+      "answer": 2,
+      "explanation": "Paragraph 3 mentions reverse osmosis, solar power and ways to dilute or reuse brine. Transporting fresh water from elsewhere is not mentioned.",
+      "distractors": {
+        "A": "Mentioned in paragraph 3.",
+        "B": "Mentioned in paragraph 3.",
+        "D": "Mentioned in paragraph 3."
+      },
+      "strategy": "Limit your search to the paragraph named in the question.",
+      "evidence": ["Many newer plants use reverse osmosis", "experimenting with solar power and with ways to dilute or reuse brine"]
+    },
+    {
+      "id": "GAT-W1-A10", "exam": "GAT", "week": 1, "bank": "independent", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Advanced", "passageId": "GAT-W1-P6",
+      "stem": "It can be understood from the final sentence that the author believes ______.",
+      "choices": [
+        "the region should gradually stop using desalination",
+        "desalination has already become fully sustainable",
+        "groundwater will soon replace desalinated water",
+        "desalination will remain necessary, so improving it is the key challenge"
+      ],
+      "answer": 3,
+      "explanation": "The author says the question is “not whether to rely on desalination, but how to make that reliance more sustainable.” This assumes continued reliance and focuses on improvement, as choice D states.",
+      "distractors": {
+        "A": "The author treats reliance on desalination as a given.",
+        "B": "“More sustainable” implies desalination is not yet fully sustainable.",
+        "C": "Groundwater is described as scarce in paragraph 1."
+      },
+      "strategy": "“Not X but Y” structures reveal the author’s view: X is rejected and Y is the real focus.",
+      "evidence": ["not whether to rely on desalination, but how to make that reliance more sustainable"]
+    },
+    {
+      "id": "GAT-W1-X01", "exam": "GAT", "week": 1, "bank": "exit", "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details", "difficulty": "Intermediate", "passageId": "GAT-W1-PX",
+      "stem": "The main idea of the passage is that ______.",
+      "choices": [
+        "recycling is valuable but less effective than reducing and reusing materials first",
+        "recycling wastes more energy than it saves and should be stopped",
+        "most materials can be recycled an unlimited number of times",
+        "environmental experts disagree about whether recycling is useful"
+      ],
+      "answer": 0,
+      "explanation": "The author calls recycling “certainly useful” but explains its limits and reports that experts place it last, after reducing and reusing. Choice A captures this balanced view.",
+      "distractors": {
+        "B": "The author calls recycling useful and never says it should be stopped.",
+        "C": "The passage says some items can be recycled “only a limited number of times.”",
+        "D": "The experts agree on an order of steps; no disagreement is described."
+      },
+      "strategy": "Concession words (“certainly…, but”) signal a balanced main idea — avoid extreme choices on either side.",
+      "evidence": ["Recycling is certainly useful, but", "the last of three steps"]
+    }
+  ]
+}

@@ -1,0 +1,802 @@
+{
+  "meta": { "exam": "SAT", "week": 1, "skill": "Central Ideas and Details", "note": "Original SAT-style practice items written for New Vision Schools. Not official College Board material." },
+  "passages": [],
+  "questions": [
+    {
+      "id": "SAT-W1-D01", "exam": "SAT", "week": 1, "bank": "diagnostic", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "Carved into sandstone outcrops in northwestern Arabia, the tombs of Hegra were created by the Nabataeans roughly two thousand years ago. Their elaborate façades, decorated with eagles, urns, and stepped crowns, reflect artistic influences from across the ancient Mediterranean and Near East. Because Hegra lay along major incense trade routes, its builders encountered goods, people, and ideas from distant regions. The site therefore offers more than impressive architecture: it is evidence of a society deeply connected to a wide commercial world.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "The Nabataeans preferred carving tombs into sandstone rather than building with other materials.",
+        "The tombs of Hegra are the oldest surviving structures in northwestern Arabia.",
+        "Hegra’s tombs reveal both the Nabataeans’ artistic skill and their connections to an extensive trade network.",
+        "Trade along the incense routes declined after the tombs of Hegra were completed."
+      ],
+      "answer": 2,
+      "explanation": "The text describes the tombs’ elaborate decoration and then states its conclusion in the final sentence: the site is “evidence of a society deeply connected to a wide commercial world.” Choice C combines both parts of the text — artistic achievement and trade connections — so it captures the whole passage.",
+      "distractors": {
+        "A": "The text says the tombs were carved into sandstone, but it never compares sandstone with other materials or claims the Nabataeans preferred it.",
+        "B": "The text gives the tombs’ approximate age but does not claim they are the oldest structures in the region.",
+        "D": "The text does not discuss any decline in trade; it emphasizes Hegra’s connection to active trade routes."
+      },
+      "strategy": "Look for a concluding signal such as “therefore” — it often introduces the author’s central claim.",
+      "evidence": ["reflect artistic influences from across the ancient Mediterranean and Near East", "it is evidence of a society deeply connected to a wide commercial world"]
+    },
+    {
+      "id": "SAT-W1-M01", "exam": "SAT", "week": 1, "bank": "modeled", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "Along the Pacific coast of North America, sea otters feed heavily on sea urchins. Sea urchins, in turn, graze on kelp, the large seaweed that forms underwater forests. In areas where otters disappeared during the era of commercial fur hunting, urchin populations grew rapidly and consumed kelp until little remained. Where otters have returned, urchin numbers have fallen and kelp forests have begun to recover, providing shelter for fish and other marine life. Ecologists therefore describe the otter as a species whose influence extends far beyond what it eats.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Sea urchins are the most important food source for marine animals along the Pacific coast.",
+        "By controlling sea urchin populations, sea otters help kelp forests and the ecosystems they support to survive.",
+        "Commercial fur hunting caused the complete disappearance of kelp forests along the Pacific coast.",
+        "Kelp forests recover more quickly than other marine habitats after being damaged."
+      ],
+      "answer": 1,
+      "explanation": "The text traces a chain of cause and effect — otters eat urchins, urchins eat kelp — and shows what happens when otters disappear and when they return. The final sentence states the conclusion: the otter’s influence “extends far beyond what it eats.” Choice B summarizes that whole chain.",
+      "distractors": {
+        "A": "The text says otters eat urchins; it never claims urchins are the most important food source for marine animals in general.",
+        "C": "This overstates the text. Kelp was consumed “until little remained” in some areas, not completely lost along the entire coast — and it is a single detail, not the main idea.",
+        "D": "The text never compares kelp forests with other habitats."
+      },
+      "strategy": "In cause-and-effect texts, the main idea usually explains the overall chain, not any single link in it.",
+      "evidence": ["sea otters feed heavily on sea urchins", "a species whose influence extends far beyond what it eats"],
+      "steps": [
+        { "title": "Identify the question type", "text": "“Main idea” tells you the correct answer must summarize the whole text. A choice that matches only one sentence is probably too narrow.", "highlight": [] },
+        { "title": "Map the cause-and-effect chain", "text": "The first two sentences set up a food chain: otters → urchins → kelp. Keep this chain in mind; the rest of the text tests it.", "highlight": ["sea otters feed heavily on sea urchins", "Sea urchins, in turn, graze on kelp"] },
+        { "title": "Find the turn and the conclusion", "text": "The text contrasts places where otters vanished with places where they returned. “Therefore” then introduces the author’s conclusion about the otter’s wider influence.", "highlight": ["consumed kelp until little remained", "kelp forests have begun to recover", "a species whose influence extends far beyond what it eats"] },
+        { "title": "Predict, then eliminate", "text": "Prediction: “Otters protect kelp forests indirectly by keeping urchins in check.” A and D introduce claims the text never makes. C exaggerates one detail (“complete disappearance”).", "highlight": [], "eliminate": [0, 2, 3] },
+        { "title": "Confirm and extract the strategy", "text": "B matches the prediction and covers every part of the text — the chain, the contrast and the conclusion. Transferable strategy: summarize the whole text in one sentence before reading the choices.", "highlight": ["a species whose influence extends far beyond what it eats"], "highlightChoices": [1] }
+      ]
+    },
+    {
+      "id": "SAT-W1-M02", "exam": "SAT", "week": 1, "bank": "modeled", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "For the first month of lessons, Master Idris allowed Layla to write only one letter: the alif, a single vertical stroke. Each afternoon she filled pages with it while he watched without comment. When she finally complained that she wanted to write whole words, he took her pen and drew one alif beside hers. “Every other letter is measured against this one,” he said. “If its height is wrong, the proportions of everything you write afterward will be wrong as well.” Layla looked at the two strokes side by side and, for the first time, saw how uneven hers had been.",
+      "stem": "According to the text, why does Master Idris require Layla to practice only the alif?",
+      "choices": [
+        "He believes Layla is not yet patient enough to study with him.",
+        "He wants Layla to prove that she can work without supervision.",
+        "He thinks the alif is the most difficult letter to form correctly.",
+        "He considers the alif the standard that determines the proportions of all other letters."
+      ],
+      "answer": 3,
+      "explanation": "Master Idris states his reason directly: “Every other letter is measured against this one,” and an incorrect alif makes “the proportions of everything you write afterward” wrong. Choice D restates this reason accurately.",
+      "distractors": {
+        "A": "Layla complains, which might suggest impatience, but Master Idris never gives patience as his reason. A detail question requires the reason stated in the text.",
+        "B": "The text says he “watched” her every afternoon, so she is not working without supervision.",
+        "C": "He never says the alif is difficult; he says it is the measure for all other letters."
+      },
+      "strategy": "For “according to the text” questions, locate the exact sentence that answers the question and choose the closest paraphrase.",
+      "evidence": ["Every other letter is measured against this one", "the proportions of everything you write afterward will be wrong as well"],
+      "steps": [
+        { "title": "Identify the question type", "text": "“According to the text, why…” is a detail question. The answer is stated in the passage — you are locating a reason, not inventing one.", "highlight": [] },
+        { "title": "Locate the relevant lines", "text": "Look for the moment the teacher explains himself. His spoken words contain the reason.", "highlight": ["Every other letter is measured against this one", "the proportions of everything you write afterward will be wrong as well"] },
+        { "title": "Predict in your own words", "text": "Prediction: “Because the alif sets the size and proportion for every other letter.” Now look for the choice that says this.", "highlight": [] },
+        { "title": "Evaluate the choices", "text": "A uses a possible inference (impatience) but not the stated reason. B contradicts “watched without comment.” C replaces “standard” with “difficult.”", "highlight": ["watched without comment"], "eliminate": [0, 1, 2] },
+        { "title": "Confirm and extract the strategy", "text": "D paraphrases the teacher’s explanation. Strategy: when a character explains a reason aloud, the detail answer is usually a close paraphrase of that explanation.", "highlight": ["Every other letter is measured against this one"], "highlightChoices": [3] }
+      ]
+    },
+    {
+      "id": "SAT-W1-G01", "exam": "SAT", "week": 1, "bank": "guided", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "Long before electric air conditioning, builders in the Gulf region cooled homes with windcatchers, known locally as barjeel. These tall towers rise above a roof and are open on several sides. They capture breezes moving above the buildings and direct the air down into the rooms below, while warm air escapes upward. Today, some architects are studying windcatchers as models for buildings that use less energy.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Windcatchers were the most expensive feature of traditional Gulf homes.",
+        "Modern architects have replaced air conditioning with windcatchers.",
+        "Windcatchers are a traditional cooling method that continues to interest designers today.",
+        "Warm air rises faster in the Gulf region than in other parts of the world."
+      ],
+      "answer": 2,
+      "explanation": "The text explains how windcatchers traditionally cooled homes and ends by noting that architects are studying them today. Choice C connects the traditional use with the present-day interest, covering the whole text.",
+      "distractors": {
+        "A": "Cost is never mentioned.",
+        "B": "Overstated: architects are “studying” windcatchers as models; the text does not say they have replaced air conditioning.",
+        "D": "The text mentions warm air escaping upward but makes no comparison with other regions."
+      },
+      "strategy": "Watch for choices that turn a cautious verb such as “studying” into a strong claim such as “replaced.”",
+      "evidence": ["builders in the Gulf region cooled homes with windcatchers", "some architects are studying windcatchers as models"]
+    },
+    {
+      "id": "SAT-W1-G02", "exam": "SAT", "week": 1, "bank": "guided", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "Each autumn, monarch butterflies from eastern North America travel thousands of kilometers to forests in central Mexico, where they spend the winter. Remarkably, no single butterfly completes the full round trip. The monarchs that fly south in autumn are born at the end of summer and live for several months, but the return journey north in spring is completed over several generations, each living only a few weeks.",
+      "stem": "According to the text, what is remarkable about the monarch butterfly’s migration?",
+      "choices": [
+        "The full round trip is completed by multiple generations rather than by individual butterflies.",
+        "Monarchs travel north and south using exactly the same route every year.",
+        "The butterflies born at the end of summer live only a few weeks.",
+        "Monarchs from central Mexico fly to eastern North America to spend the winter."
+      ],
+      "answer": 0,
+      "explanation": "The word “Remarkably” signals the key detail: “no single butterfly completes the full round trip,” because the return north takes several generations. Choice A paraphrases this.",
+      "distractors": {
+        "B": "The text does not discuss the routes the butterflies take.",
+        "C": "This reverses the details: the late-summer butterflies live “for several months”; it is the spring generations that live a few weeks.",
+        "D": "This reverses the direction: monarchs fly from eastern North America to Mexico for the winter."
+      },
+      "strategy": "Words like “remarkably,” “surprisingly” and “however” often point directly to the detail a question asks about.",
+      "evidence": ["Remarkably, no single butterfly completes the full round trip"]
+    },
+    {
+      "id": "SAT-W1-G03", "exam": "SAT", "week": 1, "bank": "guided", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "Omar had practiced the concerto’s opening for weeks, and his fingers moved through it without hesitation. Yet when his teacher asked him to play it slowly, at half speed, he stumbled twice. “Speed was hiding the gaps,” she said gently. Omar frowned, then nodded. That evening he set the metronome to its slowest setting and began again, listening to each note as though he were hearing it for the first time.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Omar is frustrated because his teacher criticizes his playing in front of others.",
+        "Omar decides to give up the concerto and choose an easier piece.",
+        "Omar’s teacher believes that music should always be played at a slow tempo.",
+        "Omar realizes that playing quickly had concealed weaknesses, so he commits to more careful practice."
+      ],
+      "answer": 3,
+      "explanation": "Playing slowly exposes Omar’s mistakes, his teacher explains that “speed was hiding the gaps,” and Omar responds by practicing slowly and attentively. Choice D captures both the realization and the response.",
+      "distractors": {
+        "A": "No audience is mentioned, and Omar’s frown turns into agreement, not lasting frustration.",
+        "B": "Omar returns to the same piece that evening; he does not give it up.",
+        "C": "Overgeneralization: the teacher uses slow playing as a diagnostic, not as a rule for all music."
+      },
+      "strategy": "In literary texts, the main idea often lies in how a character changes between the beginning and the end.",
+      "evidence": ["Speed was hiding the gaps", "set the metronome to its slowest setting and began again"]
+    },
+    {
+      "id": "SAT-W1-G04", "exam": "SAT", "week": 1, "bank": "guided", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passage": "Researchers comparing reading on screens with reading on paper have reported mixed results. For short texts, many studies find little difference in comprehension. With longer, more complex texts, however, several studies have found that readers using screens understood slightly less, possibly because they tended to skim and overestimated how well they had understood. These findings suggest that the medium itself may matter less than the reading habits people bring to it.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Reading on paper always produces better comprehension than reading on screens.",
+        "Differences between screen and paper reading may depend largely on how carefully people read.",
+        "Most people prefer reading long texts on paper rather than on screens.",
+        "Short texts are easier to understand on screens than on paper."
+      ],
+      "answer": 1,
+      "explanation": "The text reports mixed findings and offers an explanation — screen readers “tended to skim” — before concluding that “the medium itself may matter less than the reading habits people bring to it.” Choice B restates this conclusion, including its cautious tone (“may”).",
+      "distractors": {
+        "A": "“Always” contradicts the text, which reports little difference for short texts and only slight differences for long ones.",
+        "C": "Preference is never discussed; the text is about comprehension.",
+        "D": "The text says there is “little difference” for short texts, not an advantage for screens."
+      },
+      "strategy": "Match the strength of the author’s language. Cautious words (“may,” “suggest”) rule out absolute choices (“always”).",
+      "evidence": ["the medium itself may matter less than the reading habits people bring to it"]
+    },
+    {
+      "id": "SAT-W1-G05", "exam": "SAT", "week": 1, "bank": "guided", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "The James Webb Space Telescope, launched in 2021, observes the universe mainly in infrared light rather than visible light. Infrared light can pass through clouds of cosmic dust that block visible light, allowing the telescope to observe stars as they form inside those clouds. In addition, light from the most distant galaxies has been stretched to longer, infrared wavelengths during its long journey across the expanding universe, so an infrared telescope is well suited to detecting it.",
+      "stem": "According to the text, why is observing in infrared light useful for the James Webb Space Telescope?",
+      "choices": [
+        "Infrared light passes through cosmic dust and matches the stretched light of very distant galaxies.",
+        "Infrared telescopes are easier to launch into space than visible-light telescopes.",
+        "Visible light from distant galaxies travels faster than infrared light.",
+        "Infrared light allows the telescope to observe weather inside Earth’s atmosphere."
+      ],
+      "answer": 0,
+      "explanation": "The text gives two reasons: infrared light passes through dust clouds, and light from distant galaxies has been stretched into infrared wavelengths. Choice A includes both.",
+      "distractors": {
+        "B": "Launch difficulty is never mentioned.",
+        "C": "The text says distant light has been stretched to longer wavelengths, not that different kinds of light travel at different speeds.",
+        "D": "Earth’s atmosphere and weather are not discussed."
+      },
+      "strategy": "When a text signals more than one reason (“In addition”), the best answer often accounts for both.",
+      "evidence": ["Infrared light can pass through clouds of cosmic dust", "stretched to longer, infrared wavelengths"]
+    },
+    {
+      "id": "SAT-W1-F01", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "When a honeybee finds a rich source of nectar, it returns to the hive and performs a movement known as the waggle dance. The angle of the bee’s path on the vertical surface of the honeycomb indicates the direction of the flowers relative to the sun, and the length of the waggling portion signals how far away they are. Other bees follow the dancer closely and then fly out to find the food themselves.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Honeybees prefer flowers that are located close to the hive.",
+        "The waggle dance allows honeybees to share information about the location of food.",
+        "Honeybees use the sun to keep the hive at a steady temperature.",
+        "Only the oldest bees in a hive are able to perform the waggle dance."
+      ],
+      "answer": 1,
+      "explanation": "Every sentence explains how the dance communicates direction and distance so that other bees can find food. Choice B summarizes this purpose.",
+      "distractors": {
+        "A": "Distance is part of the dance’s message, but the text never says bees prefer nearby flowers.",
+        "C": "The sun is used as a reference for direction, not for temperature control.",
+        "D": "The text never mentions the age of the dancing bees."
+      },
+      "strategy": "Ask: what does every sentence in the text have in common?",
+      "evidence": ["indicates the direction of the flowers", "signals how far away they are"]
+    },
+    {
+      "id": "SAT-W1-F02", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "Public libraries were once valued mainly as places to borrow books. Many still serve that purpose, but their role has widened considerably. Today, libraries commonly offer free internet access, digital books, homework help, and workshops on topics ranging from job applications to computer programming. Some even provide spaces where visitors can use 3D printers and recording equipment. In this way, libraries are adapting to the changing needs of the communities they serve.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Libraries have stopped lending printed books in favor of digital resources.",
+        "3D printers are the most popular service offered by public libraries.",
+        "Libraries are struggling to attract visitors in the digital age.",
+        "Public libraries have expanded their services to meet communities’ changing needs."
+      ],
+      "answer": 3,
+      "explanation": "The text lists the many services libraries now offer and concludes that libraries are “adapting to the changing needs of the communities they serve.” Choice D restates this conclusion.",
+      "distractors": {
+        "A": "The text says many libraries “still serve that purpose” of lending books.",
+        "B": "3D printers are one example offered by “some” libraries; popularity is not discussed.",
+        "C": "The text never suggests libraries are losing visitors."
+      },
+      "strategy": "A list of examples usually supports a broader claim — find the sentence that names that claim.",
+      "evidence": ["their role has widened considerably", "libraries are adapting to the changing needs of the communities they serve"]
+    },
+    {
+      "id": "SAT-W1-F03", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "Mangrove forests grow along tropical and subtropical coastlines, including parts of the Arabian Gulf and the Red Sea. Their dense, tangled roots slow the movement of incoming waves, reducing the force with which water strikes the shore. The roots also trap mud and sand carried by the tides, which gradually builds up the land along the coast. For these reasons, mangroves can help protect coastal communities from erosion and storm damage.",
+      "stem": "According to the text, how do mangrove roots help protect coastlines?",
+      "choices": [
+        "They slow incoming waves and trap sediment that builds up the shore.",
+        "They absorb salt from seawater, making it safe for coastal farming.",
+        "They grow taller than other coastal plants, blocking strong winds.",
+        "They provide food for fish that would otherwise damage the coastline."
+      ],
+      "answer": 0,
+      "explanation": "The text names two effects of the roots: they “slow the movement of incoming waves” and “trap mud and sand,” building up the land. Choice A paraphrases both.",
+      "distractors": {
+        "B": "Salt absorption and farming are not mentioned.",
+        "C": "The text describes roots, not height, and does not mention wind.",
+        "D": "Fish are not mentioned at all."
+      },
+      "strategy": "Underline the subject of the question (“roots”) and find the sentences where that subject performs an action.",
+      "evidence": ["slow the movement of incoming waves", "trap mud and sand carried by the tides"]
+    },
+    {
+      "id": "SAT-W1-F04", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "Every spring, Salma helped her grandmother plant mint, basil, and jasmine in the narrow courtyard behind the house. Her grandmother rarely spoke while they worked, but she would sometimes pause, crush a leaf between her fingers, and name the village where she had first grown that plant as a girl. Years later, when Salma planted mint on the balcony of her own apartment, the scent brought back her grandmother’s voice and the names of places Salma had never seen.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Salma dislikes gardening but continues to do it out of respect for her grandmother.",
+        "Salma’s grandmother teaches her the scientific names of many plants.",
+        "For Salma, gardening becomes a way of preserving memories of her grandmother and her grandmother’s past.",
+        "Salma moves to an apartment because the courtyard is too small for a garden."
+      ],
+      "answer": 2,
+      "explanation": "The text connects gardening with the grandmother’s memories of her village, and years later the scent of mint brings those memories back to Salma. Choice C captures this link between gardening and memory.",
+      "distractors": {
+        "A": "Nothing suggests Salma dislikes gardening; she continues it on her own.",
+        "B": "The grandmother names villages, not scientific plant names.",
+        "D": "The text gives no reason for Salma’s move."
+      },
+      "strategy": "In narrative texts, notice what an object or activity comes to mean for a character by the end.",
+      "evidence": ["name the village where she had first grown that plant as a girl", "the scent brought back her grandmother’s voice"]
+    },
+    {
+      "id": "SAT-W1-F05", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "Plants that live in deserts face long periods without rain, and many have developed features that help them conserve water. Succulents, such as aloe, store water in thick, fleshy leaves or stems. Many desert plants also have small leaves, or spines instead of leaves, which reduce the amount of water lost to evaporation. Some open the tiny pores on their surfaces only at night, when cooler temperatures mean less water escapes.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Desert plants have developed several features that help them survive with very little water.",
+        "Aloe is the most common plant found in desert environments.",
+        "Desert plants grow more quickly at night than during the day.",
+        "The spines of desert plants protect them from animals that might eat them."
+      ],
+      "answer": 0,
+      "explanation": "The first sentence states the main idea — desert plants have features that help them conserve water — and the rest of the text gives three examples. Choice A restates it.",
+      "distractors": {
+        "B": "Aloe is a single example; the text makes no claim about how common it is.",
+        "C": "The text says some plants open their pores at night to save water, not that they grow faster at night.",
+        "D": "This may be true in real life, but the text says spines reduce water loss. Never choose an answer based on outside knowledge."
+      },
+      "strategy": "Beware of answers that are true in the real world but not stated in the text.",
+      "evidence": ["many have developed features that help them conserve water"]
+    },
+    {
+      "id": "SAT-W1-F06", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "Before the mid-fifteenth century, most books in Europe were copied by hand, a slow process that made them rare and expensive. Around 1450, Johannes Gutenberg developed a printing press that used movable metal type, allowing pages to be reproduced quickly and in large numbers. As printed books became cheaper and more widely available, ideas could spread to far more readers than ever before.",
+      "stem": "According to the text, what was one result of Gutenberg’s printing press?",
+      "choices": [
+        "Copying books by hand became more popular among scholars.",
+        "Books became more expensive because metal type was costly.",
+        "Readers stopped valuing handwritten books entirely.",
+        "Books could be produced faster and more cheaply, so ideas reached more people."
+      ],
+      "answer": 3,
+      "explanation": "The text says the press allowed pages to be reproduced “quickly and in large numbers,” books became “cheaper and more widely available,” and ideas spread to more readers. Choice D combines these results.",
+      "distractors": {
+        "A": "The text does not suggest hand-copying became more popular.",
+        "B": "This contradicts the text, which says printed books became cheaper.",
+        "C": "The text says nothing about how readers valued handwritten books."
+      },
+      "strategy": "For result questions, look for cause-and-effect words such as “allowing,” “as” and “so.”",
+      "evidence": ["reproduced quickly and in large numbers", "cheaper and more widely available"]
+    },
+    {
+      "id": "SAT-W1-F07", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "Cities are often several degrees warmer than the surrounding countryside, partly because roads and buildings absorb heat during the day and release it at night. To reduce this effect, many city planners are planting more trees. Trees provide shade that keeps surfaces cooler, and they release water vapor through their leaves, which cools the surrounding air. As a result, tree planting has become an important strategy for making cities more comfortable in hot weather.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Roads and buildings in cities absorb less heat than land in the countryside.",
+        "Planting trees is a useful way to reduce high temperatures in cities.",
+        "City planners prefer trees that produce the largest amount of shade.",
+        "Cities are always warmer at night than during the day."
+      ],
+      "answer": 1,
+      "explanation": "The text identifies a problem (cities are warmer), presents trees as a response, explains how trees cool cities, and concludes that tree planting is “an important strategy.” Choice B summarizes this.",
+      "distractors": {
+        "A": "This contradicts the text, which says roads and buildings absorb heat and help make cities warmer.",
+        "C": "The text does not compare types of trees.",
+        "D": "The text says buildings release heat at night but never compares nighttime and daytime temperatures."
+      },
+      "strategy": "Problem–solution texts usually have the solution as their main idea.",
+      "evidence": ["many city planners are planting more trees", "tree planting has become an important strategy"]
+    },
+    {
+      "id": "SAT-W1-F08", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "Before the regional debate final, Kareem was certain he would forget everything the moment he stood up. He had read his notes so many times that the words seemed to blur. But when the first question came, he found that he did not need the notes at all. The weeks of practice arguments with his teammates had prepared him to respond calmly, and his answers came more easily than he had imagined.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Kareem decides not to participate because he feels unprepared.",
+        "Kareem’s teammates answer most of the questions for him during the final.",
+        "Kareem discovers that his preparation has made him more ready than he expected.",
+        "Kareem believes that reading notes is more useful than practicing with others."
+      ],
+      "answer": 2,
+      "explanation": "Kareem begins anxious, but “But” marks a shift: his practice arguments prepared him, and his answers came “more easily than he had imagined.” Choice C captures this change.",
+      "distractors": {
+        "A": "Kareem does participate; he answers the first question.",
+        "B": "The teammates helped him practice beforehand, not during the final.",
+        "D": "The text suggests the opposite: he did not need his notes, while practice with teammates helped."
+      },
+      "strategy": "Contrast words like “but” and “yet” often mark the turning point that carries the main idea.",
+      "evidence": ["he found that he did not need the notes at all", "more easily than he had imagined"]
+    },
+    {
+      "id": "SAT-W1-F09", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "Reef-building corals live in partnership with tiny algae that grow inside their tissues. The algae use sunlight to produce food, much of which they share with the coral, and they also give many corals their bright colors. When ocean water becomes unusually warm for an extended period, corals may expel these algae. Without them, the corals turn white — a process known as bleaching — and lose an important source of food.",
+      "stem": "According to the text, what happens to corals when ocean water stays unusually warm for an extended period?",
+      "choices": [
+        "The algae inside the corals produce more food than usual.",
+        "The corals develop brighter colors to reflect sunlight.",
+        "The corals begin producing food directly from sunlight.",
+        "The corals may expel their algae, turn white, and lose a source of food."
+      ],
+      "answer": 3,
+      "explanation": "The text says that in prolonged warm water corals “may expel these algae,” then “turn white” and “lose an important source of food.” Choice D includes each of these details.",
+      "distractors": {
+        "A": "The text does not say the algae produce more food; it says the corals expel them.",
+        "B": "This is the opposite of bleaching: corals lose their color.",
+        "C": "The text says the algae, not the corals, use sunlight to produce food."
+      },
+      "strategy": "Track who does what: in science texts, distractors often assign an action to the wrong organism.",
+      "evidence": ["corals may expel these algae", "lose an important source of food"]
+    },
+    {
+      "id": "SAT-W1-F10", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Foundation",
+      "passage": "In the ninth century, the scholar Muhammad ibn Musa al-Khwarizmi worked in Baghdad, where he wrote influential works on mathematics and astronomy. His book on solving equations gave the field of algebra its name, which comes from the Arabic word al-jabr used in its title. Translations of his writings later spread to Europe, and even the modern word “algorithm” is derived from a Latin form of his name.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Al-Khwarizmi’s work had a lasting influence on mathematics, reflected even in vocabulary used today.",
+        "Al-Khwarizmi was the first scholar to study astronomy in Baghdad.",
+        "Al-Khwarizmi’s books were originally written in Latin.",
+        "The word “algorithm” was invented by European translators in the ninth century."
+      ],
+      "answer": 0,
+      "explanation": "The text describes al-Khwarizmi’s influential work and shows its lasting impact: “algebra” and “algorithm” both trace back to him. Choice A summarizes this influence.",
+      "distractors": {
+        "B": "The text says he wrote on astronomy, not that he was the first to study it.",
+        "C": "His works were translated into Latin later; the text implies they were not originally Latin.",
+        "D": "The text does not say when or by whom the word was created; it says the word comes from a Latin form of his name."
+      },
+      "strategy": "Choices with “first,” “only” or “most” need direct support. If the text does not say it, eliminate it.",
+      "evidence": ["gave the field of algebra its name", "the modern word “algorithm” is derived from a Latin form of his name"]
+    },
+    {
+      "id": "SAT-W1-I01", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "It is tempting to think of sleep as a period when the brain simply switches off. Research on memory suggests otherwise. During certain stages of sleep, the brain appears to replay patterns of activity associated with recent experiences, and people who sleep after learning new material often remember it better than people who stay awake for the same length of time. Such findings have led many scientists to view sleep not as a pause in learning but as an active part of it.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Students should study new material immediately before going to sleep.",
+        "Scientists have not yet found any connection between sleep and memory.",
+        "Evidence suggests that sleep plays an active role in strengthening memories.",
+        "The brain is much less active during sleep than during waking hours."
+      ],
+      "answer": 2,
+      "explanation": "The text rejects the idea that the brain “switches off” and presents research showing that sleep supports memory, concluding that scientists view sleep as “an active part” of learning. Choice C captures this.",
+      "distractors": {
+        "A": "The text reports research findings; it gives no study advice.",
+        "B": "This contradicts the text, which describes such a connection.",
+        "D": "This is the view the text argues against."
+      },
+      "strategy": "When a text opens with a common belief and then says “otherwise,” the main idea is the author’s correction, not the belief.",
+      "evidence": ["Research on memory suggests otherwise", "not as a pause in learning but as an active part of it"]
+    },
+    {
+      "id": "SAT-W1-I02", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "Many concrete structures built by the ancient Romans, including harbor walls that have been exposed to seawater for two thousand years, remain remarkably intact. Modern concrete, by contrast, can deteriorate in seawater within decades. Researchers studying Roman marine concrete have found that the volcanic ash the Romans mixed into it reacts with seawater over time, forming new minerals that fill cracks and strengthen the material. In other words, the ocean that wears down most structures helped to reinforce these ones.",
+      "stem": "According to the text, why have Roman harbor structures remained intact for so long?",
+      "choices": [
+        "Reactions between the volcanic ash in the concrete and seawater produced minerals that strengthened it.",
+        "The Romans built their harbor walls in locations sheltered from seawater.",
+        "Roman builders repaired the harbor walls regularly for many centuries.",
+        "Roman concrete contained less volcanic ash than modern concrete does."
+      ],
+      "answer": 0,
+      "explanation": "Researchers found that the volcanic ash “reacts with seawater over time, forming new minerals that fill cracks and strengthen the material.” Choice A restates this explanation.",
+      "distractors": {
+        "B": "The walls have been “exposed to seawater for two thousand years,” so they were not sheltered from it.",
+        "C": "Repairs are never mentioned.",
+        "D": "The text does not compare the amount of ash in Roman and modern concrete."
+      },
+      "strategy": "“In other words” introduces a restatement — a useful check that you have understood the key detail.",
+      "evidence": ["reacts with seawater over time, forming new minerals that fill cracks and strengthen the material"]
+    },
+    {
+      "id": "SAT-W1-I03", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "Buyers had offered Yusuf good money for the old dhow, and his sons urged him to accept. The boat was slow, they said, and its hull needed constant repair. Yusuf listened without arguing. In the evenings, though, he still walked down to the harbor and ran his hand along the planks his father had fitted and his grandfather had first shaped. He knew every patch on the hull and could say which storm had made it necessary. To him, selling the boat would mean letting go of more than wood and sails.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Yusuf refuses to sell the boat because he believes the buyers are offering too little money.",
+        "Yusuf’s sons want to repair the boat so that the family can continue fishing.",
+        "Yusuf plans to build a faster boat using planks from the old dhow.",
+        "Yusuf values the boat as a link to his family’s history, which makes him reluctant to sell it."
+      ],
+      "answer": 3,
+      "explanation": "The text emphasizes the planks “his father had fitted and his grandfather had first shaped” and ends by saying that selling the boat would mean “letting go of more than wood and sails.” Choice D captures this emotional and family connection.",
+      "distractors": {
+        "A": "The buyers offered “good money,” so price is not the issue.",
+        "B": "The sons urge him to sell the boat, not to repair it.",
+        "C": "No plan to build a new boat is mentioned."
+      },
+      "strategy": "The final sentence of a narrative often states what the details have been building toward.",
+      "evidence": ["the planks his father had fitted and his grandfather had first shaped", "letting go of more than wood and sails"]
+    },
+    {
+      "id": "SAT-W1-I04", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "Each year, thousands of volunteers around the world count the birds they see in parks, gardens, and wetlands and submit their observations to research databases. No team of professional scientists could survey so many locations at once. Because volunteers vary in experience, researchers apply checks to identify unlikely reports before using the data. With these safeguards, citizen science projects have helped scientists track changes in bird populations and migration patterns across entire continents.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Volunteer bird counts are less reliable than professional surveys and should not be used in research.",
+        "With appropriate checks, data gathered by volunteers allow scientists to study birds on a scale that would otherwise be impossible.",
+        "Most volunteers in citizen science projects are experienced bird experts.",
+        "Bird migration patterns have changed dramatically across entire continents."
+      ],
+      "answer": 1,
+      "explanation": "The text highlights the scale volunteers make possible (“No team of professional scientists could survey so many locations”), acknowledges the need for checks, and concludes that such projects have helped scientists track changes across continents. Choice B includes both the benefit and the safeguard.",
+      "distractors": {
+        "A": "The text acknowledges variation in experience but says the data are used after checks.",
+        "C": "The text says volunteers “vary in experience.”",
+        "D": "The text says the projects help scientists track changes; it does not describe how large those changes are."
+      },
+      "strategy": "If a text includes a qualification (a limitation or condition), the best main-idea choice often includes it too.",
+      "evidence": ["No team of professional scientists could survey so many locations at once", "With these safeguards"]
+    },
+    {
+      "id": "SAT-W1-I05", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "In Oman, many villages have long relied on aflaj (singular: falaj), channels that carry water from underground sources or springs to homes and farms. Because water in these communities is scarce and shared, its distribution follows carefully maintained rules. Rather than dividing water by volume, many aflaj allocate it by time: each farmer is entitled to the full flow of the channel for a set period, and these time shares are recorded and passed down through families. Several aflaj systems are recognized by UNESCO as World Heritage sites.",
+      "stem": "According to the text, how is water commonly distributed in communities that use aflaj?",
+      "choices": [
+        "Each household receives an equal volume of water measured daily.",
+        "Farmers receive the channel’s full flow for assigned periods of time.",
+        "Water is distributed only to families who helped build the channels.",
+        "UNESCO officials decide how much water each farm receives."
+      ],
+      "answer": 1,
+      "explanation": "The text states that many aflaj “allocate it by time: each farmer is entitled to the full flow of the channel for a set period.” Choice B paraphrases this.",
+      "distractors": {
+        "A": "The text says water is divided by time “rather than” by volume.",
+        "C": "Time shares are passed down through families, but the text does not limit water to families who built the channels.",
+        "D": "UNESCO recognizes the systems as heritage sites; it does not manage water distribution."
+      },
+      "strategy": "“Rather than X, Y” tells you X is wrong and Y is correct — a frequent source of reversed distractors.",
+      "evidence": ["each farmer is entitled to the full flow of the channel for a set period"]
+    },
+    {
+      "id": "SAT-W1-I06", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "During the eighth and ninth centuries, scholars in Abbasid Baghdad translated large numbers of scientific and philosophical works from Greek, Persian, and Sanskrit into Arabic. This translation movement is sometimes described as an act of preservation, as if Baghdad simply stored ancient knowledge for later generations. Yet the scholars involved did far more than copy. They compared sources, corrected errors, wrote commentaries, and produced original work in fields such as mathematics, medicine, and astronomy, building on the texts they translated.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Baghdad’s scholars translated works mainly from Greek because Persian texts were unavailable.",
+        "The translation movement succeeded only because ancient texts had been carefully stored.",
+        "The scholars of the translation movement actively extended the knowledge they translated rather than merely preserving it.",
+        "Medicine was the most important field studied by scholars in Abbasid Baghdad."
+      ],
+      "answer": 2,
+      "explanation": "The text presents a common description (preservation) and then corrects it with “Yet the scholars involved did far more than copy,” listing their original contributions. Choice C states the author’s corrected view.",
+      "distractors": {
+        "A": "The text names Persian as one of the source languages, so Persian texts were available.",
+        "B": "This repeats the “preservation” view that the author challenges.",
+        "D": "Medicine is one of several fields listed; none is ranked as most important."
+      },
+      "strategy": "When an author describes a view and then says “Yet…”, the main idea is usually the author’s response to that view.",
+      "evidence": ["Yet the scholars involved did far more than copy", "produced original work"]
+    },
+    {
+      "id": "SAT-W1-I07", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "In December 1968, the astronauts of Apollo 8 photographed Earth rising above the surface of the Moon. The image, later known as Earthrise, showed the planet as a small, bright sphere surrounded by darkness. Many historians argue that photographs like this one helped change how people thought about the environment: seen from space, Earth appeared fragile and finite, a single shared home rather than a collection of separate nations. The environmental movement grew rapidly in the years that followed.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "According to many historians, images of Earth from space contributed to a new awareness of the planet as fragile and shared.",
+        "The Apollo 8 mission was planned primarily to photograph Earth from the Moon.",
+        "The environmental movement began on the day the Earthrise photograph was first published.",
+        "The Apollo 8 astronauts were the first people to study environmental problems."
+      ],
+      "answer": 0,
+      "explanation": "The central claim is attributed to historians: such photographs “helped change how people thought about the environment,” presenting Earth as “fragile and finite” and shared. Choice A restates this claim with the same attribution.",
+      "distractors": {
+        "B": "The text does not describe the mission’s purpose.",
+        "C": "The text says the movement grew “in the years that followed,” not that it began on a single day.",
+        "D": "The astronauts took a photograph; the text does not say they studied environmental problems."
+      },
+      "strategy": "Notice who makes a claim (“many historians argue”). The correct answer often keeps that attribution.",
+      "evidence": ["helped change how people thought about the environment", "a single shared home rather than a collection of separate nations"]
+    },
+    {
+      "id": "SAT-W1-I08", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "Octopuses can change the color and pattern of their skin in a fraction of a second. Their skin contains thousands of small, elastic sacs of pigment called chromatophores, each surrounded by tiny muscles. When these muscles contract, they stretch a sac open, spreading its pigment across a larger area; when they relax, the sac shrinks and the color fades. Because each sac is controlled by nerves, an octopus can produce rapid and complex changes in appearance.",
+      "stem": "Based on the text, how does an octopus make a patch of its skin display more color?",
+      "choices": [
+        "It releases pigment from its skin into the surrounding water.",
+        "It relaxes the muscles around its chromatophores.",
+        "It absorbs color from nearby objects through its skin.",
+        "It contracts the muscles that stretch its pigment sacs open."
+      ],
+      "answer": 3,
+      "explanation": "The text explains that when the muscles “contract, they stretch a sac open, spreading its pigment across a larger area.” Spreading pigment shows more color, so choice D is correct.",
+      "distractors": {
+        "A": "The pigment spreads within the sac; nothing is released into the water.",
+        "B": "Relaxing the muscles makes the sac shrink and the color fade — the opposite effect.",
+        "C": "Absorbing color from objects is not mentioned."
+      },
+      "strategy": "For process questions, trace each step in order and watch for distractors that reverse a step.",
+      "evidence": ["When these muscles contract, they stretch a sac open, spreading its pigment across a larger area"]
+    },
+    {
+      "id": "SAT-W1-I09", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "Twenty years after its completion, Nadia returned to the library she had designed at the start of her career. She noticed at once what she would change: the entrance was too narrow, and the reading room received harsh afternoon light that her younger self had failed to anticipate. Yet as she watched students crowding the tables, she felt something close to gratitude toward the inexperienced architect who had drawn it. Every lesson she had built on since, she realized, had begun with that imperfect building.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Nadia regrets designing the library and wishes it had never been built.",
+        "Nadia is surprised to learn that students no longer use the library.",
+        "Nadia recognizes the library’s flaws but values it as the beginning of her growth as an architect.",
+        "Nadia has decided to redesign the library’s entrance and reading room."
+      ],
+      "answer": 2,
+      "explanation": "Nadia notices flaws, but “Yet” introduces her gratitude: every later lesson “had begun with that imperfect building.” Choice C includes both her critical view and her appreciation.",
+      "distractors": {
+        "A": "She feels “something close to gratitude,” not regret.",
+        "B": "Students are “crowding the tables,” so the library is well used.",
+        "D": "She notices what she “would change,” but the text never says she plans to redesign it."
+      },
+      "strategy": "If a character holds two attitudes, choose the answer that reflects both.",
+      "evidence": ["she felt something close to gratitude", "had begun with that imperfect building"]
+    },
+    {
+      "id": "SAT-W1-I10", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "People sometimes describe a regional way of speaking as “incorrect” or as a careless version of the standard language. Linguists generally reject this view. When they study dialects closely, they find that each follows consistent rules for pronunciation, grammar, and vocabulary — rules that its speakers apply as reliably as speakers of the standard variety apply theirs. From a linguistic perspective, a standard language is better understood as one dialect that has gained social prestige than as the only correct form of speech.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Linguists believe that regional dialects should replace standard languages in schools.",
+        "Linguists regard dialects as systematic forms of language rather than as errors.",
+        "Standard languages follow more grammatical rules than regional dialects do.",
+        "Most people speak a regional dialect rather than the standard language."
+      ],
+      "answer": 1,
+      "explanation": "Linguists “reject” the view that dialects are incorrect because each dialect “follows consistent rules.” Choice B summarizes this position.",
+      "distractors": {
+        "A": "The text makes no recommendation about schools.",
+        "C": "The text says dialect speakers apply their rules “as reliably” as standard speakers — no difference in rule-following is claimed.",
+        "D": "The text does not discuss how many people speak each variety."
+      },
+      "strategy": "Separate the view the author reports from the view the author (or the experts) actually holds.",
+      "evidence": ["Linguists generally reject this view", "each follows consistent rules for pronunciation, grammar, and vocabulary"]
+    },
+    {
+      "id": "SAT-W1-A01", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passage": "In the 1990s, a widely reported study found that college students performed slightly better on a spatial-reasoning task after listening to a Mozart sonata. Popular accounts quickly transformed this modest result into the claim that classical music makes children more intelligent, and products promising such benefits appeared in stores. Later research, however, found that the effect was small, lasted only minutes, and could be produced by other enjoyable activities that raised listeners’ alertness or mood. The original finding, in short, was real but far narrower than its reputation suggested.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Listening to classical music produces lasting improvements in children’s intelligence.",
+        "The original study on Mozart’s music was flawed, and its results could not be reproduced.",
+        "Spatial-reasoning tasks are the most reliable way to measure intelligence.",
+        "A limited, short-lived research finding was exaggerated into a broad popular claim about intelligence."
+      ],
+      "answer": 3,
+      "explanation": "The text contrasts a “modest result” with the popular claim it became, then concludes that the finding was “real but far narrower than its reputation suggested.” Choice D captures this contrast between the actual finding and its exaggeration.",
+      "distractors": {
+        "A": "This is the popular claim the text shows to be exaggerated.",
+        "B": "The text calls the finding “real”; later research qualified it rather than failing to reproduce it.",
+        "C": "The text does not evaluate ways of measuring intelligence."
+      },
+      "strategy": "In “myth versus evidence” texts, avoid choices that repeat the myth and choices that overcorrect it. The answer usually sits in between.",
+      "evidence": ["this modest result", "real but far narrower than its reputation suggested"]
+    },
+    {
+      "id": "SAT-W1-A02", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passage": "A map can appear to be a neutral picture of the world, but every map reflects choices made by its creator. Mapmakers decide what to include and what to omit, which features to label prominently, and even which region to place at the center. Historians of cartography have shown that such decisions often mirrored the priorities of the people who commissioned maps — merchants emphasized trade routes, for example, while rulers highlighted the boundaries of their territories. To read a historical map well, then, is to ask not only what it shows but why it shows it that way.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Historical maps are generally inaccurate and therefore of little value to historians.",
+        "Because maps reflect their makers’ choices and priorities, they should be interpreted with attention to why they were created.",
+        "Merchants produced more accurate maps than rulers did.",
+        "Modern mapmakers have eliminated the biases found in historical maps."
+      ],
+      "answer": 1,
+      "explanation": "The text argues that maps reflect their creators’ choices and priorities, then draws a conclusion with “then”: reading a map well means asking “why it shows it that way.” Choice B includes both the claim and its consequence.",
+      "distractors": {
+        "A": "The text says maps reflect choices, not that they are inaccurate or valueless; it treats them as worth reading carefully.",
+        "C": "Merchants and rulers are examples of different priorities, not of different levels of accuracy.",
+        "D": "Modern maps are not discussed."
+      },
+      "strategy": "Advanced main-idea answers often combine a claim with the conclusion the author draws from it.",
+      "evidence": ["every map reflects choices made by its creator", "ask not only what it shows but why it shows it that way"]
+    },
+    {
+      "id": "SAT-W1-A03", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passage": "Tardigrades, microscopic animals sometimes called water bears, can survive conditions that would kill most organisms. When their surroundings dry out, many species pull in their legs, lose most of the water in their bodies, and curl into a compact form known as a tun. In this state, their metabolism slows to a tiny fraction of its normal rate, and specialized proteins are thought to help protect their cells from damage. A tardigrade can remain in this condition for years and resume normal activity within hours of being rehydrated.",
+      "stem": "Based on the text, which choice best describes a tardigrade in the tun state?",
+      "choices": [
+        "It continues to search actively for water while its legs are drawn in.",
+        "It repairs its damaged cells by absorbing moisture from the air.",
+        "Its metabolism nearly stops while its body retains very little water.",
+        "It must be rehydrated within a few hours or it will die."
+      ],
+      "answer": 2,
+      "explanation": "In the tun state, tardigrades “lose most of the water in their bodies” and their metabolism “slows to a tiny fraction of its normal rate.” Choice C accurately paraphrases both details.",
+      "distractors": {
+        "A": "A metabolism slowed to a tiny fraction of normal is incompatible with active searching, and the text describes no such behavior.",
+        "B": "The text says proteins are thought to protect cells; it does not say the tardigrade absorbs moisture from the air.",
+        "D": "This distorts “within hours of being rehydrated”: tardigrades recover within hours after rehydration and can remain in the tun state for years."
+      },
+      "strategy": "Distorted-detail distractors reuse the text’s exact words (“within hours”) in a new, incorrect relationship. Check the relationship, not just the words.",
+      "evidence": ["lose most of the water in their bodies", "their metabolism slows to a tiny fraction of its normal rate"]
+    },
+    {
+      "id": "SAT-W1-A04", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passageTitle": "Original narrative",
+      "passage": "The morning the first train reached Halden, half the town gathered on the new platform in their best clothes. Children climbed the fence for a better view, and the mayor delivered a speech no one could hear over the engine. Yet the old ferryman, who had carried travelers across the river for forty years, stood at the far end of the crowd with his hands in his pockets. When the whistle sounded, the cheering swelled, and a few of the older shopkeepers glanced toward him and then quickly away, as if the noise had reminded them of something they would rather not consider.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "The town’s celebration of the railway’s arrival is accompanied by a quiet uneasiness about what the change will mean for some residents.",
+        "The townspeople are angry that the mayor’s speech cannot be heard over the engine.",
+        "The ferryman is eager to begin working for the new railway company.",
+        "The shopkeepers expect the railway to bring more customers to their businesses."
+      ],
+      "answer": 0,
+      "explanation": "The text balances celebration (best clothes, cheering) with signs of unease: the ferryman, whose work the railway may replace, stands apart, and shopkeepers glance at him and look away “as if the noise had reminded them of something they would rather not consider.” Choice A captures both sides.",
+      "distractors": {
+        "B": "The speech being inaudible is a minor detail; no anger is described.",
+        "C": "His posture at the edge of the crowd suggests distance from the celebration, not eagerness.",
+        "D": "The shopkeepers’ glances suggest discomfort; the text says nothing about customers."
+      },
+      "strategy": "In literary texts, contrasting details (a celebration and a figure apart from it) usually point to a main idea that includes the contrast.",
+      "evidence": ["stood at the far end of the crowd with his hands in his pockets", "something they would rather not consider"]
+    },
+    {
+      "id": "SAT-W1-A05", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passage": "For decades, many economists accepted the idea that resources held in common — grazing land, fisheries, forests — would inevitably be overused, because each individual benefits from taking more while the costs are shared by all. The political economist Elinor Ostrom questioned how inevitable this outcome really was. Studying communities from Swiss alpine villages to irrigation systems in Nepal, she documented groups that had sustained shared resources for generations by developing their own rules for access, monitoring, and penalties. Her work, recognized with a Nobel Prize in economics in 2009, showed that collective management could succeed under the right conditions.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Shared resources are always managed more effectively by communities than by governments.",
+        "Ostrom proved that individuals never act in their own interest when using shared resources.",
+        "Grazing land is more likely to be overused than fisheries or forests.",
+        "Ostrom’s research challenged the assumption that shared resources must be overused by showing that communities can manage them successfully."
+      ],
+      "answer": 3,
+      "explanation": "The text presents a long-accepted assumption, introduces Ostrom as questioning it, and summarizes her finding that collective management “could succeed under the right conditions.” Choice D states this challenge accurately.",
+      "distractors": {
+        "A": "“Always” overstates the text’s cautious conclusion (“could succeed under the right conditions”), and governments are not compared.",
+        "B": "Ostrom showed that communities created rules to manage self-interest, not that self-interest never exists.",
+        "C": "These resources are listed as examples, not compared."
+      },
+      "strategy": "Watch qualifiers like “under the right conditions.” An answer that drops them, or replaces them with “always,” is too extreme.",
+      "evidence": ["questioned how inevitable this outcome really was", "collective management could succeed under the right conditions"]
+    },
+    {
+      "id": "SAT-W1-A06", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passage": "As global temperatures rise, the climate zones suited to many tree species are shifting toward the poles and to higher elevations. Trees, however, spread slowly, since their seeds typically travel only short distances. Some ecologists have therefore proposed assisted migration: deliberately planting species in regions that are expected to suit them in the future. Critics caution that introducing species into new ecosystems carries risks, since a transplanted tree could compete with native plants or bring pests and diseases with it.",
+      "stem": "According to the text, what concern do critics raise about assisted migration?",
+      "choices": [
+        "Transplanted species might harm native plants or introduce pests and diseases into new ecosystems.",
+        "The climate zones that suit transplanted trees may shift again before the trees mature.",
+        "Climate zones are not actually shifting toward the poles or higher elevations.",
+        "Native trees cannot move to higher elevations without human assistance."
+      ],
+      "answer": 0,
+      "explanation": "The critics’ concern appears in the final sentence: a transplanted tree “could compete with native plants or bring pests and diseases with it.” Choice A restates this concern.",
+      "distractors": {
+        "B": "This sounds like a reasonable concern, but it is not stated anywhere in the text.",
+        "C": "The text presents shifting climate zones as fact; critics do not dispute it.",
+        "D": "This is closer to the ecologists’ reason for proposing assisted migration (trees spread slowly), not the critics’ concern."
+      },
+      "strategy": "When a text includes more than one group, make sure your answer comes from the group named in the question.",
+      "evidence": ["could compete with native plants or bring pests and diseases with it"]
+    },
+    {
+      "id": "SAT-W1-A07", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passage": "In 1206, the engineer Ismail al-Jazari completed a book describing about fifty mechanical devices, including water clocks, automated fountains, and machines for raising water. Ingenious machines had been built before his time, but al-Jazari’s book is notable for another reason: rather than simply praising his inventions, he explained how to construct them, with detailed drawings and step-by-step descriptions of their parts. Historians of technology value the work because it transmitted practical knowledge in a form that others could study and reproduce.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Al-Jazari invented the first water clock and automated fountain in history.",
+        "Al-Jazari’s machines were more complex than any built in the centuries that followed.",
+        "Al-Jazari’s book is significant largely because it documented how to build his devices in reproducible detail.",
+        "Historians value al-Jazari’s drawings mainly for their artistic beauty."
+      ],
+      "answer": 2,
+      "explanation": "The text says the book is “notable for another reason”: it explained how to construct the devices, and historians value it because it transmitted knowledge “others could study and reproduce.” Choice C states this significance.",
+      "distractors": {
+        "A": "The text says ingenious machines “had been built before his time.”",
+        "B": "No comparison with later machines is made.",
+        "D": "The drawings are valued for practical instruction, not artistic beauty."
+      },
+      "strategy": "Phrases such as “notable for another reason” point to where the author locates the real significance.",
+      "evidence": ["notable for another reason", "in a form that others could study and reproduce"]
+    },
+    {
+      "id": "SAT-W1-A08", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passageTitle": "The following text is from an original poem.",
+      "passage": "The keeper climbs the hundred stairs at dusk,\nthough no ship has passed in seven years.\nHe trims the wick, he wipes the salted glass,\nand sets the lamp to turning on the dark.\nThe town below has ceased to ask him why.\nHe does not count the empty, patient nights;\nhe only knows the light must find the sea,\nand that the sea must never find it gone.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "The keeper resents the town for forgetting about the lighthouse.",
+        "The keeper faithfully tends the light out of a sense of duty, even when no one seems to need it.",
+        "The keeper is hopeful that a ship will finally arrive after seven years.",
+        "The keeper plans to leave the lighthouse because the town no longer supports him."
+      ],
+      "answer": 1,
+      "explanation": "Although “no ship has passed in seven years,” the keeper carefully performs every task, and the closing lines state his conviction that “the light must find the sea.” Choice B captures this steady sense of duty.",
+      "distractors": {
+        "A": "The town has stopped asking why, but the poem shows no resentment from the keeper.",
+        "C": "He “does not count” the nights; the poem emphasizes duty rather than hope for a ship.",
+        "D": "Nothing suggests he plans to leave; he continues his work."
+      },
+      "strategy": "For poems, focus on what the speaker does repeatedly and on how the final lines frame those actions.",
+      "evidence": ["though no ship has passed in seven years", "he only knows the light must find the sea"]
+    },
+    {
+      "id": "SAT-W1-A09", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passage": "A placebo is a treatment with no active ingredient, such as a sugar pill, and it is often treated as a mere control in medical experiments — the baseline against which a real drug is compared. Yet patients who receive placebos frequently report genuine relief, especially from symptoms such as pain. Brain-imaging studies have found that, in some people, expecting relief is associated with measurable changes in the brain’s pain-processing regions. Such evidence suggests that the placebo response is not simply imagined; it reflects real processes by which expectations can shape how the body experiences symptoms.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Placebos are as effective as active medications for treating most illnesses.",
+        "Medical experiments should stop using placebos as controls.",
+        "Patients who report relief from placebos are usually mistaken about their symptoms.",
+        "Evidence indicates that placebo responses involve real effects of expectation rather than mere imagination."
+      ],
+      "answer": 3,
+      "explanation": "The text moves from the view of placebos as “a mere control” to evidence of measurable brain changes, concluding that the placebo response “is not simply imagined.” Choice D restates this conclusion.",
+      "distractors": {
+        "A": "The text never compares placebos with active medications for most illnesses; it focuses on symptoms such as pain.",
+        "B": "No recommendation about experimental design is made.",
+        "C": "This contradicts the text, which describes the relief as “genuine.”"
+      },
+      "strategy": "Main-idea choices should match the author’s scope. Here the claim is about how placebos work, not how effective they are compared with drugs.",
+      "evidence": ["frequently report genuine relief", "the placebo response is not simply imagined"]
+    },
+    {
+      "id": "SAT-W1-A10", "exam": "SAT", "week": 1, "bank": "independent", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Advanced",
+      "passage": "Early studies of bilingual children reported a striking finding: compared with children who spoke one language, bilinguals seemed to perform better on tasks requiring attention control and switching between rules. The idea of a “bilingual advantage” spread widely. Larger and more carefully controlled studies conducted since then have produced inconsistent results, with many finding no reliable difference. Yet even researchers who doubt the advantage emphasize that bilingualism has clear value of its own — it allows people to communicate across communities and to participate in more than one culture — regardless of whether it sharpens general thinking skills.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Although evidence for a general cognitive advantage of bilingualism is uncertain, bilingualism remains valuable for other reasons.",
+        "Larger studies have proven that bilingualism harms children’s attention control.",
+        "Early studies of bilingual children were deliberately misleading.",
+        "Bilingual children perform better than monolingual children on most academic tasks."
+      ],
+      "answer": 0,
+      "explanation": "The text reports that evidence for a “bilingual advantage” has become inconsistent, then turns with “Yet” to the clear value of bilingualism “regardless of whether it sharpens general thinking skills.” Choice A combines the uncertainty and the turn.",
+      "distractors": {
+        "B": "Later studies found inconsistent results or no reliable difference — not harm.",
+        "C": "The text gives no evidence that early studies were dishonest.",
+        "D": "This overstates even the early findings, which concerned attention control and rule switching, not most academic tasks."
+      },
+      "strategy": "Concession structures (“Although X, Y”) are common in correct answers to advanced main-idea questions.",
+      "evidence": ["have produced inconsistent results", "bilingualism has clear value of its own"]
+    },
+    {
+      "id": "SAT-W1-X01", "exam": "SAT", "week": 1, "bank": "exit", "domain": "Information and Ideas", "skill": "Central Ideas and Details", "difficulty": "Intermediate",
+      "passage": "Polynesian navigators crossed thousands of kilometers of open Pacific Ocean centuries before the invention of modern instruments. They memorized the rising and setting points of stars, read the direction and rhythm of ocean swells, and watched for birds that feed at sea but return to land at night. Rather than relying on a single technique, they combined these observations into a detailed mental picture of where they were and where land was likely to be.",
+      "stem": "Which choice best states the main idea of the text?",
+      "choices": [
+        "Polynesian navigators depended mainly on birds to locate islands.",
+        "Polynesian navigators found their way across the ocean by combining careful observations of the natural world.",
+        "Polynesian voyages were shorter than historians once believed.",
+        "Modern navigation instruments were developed from Polynesian techniques."
+      ],
+      "answer": 1,
+      "explanation": "The text lists several natural signs — stars, swells, birds — and stresses that navigators combined them “rather than relying on a single technique.” Choice B summarizes this.",
+      "distractors": {
+        "A": "Birds are one of several signs; the text explicitly rejects reliance on a single technique.",
+        "C": "The voyages covered “thousands of kilometers”; no historians’ estimates are mentioned.",
+        "D": "The text does not connect Polynesian methods to modern instruments."
+      },
+      "strategy": "When a text lists several examples and then names what they have in common, that shared idea is the main idea.",
+      "evidence": ["Rather than relying on a single technique, they combined these observations"]
+    }
+  ]
+}

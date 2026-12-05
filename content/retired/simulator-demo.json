@@ -1,0 +1,439 @@
+{
+  "meta": {
+    "note": "Simulator DEMONSTRATION items. Unique questions not used in weekly modeling, guided or independent banks. Final mock assessments (3 SAT + 3 GAT, 20 questions each) will replace these in a later content batch.",
+    "retired": "Retired in Phase 5 (December 2026). Kept only so that earlier attempts, Error Notebook entries and bookmarks still display. Not loaded into any question bank or the simulator."
+  },
+  "assessments": [
+    {
+      "id": "SAT-DEMO",
+      "exam": "SAT",
+      "title": "SAT Mini-Mock — Demonstration",
+      "isDemo": true,
+      "status": "archived",
+      "defaultMinutes": 8,
+      "description": "A six-question demonstration of the simulator using mixed Reading and Writing skills.",
+      "questionIds": [
+        "SAT-SIM-D01",
+        "SAT-SIM-D02",
+        "SAT-SIM-D03",
+        "SAT-SIM-D04",
+        "SAT-SIM-D05",
+        "SAT-SIM-D06"
+      ],
+      "retired": true
+    },
+    {
+      "id": "GAT-DEMO",
+      "exam": "GAT",
+      "title": "GAT Mini-Mock — Demonstration",
+      "isDemo": true,
+      "status": "archived",
+      "defaultMinutes": 6,
+      "description": "A six-question demonstration of the simulator using analogy, sentence completion, contextual error and reading items.",
+      "questionIds": [
+        "GAT-SIM-D01",
+        "GAT-SIM-D02",
+        "GAT-SIM-D03",
+        "GAT-SIM-D04",
+        "GAT-SIM-D05",
+        "GAT-SIM-D06"
+      ],
+      "retired": true
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "SAT-SIM-D01",
+      "exam": "SAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Craft and Structure",
+      "skill": "Words in Context",
+      "difficulty": "Foundation",
+      "passage": "Although the committee had expected the proposal to provoke a long debate, its members found the plan so ______ that they approved it within minutes: every objection they had anticipated had already been addressed in the document.",
+      "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+      "choices": [
+        "controversial",
+        "ambiguous",
+        "thorough",
+        "tentative"
+      ],
+      "answer": 2,
+      "explanation": "The colon introduces the reason for the quick approval: “every objection… had already been addressed.” A plan that addresses every objection is thorough.",
+      "distractors": {
+        "A": "A controversial plan would provoke the debate the committee expected, not quick approval.",
+        "B": "An ambiguous plan would raise questions rather than answer every objection.",
+        "D": "A tentative plan is uncertain or provisional, which does not explain why every objection was addressed."
+      },
+      "strategy": "Use the clue after the colon; it explains the blank.",
+      "evidence": [
+        "every objection they had anticipated had already been addressed"
+      ],
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "SAT-SIM-D02",
+      "exam": "SAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Expression of Ideas",
+      "skill": "Transitions",
+      "difficulty": "Intermediate",
+      "passage": "Early telescopes used glass lenses to bend light toward a focal point, but lenses split white light into colors, producing blurry, rainbow-edged images. ______ Isaac Newton designed a telescope in 1668 that used a curved mirror instead of a lens, since a mirror reflects all colors of light at the same angle.",
+      "stem": "Which choice completes the text with the most logical transition?",
+      "choices": [
+        "To avoid this problem,",
+        "Similarly,",
+        "For example,",
+        "Nevertheless,"
+      ],
+      "answer": 0,
+      "explanation": "The first sentence describes a problem with lenses; the second describes Newton’s mirror design, which avoids it. “To avoid this problem” expresses this problem–solution relationship.",
+      "distractors": {
+        "B": "“Similarly” signals a comparable idea, but Newton’s design is a response to the problem, not a similar case.",
+        "C": "Newton’s telescope is not an example of the lens problem.",
+        "D": "“Nevertheless” signals a contrast with an expected result, which does not fit a solution."
+      },
+      "strategy": "Name the relationship between the two sentences before choosing a transition.",
+      "evidence": [
+        "producing blurry, rainbow-edged images",
+        "used a curved mirror instead of a lens"
+      ],
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "SAT-SIM-D03",
+      "exam": "SAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Standard English Conventions",
+      "skill": "Boundaries",
+      "difficulty": "Intermediate",
+      "passage": "The Rub’ al Khali, or Empty Quarter, is one of the largest sand deserts in the ______ it covers much of the southern Arabian Peninsula.",
+      "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "choices": [
+        "world,",
+        "world",
+        "world, which",
+        "world;"
+      ],
+      "answer": 3,
+      "explanation": "Both parts are independent clauses (“The Rub’ al Khali… is one of the largest sand deserts in the world” and “it covers much of the southern Arabian Peninsula”). A semicolon correctly joins two independent clauses.",
+      "distractors": {
+        "A": "A comma alone between two independent clauses creates a comma splice.",
+        "B": "No punctuation creates a run-on sentence.",
+        "C": "“which it covers” makes the second clause ungrammatical because “which” and “it” both refer to the desert."
+      },
+      "strategy": "Test each side of the blank: if both can stand alone as sentences, you need a period, a semicolon, or a comma with a conjunction.",
+      "evidence": [],
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "SAT-SIM-D04",
+      "exam": "SAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Information and Ideas",
+      "skill": "Command of Evidence: Quantitative",
+      "difficulty": "Advanced",
+      "passage": "A student surveyed classmates about how many hours per week they spend reading for pleasure, comparing responses from Grade 10 and Grade 12. The student concluded that a larger share of Grade 12 students than Grade 10 students read for pleasure for at least three hours per week.",
+      "table": {
+        "caption": "Weekly Reading for Pleasure (percentage of students surveyed; hypothetical class survey)",
+        "headers": [
+          "Hours per week",
+          "Grade 10",
+          "Grade 12"
+        ],
+        "rows": [
+          [
+            "Less than 1 hour",
+            "38%",
+            "30%"
+          ],
+          [
+            "1–2 hours",
+            "34%",
+            "32%"
+          ],
+          [
+            "3–4 hours",
+            "18%",
+            "24%"
+          ],
+          [
+            "5 or more hours",
+            "10%",
+            "14%"
+          ]
+        ]
+      },
+      "stem": "Which choice best describes data from the table that support the student’s conclusion?",
+      "choices": [
+        "38% of Grade 10 students read for less than 1 hour per week, compared with 30% of Grade 12 students.",
+        "38% of Grade 12 students read for 3 or more hours per week, compared with 28% of Grade 10 students.",
+        "34% of Grade 10 students read for 1–2 hours per week, compared with 32% of Grade 12 students.",
+        "14% of Grade 12 students read for 5 or more hours per week, compared with 24% of Grade 10 students."
+      ],
+      "answer": 1,
+      "explanation": "“At least three hours” combines the last two rows. Grade 12: 24% + 14% = 38%. Grade 10: 18% + 10% = 28%. Choice B reports these totals and directly supports the conclusion.",
+      "distractors": {
+        "A": "These figures are accurate but describe students reading less than 1 hour, not at least three hours.",
+        "C": "Accurate figures for the wrong category (1–2 hours).",
+        "D": "Misreads the table: 24% is the Grade 12 figure for 3–4 hours, not the Grade 10 figure for 5 or more hours (which is 10%)."
+      },
+      "strategy": "Translate the claim into table categories first (“at least three hours” = 3–4 plus 5 or more), then add.",
+      "evidence": [
+        "at least three hours per week"
+      ],
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "SAT-SIM-D05",
+      "exam": "SAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Information and Ideas",
+      "skill": "Inferences",
+      "difficulty": "Intermediate",
+      "passage": "Archaeologists excavating an ancient settlement found large quantities of fish bones and fishing hooks in the oldest layers of the site but almost none in the more recent layers, which instead contained grinding stones and the remains of cultivated grains. Because the settlement’s location did not change, this pattern suggests that ______",
+      "stem": "Which choice most logically completes the text?",
+      "choices": [
+        "the settlement was abandoned before farming began in the region.",
+        "the inhabitants’ diet shifted over time from fish toward cultivated grains.",
+        "fishing hooks were used to grind grain in the later period.",
+        "the oldest inhabitants of the settlement preferred grains to fish."
+      ],
+      "answer": 1,
+      "explanation": "Older layers contain fishing evidence and newer layers contain farming evidence at the same location, which logically suggests a change in diet over time. Choice B states this.",
+      "distractors": {
+        "A": "The newer layers show continued occupation with farming, so the site was not abandoned before farming.",
+        "C": "Grinding stones, not hooks, appear in the later layers.",
+        "D": "The oldest layers contain fish evidence, suggesting the opposite."
+      },
+      "strategy": "In inference questions, the completion must follow directly from the evidence; avoid choices that need extra assumptions.",
+      "evidence": [
+        "in the oldest layers of the site",
+        "grinding stones and the remains of cultivated grains"
+      ],
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "SAT-SIM-D06",
+      "exam": "SAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Craft and Structure",
+      "skill": "Text Structure and Purpose",
+      "difficulty": "Intermediate",
+      "passage": "Many people assume that deserts are lifeless. In fact, the desert floor after a rare rainfall can transform within days: seeds that have lain dormant for years germinate, flowers bloom across the sand, and insects emerge to feed on them. Within weeks, the plants produce new seeds that will wait, sometimes for years, for the next rain.",
+      "stem": "Which choice best describes the overall structure of the text?",
+      "choices": [
+        "It describes a scientific experiment and then explains why its results were unexpected.",
+        "It compares two deserts and then explains why one receives more rainfall.",
+        "It presents a problem facing desert plants and then proposes a solution.",
+        "It introduces a common assumption and then presents a description that challenges it."
+      ],
+      "answer": 3,
+      "explanation": "The text opens with an assumption (“deserts are lifeless”), and “In fact” introduces a description of desert life after rain that contradicts it. Choice D describes this structure.",
+      "distractors": {
+        "A": "No experiment is described.",
+        "B": "Only one desert setting is described.",
+        "C": "No solution is proposed; the text describes a natural cycle."
+      },
+      "strategy": "Label the job of each sentence (claim, contrast, example) and then match the sequence.",
+      "evidence": [
+        "Many people assume that deserts are lifeless",
+        "In fact"
+      ],
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "GAT-SIM-D01",
+      "exam": "GAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "choices": [
+        "sleep : bed",
+        "fatigue : rest",
+        "water : river",
+        "cold : winter"
+      ],
+      "answer": 1,
+      "explanation": "Thirst is a need that is relieved by drinking. In the same way, fatigue is relieved by resting. Bridge sentence: “You ___ to relieve ___.”",
+      "distractors": {
+        "A": "A bed is a place for sleep, not an action that relieves a need.",
+        "C": "A river contains water: a container/location relationship.",
+        "D": "Winter is a season characterized by cold: a characteristic relationship."
+      },
+      "strategy": "Build a precise bridge sentence for the capitalized pair, then test it on each choice.",
+      "evidence": [],
+      "format": "analogy",
+      "pair": [
+        "THIRST",
+        "DRINK"
+      ],
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "GAT-SIM-D02",
+      "exam": "GAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "choices": [
+        "builder : brick",
+        "teacher : school",
+        "author : reader",
+        "composer : score"
+      ],
+      "answer": 3,
+      "explanation": "An architect creates a blueprint — a written plan for a work. A composer creates a score — the written plan for a piece of music. Bridge: “A ___ produces a written plan called a ___.”",
+      "distractors": {
+        "A": "A brick is a material a builder uses, not a plan the builder creates.",
+        "B": "A school is a workplace, not something a teacher creates.",
+        "C": "A reader is a person who receives an author’s work."
+      },
+      "strategy": "If more than one pair seems to fit, make your bridge sentence more specific.",
+      "evidence": [],
+      "format": "analogy",
+      "pair": [
+        "ARCHITECT",
+        "BLUEPRINT"
+      ],
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "GAT-SIM-D03",
+      "exam": "GAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "stem": "Choose the word that best completes the sentence.\n\nDespite the team’s ______ start to the season, losing its first four matches, it went on to win the championship.",
+      "choices": [
+        "disappointing",
+        "impressive",
+        "predictable",
+        "confident"
+      ],
+      "answer": 0,
+      "explanation": "Losing the first four matches describes a poor start, and “Despite” sets up the contrast with winning the championship. “Disappointing” fits both clues.",
+      "distractors": {
+        "B": "An impressive start contradicts losing four matches.",
+        "C": "Nothing indicates the losses were predictable.",
+        "D": "Confidence describes an attitude, not a series of losses."
+      },
+      "strategy": "Find the clue in the sentence (here, “losing its first four matches”) and the signal word (“Despite”) before choosing.",
+      "evidence": [],
+      "format": "completion",
+      "blanks": 1,
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "GAT-SIM-D04",
+      "exam": "GAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "stem": "Choose the word that best completes the sentence.\n\nBecause the instructions were so ______, every student interpreted the assignment differently.",
+      "choices": [
+        "precise",
+        "concise",
+        "vague",
+        "detailed"
+      ],
+      "answer": 2,
+      "explanation": "“Because” signals cause and effect: students interpreted the assignment differently because the instructions were unclear. “Vague” means unclear.",
+      "distractors": {
+        "A": "Precise instructions would lead to similar interpretations.",
+        "B": "Concise means brief; brief instructions can still be clear, so this does not explain the result.",
+        "D": "Detailed instructions would reduce different interpretations."
+      },
+      "strategy": "Cause-and-effect signals (because, so, therefore) mean the blank must logically produce the result.",
+      "evidence": [],
+      "format": "completion",
+      "blanks": 1,
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "GAT-SIM-D05",
+      "exam": "GAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "stem": "Choose the word that is contextually incorrect in the sentence.\n\nBecause the medicine had **dangerous** side effects, doctors **eagerly** prescribed it only when other **treatments** had **failed**.",
+      "choices": [
+        "dangerous",
+        "eagerly",
+        "treatments",
+        "failed"
+      ],
+      "answer": 1,
+      "explanation": "Doctors who prescribe a medicine with dangerous side effects “only when other treatments had failed” do so reluctantly or cautiously, not eagerly. “Eagerly” contradicts the logic of the sentence.",
+      "distractors": {
+        "A": "“Dangerous” explains why doctors limit its use, so it fits.",
+        "C": "“Treatments” correctly refers to other options.",
+        "D": "“Failed” logically describes when a risky medicine would be used."
+      },
+      "strategy": "Read the sentence for its overall logic, then find the one word that breaks it.",
+      "evidence": [],
+      "format": "contextual-error",
+      "status": "archived",
+      "retired": true
+    },
+    {
+      "id": "GAT-SIM-D06",
+      "exam": "GAT",
+      "week": null,
+      "bank": "simulator",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "passageTitle": "Arabic Words in English",
+      "passage": "The Arabic language has influenced many other languages through centuries of trade, scholarship, and cultural exchange. English, for example, contains numerous words of Arabic origin, including “algebra,” “coffee,” and “zero,” many of which arrived through other languages such as Spanish, Italian, or Latin. A large number of these words entered European languages during the Middle Ages, when Arabic was a major language of science and philosophy.",
+      "stem": "According to the passage, many Arabic words entered European languages during the Middle Ages because ______.",
+      "choices": [
+        "European scholars were required to study Arabic grammar",
+        "Arabic replaced Latin as the language of European universities",
+        "Arabic was an important language of science and philosophy at that time",
+        "English speakers traveled frequently to the Arabian Peninsula"
+      ],
+      "answer": 2,
+      "explanation": "The final sentence connects the timing to Arabic being “a major language of science and philosophy” during the Middle Ages. Choice C restates this.",
+      "distractors": {
+        "A": "No requirement to study Arabic grammar is mentioned.",
+        "B": "The passage mentions Latin only as a route for some words; it does not say Arabic replaced it.",
+        "D": "Travel by English speakers is not mentioned; many words came through other languages."
+      },
+      "strategy": "Locate the sentence that contains the question’s time reference (“Middle Ages”) and read it completely.",
+      "evidence": [
+        "when Arabic was a major language of science and philosophy"
+      ],
+      "status": "archived",
+      "retired": true
+    }
+  ]
+}

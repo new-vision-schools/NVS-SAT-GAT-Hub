@@ -1,0 +1,95 @@
+{
+  "week": 1,
+  "title": "Finding the Central Idea",
+  "status": "ready",
+  "sat": { "domain": "Information and Ideas", "skill": "Central Ideas and Details" },
+  "gat": { "domain": "Reading Comprehension", "skill": "Main Ideas and Supporting Details" },
+  "objectives": [
+    "Summarize the central idea of a text in my own words before reading the answer choices.",
+    "Locate the specific detail a question asks about and match it to an accurate paraphrase.",
+    "Eliminate distractors that are too narrow, too broad, distorted, or not supported by the text."
+  ],
+  "diagnostic": { "sat": "SAT-W1-D01", "gat": "GAT-W1-D01" },
+  "instruction": {
+    "sat": {
+      "title": "Central Ideas and Details",
+      "summary": "These questions ask you to identify the main idea of a short text or to locate a specific detail that the text states directly. The correct answer is always supported by the text itself — never by outside knowledge.",
+      "stems": [
+        "Which choice best states the main idea of the text?",
+        "Which choice best states the central idea of the text?",
+        "According to the text, why / how / what…?",
+        "Based on the text, which choice best describes…?"
+      ],
+      "strategy": [
+        { "step": "Read the whole text", "detail": "Read every sentence before looking at the choices. Main ideas are often stated or confirmed at the end." },
+        { "step": "Find the signals", "detail": "Mark contrast words (but, yet, however), conclusion words (therefore, in short, thus) and attributions (historians argue, critics caution)." },
+        { "step": "Predict in about ten words", "detail": "Summarize the text — or answer the detail question — in your own words before reading the choices." },
+        { "step": "Eliminate by trap type", "detail": "Remove choices that are too narrow, too broad or extreme, distorted, or not stated in the text." },
+        { "step": "Confirm with evidence", "detail": "Point to the words in the text that support your answer. If you cannot point to them, reconsider." }
+      ],
+      "traps": [
+        { "name": "Too narrow", "desc": "Accurate, but covers only one detail rather than the whole text." },
+        { "name": "Too broad or extreme", "desc": "Uses words such as always, never, all or proves that go beyond the text." },
+        { "name": "Distorted detail", "desc": "Reuses words from the text but changes the relationship between them." },
+        { "name": "Not in the text", "desc": "Sounds reasonable or is true in real life, but the text does not say it." }
+      ]
+    },
+    "gat": {
+      "title": "Main Ideas and Supporting Details",
+      "summary": "GAT reading questions follow a longer passage, usually with several questions per passage. Week 1 focuses on the main idea, the best title, stated details, NOT/EXCEPT questions, and the purpose of a supporting detail.",
+      "stems": [
+        "The passage is mainly about…",
+        "Which of the following is the best title for the passage?",
+        "According to the passage / paragraph 2…",
+        "Which of the following is NOT mentioned…? / …all of the following EXCEPT",
+        "The author mentions X in order to…"
+      ],
+      "strategy": [
+        { "step": "Map the paragraphs", "detail": "Read the first sentence of each paragraph and label its topic in two or three words." },
+        { "step": "Build the umbrella idea", "detail": "Join the paragraph labels into one sentence. Main-idea and title answers must cover every paragraph." },
+        { "step": "Scan for details", "detail": "For detail questions, scan for the key word, then read the complete sentence before and after it." },
+        { "step": "Tick off NOT / EXCEPT lists", "detail": "Find the list in the passage and confirm three choices; the one left over is the answer." },
+        { "step": "Ask what a detail is doing", "detail": "For purpose questions, read the topic sentence of the paragraph: examples support the claim just before them." }
+      ],
+      "traps": [
+        { "name": "Title too narrow", "desc": "Fits one paragraph or one example only." },
+        { "name": "Title too broad", "desc": "Covers far more than the passage discusses." },
+        { "name": "Outside knowledge", "desc": "True in real life but not mentioned in the passage — especially dangerous in NOT questions." },
+        { "name": "Reversed relationship", "desc": "Swaps cause and effect or before and after." }
+      ]
+    }
+  },
+  "modeled": { "sat": ["SAT-W1-M01", "SAT-W1-M02"], "gat": ["GAT-W1-M01", "GAT-W1-M02"] },
+  "guided": {
+    "sat": ["SAT-W1-G01", "SAT-W1-G02", "SAT-W1-G03", "SAT-W1-G04", "SAT-W1-G05"],
+    "gat": ["GAT-W1-G01", "GAT-W1-G02", "GAT-W1-G03", "GAT-W1-G04", "GAT-W1-G05"],
+    "defaultSelection": ["SAT-W1-G01", "SAT-W1-G03", "GAT-W1-G01", "GAT-W1-G03", "GAT-W1-G05"]
+  },
+  "independent": {
+    "note": "Each pathway contains 30 questions (10 Foundation, 10 Intermediate, 10 Advanced). Students complete what they can in class and continue at home; progress is saved on their own browser."
+  },
+  "review": {
+    "recap": [
+      "Predict before you look: summarize the text or paragraph in your own words first.",
+      "The correct main idea covers the whole text; titles must fit every paragraph.",
+      "Detail answers are paraphrases of a specific line — always point to the evidence.",
+      "Name the trap: too narrow, too broad or extreme, distorted, or not in the text."
+    ],
+    "misconceptions": [
+      { "myth": "The first sentence is always the main idea.", "fix": "Main ideas often appear after a contrast (“Yet…”) or in a conclusion (“therefore…”). Read the whole text." },
+      { "myth": "If a choice is true in real life, it must be correct.", "fix": "Only what the text states or supports counts. Outside knowledge creates the most tempting distractors." },
+      { "myth": "A choice that copies words from the passage is probably right.", "fix": "Distorted-detail traps reuse the passage’s words in a new, incorrect relationship." },
+      { "myth": "The best title is the most interesting one.", "fix": "The best title is the one that fits every paragraph — accurate beats catchy." }
+    ],
+    "exit": { "sat": "SAT-W1-X01", "gat": "GAT-W1-X01" }
+  },
+  "teacher": {
+    "stages": [
+      { "stage": "Diagnostic & Objectives", "minutes": 5, "notes": "Display the SAT diagnostic. Give 60–90 seconds of silent thinking, then take a hand vote on A–D before revealing. Use the GAT diagnostic only if time allows. Read the objectives aloud." },
+      { "stage": "Expert Modeling", "minutes": 10, "notes": "Think aloud while advancing each step. Pause before ‘Predict’ and ask students to write their own prediction. Model one SAT and one GAT question fully; use the second of each if pacing allows." },
+      { "stage": "Guided Practice", "minutes": 10, "notes": "Use the Teacher Panel to choose 3–5 questions. Pairs discuss for 60 seconds, then cold-call for the answer and the evidence line before revealing." },
+      { "stage": "Independent Practice", "minutes": 15, "notes": "Students choose a path on their own devices (Question Bank → Week 1) or use printed worksheets. Suggest 6–8 questions in class at a difficulty of their choice; the rest continue at home." },
+      { "stage": "Performance Review", "minutes": 5, "notes": "Review the recap and misconceptions. Students answer the exit challenge individually on paper (A–D) before you reveal it." }
+    ]
+  }
+}

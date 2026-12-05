@@ -1,0 +1,627 @@
+{
+  "meta": { "exam": "GAT", "week": 2, "skill": "Inference", "note": "Original GAT-style verbal reasoning items written for New Vision Schools. Not official Qiyas/ETEC material." },
+  "passages": [
+    { "id": "GAT-W2-PD", "title": "The Evening Market",
+      "text": "For many years, the weekly market in the town of Al Rawdah was held on Tuesday afternoons. When the town council moved it to Thursday evenings, several stall owners worried that customers would not come after dark.\n\nWithin a month, the market was busier than ever. Families arrived after work and school, many stayed for hours, and several stalls began selling hot meals in addition to fruit and vegetables." },
+    { "id": "GAT-W2-PM", "title": "The Hidden Cost of Free Shipping",
+      "text": "Many online stores now advertise free shipping, and shoppers often treat it as a decisive reason to buy. Yet moving a parcel from a warehouse to a customer’s door still requires fuel, packaging, vehicles, and workers. Someone pays for these costs, even when the label says “free.”\n\nIn many cases, retailers recover the cost by building it into the prices of their products or by requiring a minimum order before shipping becomes free. A customer who adds an extra item simply to reach that minimum may end up spending more than she would have paid for shipping alone.\n\nFree returns raise further questions. When customers can send items back at no charge, many order several sizes or colors and return most of them. Each returned parcel makes another journey, and some returned goods cannot be resold at all." },
+    { "id": "GAT-W2-PG", "title": "Mapping the Ocean Floor",
+      "text": "It is often said that scientists have more detailed maps of the surface of Mars than of Earth’s own ocean floor. The comparison is not as strange as it sounds. Water blocks the radio waves and light that satellites use to map dry land in detail, so the seabed cannot be surveyed from space in the same way.\n\nInstead, most detailed seafloor maps are made by ships using sonar, which sends pulses of sound to the seabed and measures how long the echoes take to return. Because a ship can map only a relatively narrow strip beneath it, charting the entire ocean this way would take many years of continuous work.\n\nInternational projects now aim to combine data from research vessels, fishing boats, and even private yachts to complete a high-resolution map. Supporters argue that such a map would improve tsunami warnings, help protect marine habitats, and make undersea cables safer to install." },
+    { "id": "GAT-W2-P1", "title": "The School Garden",
+      "text": "When Al Safa Secondary School turned an unused courtyard into a vegetable garden, the science teachers expected it to support their lessons on plant biology. They did not expect the garden to change what students ate.\n\nAt first, many students refused to taste the spinach and peppers they had grown. By the end of the year, however, the cafeteria reported that salads made with garden vegetables were selling out almost every day, while salads made with delivered vegetables sold no better than before.\n\nThe teachers also noticed that several students who rarely spoke in class often stayed after school to water the beds and record the plants’ growth in careful detail." },
+    { "id": "GAT-W2-P2", "title": "Teenagers and Sleep",
+      "text": "Many parents complain that their teenage children stay up late and are difficult to wake in the morning. It is tempting to blame phones or poor habits, and these can certainly play a part.\n\nSleep researchers, however, point to a biological change as well. During adolescence, the body’s internal clock shifts, so that many teenagers do not begin to feel sleepy until later in the evening than they did as children. Their need for sleep, meanwhile, remains high — usually higher than that of adults.\n\nAs a result, a teenager who falls asleep at midnight but must wake at six for school may be losing sleep night after night, even if he goes to bed as soon as he feels tired." },
+    { "id": "GAT-W2-P3", "title": "The Rise of the Coffeehouse",
+      "text": "Coffee drinking spread across the Middle East in the fifteenth and sixteenth centuries, and with it came a new kind of public space: the coffeehouse. Unlike private homes, coffeehouses welcomed men from many backgrounds, who gathered to talk, play games, listen to storytellers, and hear the latest news.\n\nNot everyone welcomed this development. Some officials worried that coffeehouses encouraged idleness or allowed people to criticize those in power, and at various times authorities tried to close them. These efforts rarely lasted long; the coffeehouses reopened, and their customers returned.\n\nWhen coffeehouses appeared in European cities in the seventeenth century, they played a similar role. Merchants met in them to exchange information about ships and prices, and some historians argue that certain coffeehouses became the settings in which early insurance and trading businesses took shape." },
+    { "id": "GAT-W2-P4", "title": "Translation Apps and Language Learning",
+      "text": "Instant translation apps can now convert speech from one language to another in seconds. For travelers ordering a meal or asking for directions, the technology is remarkably convenient. This convenience has led some people to ask whether learning a foreign language is still worth the effort.\n\nLanguage teachers tend to answer that it is, though not only for practical reasons. An app can supply the words, they argue, but it cannot give a speaker the confidence to join a conversation unprompted, to understand a joke, or to recognize when someone is being sarcastic.\n\nThere is also a question of attention. A person who looks at a screen while a translation loads is, for those moments, not looking at the person he is speaking with. In brief exchanges this hardly matters; in a friendship or a business negotiation, it may matter a great deal." },
+    { "id": "GAT-W2-P5", "title": "Is More Choice Always Better?",
+      "text": "Supermarkets, streaming services, and online shops compete to offer customers ever more options. The assumption behind this competition seems obvious: if some choice is good, more choice must be better.\n\nSome psychologists have challenged that assumption. In a frequently cited experiment, shoppers who were offered a small selection of jams were more likely to buy one than shoppers who were offered a much larger selection. The researchers suggested that too many options can leave people overwhelmed, less satisfied with their final decision, or unwilling to decide at all.\n\nLater studies, however, have produced mixed results. In some situations large assortments discouraged buyers; in others they made no difference or even helped, particularly when shoppers already knew what they wanted. The lesson may be less that choice is harmful than that its effects depend on who is choosing and how the options are presented." },
+    { "id": "GAT-W2-P6", "title": "Tourism in Historic Cities",
+      "text": "For many historic cities, tourism is both a lifeline and a burden. Visitors fill hotels and restaurants, support museums, and pay for the restoration of ancient buildings. Without them, many old town centers would struggle to maintain the very monuments that attract attention in the first place.\n\nYet the benefits are not shared evenly. As short-term rentals replace long-term housing, rents can rise beyond what local workers can afford, and shops that once served residents give way to souvenir stores. In the busiest districts, the people who give a city its character — bakers, tailors, families who have lived there for generations — may gradually move away.\n\nSome cities have responded by limiting cruise-ship arrivals, charging entry fees for their most crowded areas, or encouraging visitors to explore less famous neighborhoods. Such measures are controversial, since businesses that depend on tourism fear any reduction in visitor numbers. The challenge is to keep a city welcoming to guests without making it unlivable for hosts." },
+    { "id": "GAT-W2-PX", "title": "Old Ships’ Logbooks",
+      "text": "For centuries, sailors recorded the weather in their ships’ logbooks several times a day: the direction and strength of the wind, the state of the sea, and later the air pressure and temperature. These notes were written for practical reasons — to help with navigation and to document each voyage.\n\nToday, historians and climate scientists are transcribing thousands of these old logbooks. Because the logbooks record conditions at sea long before modern instruments were widespread, they help researchers reconstruct weather patterns from periods for which few other records exist." }
+  ],
+  "questions": [
+    {
+      "id": "GAT-W2-D01", "exam": "GAT", "week": 2, "bank": "diagnostic", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-PD",
+      "stem": "It can be inferred from the passage that the market became busier mainly because ______.",
+      "choices": [
+        "the new time suited people who were busy with work or school in the afternoon",
+        "stall owners lowered their prices after the change",
+        "the town council advertised the market in other towns",
+        "hot meals were cheaper than fruit and vegetables"
+      ],
+      "answer": 0,
+      "explanation": "The passage says families “arrived after work and school.” This implies that the Tuesday-afternoon time had clashed with work and school, and the evening time let these families attend.",
+      "distractors": {
+        "B": "Prices are never mentioned; this is speculation.",
+        "C": "Advertising is never mentioned.",
+        "D": "The passage says some stalls added hot meals but makes no comparison of prices."
+      },
+      "strategy": "An inference must be built from a specific clue in the text. Ask: which detail in the passage points to this answer?",
+      "evidence": ["Families arrived after work and school"]
+    },
+    {
+      "id": "GAT-W2-M01", "exam": "GAT", "week": 2, "bank": "modeled", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-PM",
+      "stem": "It can be inferred from paragraph 2 that minimum-order requirements ______.",
+      "choices": [
+        "are illegal in most countries",
+        "can lead customers to buy items they did not originally plan to buy",
+        "always save customers money",
+        "are used only by small retailers"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 describes a customer who “adds an extra item simply to reach that minimum.” Such an item was not part of her original purchase, so minimum-order rules can lead to unplanned buying.",
+      "distractors": {
+        "A": "Legality is never discussed — this goes beyond the text.",
+        "C": "The passage suggests the opposite: the customer may spend more than the shipping would have cost. “Always” is also an unsupported generalization.",
+        "D": "The size of retailers is not mentioned."
+      },
+      "strategy": "A valid inference is one short logical step from the text. If you need outside facts or the word “always,” you have gone too far.",
+      "evidence": ["A customer who adds an extra item simply to reach that minimum may end up spending more than she would have paid for shipping alone"],
+      "steps": [
+        { "title": "Identify the question type", "text": "“It can be inferred” means the answer is not stated word for word, but it must follow logically from what is stated. The question points you to paragraph 2.", "highlight": [] },
+        { "title": "Find the clue in paragraph 2", "text": "Read what the paragraph says about minimum orders. The key sentence describes a customer who adds an extra item “simply to reach that minimum.”", "highlight": ["requiring a minimum order before shipping becomes free", "A customer who adds an extra item simply to reach that minimum may end up spending more than she would have paid for shipping alone"] },
+        { "title": "Take one logical step", "text": "If the item was added simply to reach the minimum, the customer would not have bought it otherwise. Prediction: minimum orders can cause people to buy extra things.", "highlight": ["adds an extra item simply to reach that minimum"] },
+        { "title": "Eliminate speculation and overstatement", "text": "A (laws) and D (small retailers) bring in ideas the passage never mentions. C contradicts the paragraph — the customer may spend more — and “always” is a generalization.", "highlight": [], "eliminate": [0, 2, 3] },
+        { "title": "Confirm and extract the strategy", "text": "B is exactly one step from the text. Strategy: state what the text says, add one logical step, and stop — anything further is speculation.", "highlight": [], "highlightChoices": [1] }
+      ]
+    },
+    {
+      "id": "GAT-W2-M02", "exam": "GAT", "week": 2, "bank": "modeled", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-PM",
+      "stem": "The author’s discussion of free returns in paragraph 3 is based on the assumption that ______.",
+      "choices": [
+        "customers never keep the items they order",
+        "online stores should stop offering free returns",
+        "returned items are always resold at a lower price",
+        "the extra journeys and unsellable goods caused by returns carry real costs"
+      ],
+      "answer": 3,
+      "explanation": "The author says free returns “raise further questions” and then points to extra journeys and goods that cannot be resold. These details only count as problems if the author assumes they create real costs — the same idea that “someone pays” from paragraph 1.",
+      "distractors": {
+        "A": "The passage says many customers return “most” of what they order, not everything.",
+        "B": "The author raises questions but never recommends ending free returns.",
+        "C": "This contradicts the passage, which says some returned goods “cannot be resold at all.”"
+      },
+      "strategy": "An assumption is an unstated idea the author needs for the argument to work. Ask: what must the author believe for these details to matter?",
+      "evidence": ["Free returns raise further questions", "Each returned parcel makes another journey, and some returned goods cannot be resold at all", "Someone pays for these costs"],
+      "steps": [
+        { "title": "Identify the question type", "text": "This is an assumption question: you need the unstated belief that the author’s argument depends on. It will not appear directly in the passage.", "highlight": [] },
+        { "title": "Find the author’s point in paragraph 3", "text": "The author says free returns “raise further questions” and gives two details: extra journeys and goods that cannot be resold.", "highlight": ["Free returns raise further questions", "Each returned parcel makes another journey, and some returned goods cannot be resold at all"] },
+        { "title": "Connect it to the passage’s main idea", "text": "Paragraph 1 establishes that “free” services still cost someone money. Paragraph 3 applies the same logic to returns.", "highlight": ["Someone pays for these costs"] },
+        { "title": "Predict and eliminate", "text": "Prediction: the author assumes returns create real costs. A overstates “most” as “never keep.” B is a recommendation the author never makes. C contradicts “cannot be resold at all.”", "highlight": [], "eliminate": [0, 1, 2] },
+        { "title": "Confirm and extract the strategy", "text": "D is the hidden link that makes paragraph 3 an argument rather than a list of facts. Strategy: an assumption bridges the evidence and the author’s concern.", "highlight": [], "highlightChoices": [3] }
+      ]
+    },
+    {
+      "id": "GAT-W2-G01", "exam": "GAT", "week": 2, "bank": "guided", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-PG",
+      "stem": "The author says the comparison between Mars and the ocean floor “is not as strange as it sounds” in order to suggest that ______.",
+      "choices": [
+        "scientists have stopped mapping Mars",
+        "maps of Mars are mostly inaccurate",
+        "there is a logical explanation for a fact that seems surprising",
+        "the ocean floor is less important than Mars"
+      ],
+      "answer": 2,
+      "explanation": "Immediately after the phrase, the author explains why: water blocks the signals satellites use. The phrase prepares the reader for that explanation of a surprising fact.",
+      "distractors": {
+        "A": "Nothing suggests that the mapping of Mars has stopped.",
+        "B": "The passage implies the Mars maps are detailed, not inaccurate.",
+        "D": "The author never ranks the importance of Mars and the ocean floor; paragraph 3 stresses the value of ocean maps."
+      },
+      "strategy": "To infer why the author includes a phrase, read the sentence that follows it.",
+      "evidence": ["The comparison is not as strange as it sounds", "Water blocks the radio waves and light that satellites use"]
+    },
+    {
+      "id": "GAT-W2-G02", "exam": "GAT", "week": 2, "bank": "guided", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-PG",
+      "stem": "It can be inferred from paragraph 2 that mapping the ocean floor with sonar is slow mainly because ______.",
+      "choices": [
+        "each ship can cover only a limited area at a time",
+        "sound travels too slowly through water to be measured",
+        "sonar works only in shallow water",
+        "few ships are allowed to use sonar equipment"
+      ],
+      "answer": 0,
+      "explanation": "The paragraph links the time required to the fact that “a ship can map only a relatively narrow strip beneath it.” Covering a vast ocean in narrow strips takes many years.",
+      "distractors": {
+        "B": "The passage says sonar measures how long echoes take to return, so the sound can clearly be measured.",
+        "C": "Water depth is never mentioned as a limit.",
+        "D": "Permission to use sonar is not mentioned."
+      },
+      "strategy": "Look for cause words such as “because” and “so” — they often contain the basis for the inference.",
+      "evidence": ["Because a ship can map only a relatively narrow strip beneath it"]
+    },
+    {
+      "id": "GAT-W2-G03", "exam": "GAT", "week": 2, "bank": "guided", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-PG",
+      "stem": "Which of the following can be concluded from paragraph 3?",
+      "choices": [
+        "The high-resolution map of the ocean floor has already been completed.",
+        "Only government research vessels may contribute data to the project.",
+        "Undersea cables cannot be installed until the map is finished.",
+        "Mapping the ocean floor is too large a task for research vessels alone."
+      ],
+      "answer": 3,
+      "explanation": "The projects combine data from research vessels, fishing boats and private yachts. Combined with paragraph 2’s point that full mapping would take many years, this implies the task is too big for research ships alone.",
+      "distractors": {
+        "A": "The projects “aim to complete” the map, so it is not finished.",
+        "B": "Fishing boats and private yachts also contribute.",
+        "C": "The map would make installation “safer,” which does not mean installation is impossible without it."
+      },
+      "strategy": "Combine information across paragraphs, but check every word of the conclusion against the text.",
+      "evidence": ["combine data from research vessels, fishing boats, and even private yachts"]
+    },
+    {
+      "id": "GAT-W2-G04", "exam": "GAT", "week": 2, "bank": "guided", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-PG",
+      "stem": "The passage suggests that supporters of a complete seafloor map value it mainly because ______.",
+      "choices": [
+        "it would make satellites unnecessary",
+        "it would have practical benefits for safety and environmental protection",
+        "it would allow ships to travel faster",
+        "it would replace the existing maps of Mars"
+      ],
+      "answer": 1,
+      "explanation": "All three benefits supporters mention — tsunami warnings, protecting habitats and safer cable installation — are practical gains for safety and the environment.",
+      "distractors": {
+        "A": "Satellites remain useful for dry land; nothing suggests they would become unnecessary.",
+        "C": "Ship speed is not mentioned.",
+        "D": "Mars appears only in the opening comparison."
+      },
+      "strategy": "When a passage lists examples, the inference often names the category they share.",
+      "evidence": ["improve tsunami warnings, help protect marine habitats, and make undersea cables safer to install"]
+    },
+    {
+      "id": "GAT-W2-G05", "exam": "GAT", "week": 2, "bank": "guided", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-PG",
+      "stem": "The author would most likely agree with which of the following statements?",
+      "choices": [
+        "Collaboration among many kinds of vessels could speed up a task that would otherwise take a very long time.",
+        "Sonar is an outdated technology that should be replaced by satellites.",
+        "Maps of Mars are more useful than maps of the ocean floor.",
+        "Private yachts collect more accurate data than research vessels."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 2 says charting the ocean would take many years, and paragraph 3 describes projects that combine many vessels to complete the map. Together these support the idea that collaboration speeds up the work.",
+      "distractors": {
+        "B": "The author explains that satellites cannot map the seabed in detail, so replacing sonar with satellites contradicts the passage.",
+        "C": "The author never compares the usefulness of the two kinds of maps.",
+        "D": "The accuracy of different vessels is never compared."
+      },
+      "strategy": "“Would agree” answers must be supported by at least one clear statement in the passage; reject choices that compare things the author never compared.",
+      "evidence": ["charting the entire ocean this way would take many years of continuous work", "combine data from research vessels, fishing boats, and even private yachts"]
+    },
+    {
+      "id": "GAT-W2-F01", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-P1",
+      "stem": "It can be inferred that the science teachers originally viewed the garden mainly as ______.",
+      "choices": ["a way to raise money for the school", "a tool for teaching science", "a place for students to relax", "a solution to cafeteria shortages"],
+      "answer": 1,
+      "explanation": "The teachers “expected it to support their lessons on plant biology,” which means they saw it mainly as a teaching tool.",
+      "distractors": {
+        "A": "Raising money is never mentioned.",
+        "C": "Relaxation is not mentioned as the teachers’ purpose.",
+        "D": "The effect on the cafeteria was unexpected, so it cannot have been their original purpose."
+      },
+      "strategy": "Words like “expected” reveal a person’s original intentions.",
+      "evidence": ["expected it to support their lessons on plant biology"]
+    },
+    {
+      "id": "GAT-W2-F02", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-P1",
+      "stem": "It can be inferred from paragraph 2 that, over the year, many students ______.",
+      "choices": ["came to prefer delivered vegetables", "stopped eating in the cafeteria", "had always enjoyed eating spinach", "became more willing to eat vegetables they had grown themselves"],
+      "answer": 3,
+      "explanation": "Students first “refused to taste” their vegetables, but by the end of the year salads made with garden vegetables were selling out. This implies their attitude toward the vegetables they grew had changed.",
+      "distractors": {
+        "A": "Delivered-vegetable salads sold “no better than before,” so there is no sign of a new preference for them.",
+        "B": "Salads selling out shows students were still buying cafeteria food.",
+        "C": "At first, many refused to taste the spinach."
+      },
+      "strategy": "Compare the beginning and end of a paragraph; a change in behavior often supports the inference.",
+      "evidence": ["many students refused to taste the spinach and peppers they had grown", "salads made with garden vegetables were selling out almost every day"]
+    },
+    {
+      "id": "GAT-W2-F03", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-P1",
+      "stem": "What can be concluded from the comparison between the two kinds of salads?",
+      "choices": ["Salads made with the garden’s vegetables, not salads in general, became more popular.", "The cafeteria raised the price of salads made with delivered vegetables.", "Students stopped buying salads altogether.", "The delivered vegetables were of poor quality."],
+      "answer": 0,
+      "explanation": "Garden-vegetable salads sold out while delivered-vegetable salads “sold no better than before.” The increase in popularity was therefore specific to the garden vegetables.",
+      "distractors": {
+        "B": "Prices are never mentioned.",
+        "C": "Garden salads were selling out, so students were clearly buying salads.",
+        "D": "The passage gives no information about quality; this is speculation."
+      },
+      "strategy": "When a passage compares two groups, the inference usually concerns what made them different.",
+      "evidence": ["while salads made with delivered vegetables sold no better than before"]
+    },
+    {
+      "id": "GAT-W2-F04", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-P1",
+      "stem": "The author implies that the garden benefited some quiet students by ______.",
+      "choices": ["improving their scores in mathematics", "giving them leadership roles in the cafeteria", "providing an activity in which they became involved and engaged", "allowing them to leave lessons early"],
+      "answer": 2,
+      "explanation": "Students who “rarely spoke in class” stayed after school to water the beds and record growth “in careful detail.” This shows they found an activity that engaged them.",
+      "distractors": {
+        "A": "Mathematics scores are not mentioned.",
+        "B": "The cafeteria is not connected to these students.",
+        "D": "They stayed after school — the opposite of leaving early."
+      },
+      "strategy": "Implied benefits come from described behavior. What does staying after school willingly suggest?",
+      "evidence": ["several students who rarely spoke in class often stayed after school to water the beds"]
+    },
+    {
+      "id": "GAT-W2-F05", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-P1",
+      "stem": "Which word best describes the teachers’ reaction to the garden’s effect on students’ eating?",
+      "choices": ["surprised", "disappointed", "indifferent", "angry"],
+      "answer": 0,
+      "explanation": "The passage states that the teachers “did not expect the garden to change what students ate.” An unexpected positive result suggests surprise.",
+      "distractors": {
+        "B": "Nothing suggests the effect disappointed them; it was a positive change.",
+        "C": "The teachers noticed and reported the changes, which suggests interest, not indifference.",
+        "D": "There is no sign of anger."
+      },
+      "strategy": "For attitude questions, find the word in the text that reveals feeling or expectation.",
+      "evidence": ["They did not expect the garden to change what students ate"]
+    },
+    {
+      "id": "GAT-W2-F06", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-P2",
+      "stem": "It can be inferred from paragraph 1 that the author believes phones and poor habits ______.",
+      "choices": ["are the only cause of teenagers’ late nights", "have no effect on sleep", "are part of the explanation but not the whole of it", "affect adults more than teenagers"],
+      "answer": 2,
+      "explanation": "The author says these “can certainly play a part,” and paragraph 2 adds a biological cause “as well.” So they explain part, not all, of the problem.",
+      "distractors": {
+        "A": "Paragraph 2 introduces another cause, so they are not the only one.",
+        "B": "The author says they “can certainly play a part.”",
+        "D": "Adults’ phone use is never discussed."
+      },
+      "strategy": "Notice limiting language like “play a part” and “as well.” These signal a partial explanation.",
+      "evidence": ["these can certainly play a part", "point to a biological change as well"]
+    },
+    {
+      "id": "GAT-W2-F07", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-P2",
+      "stem": "Based on the passage, a typical ten-year-old, compared with a typical sixteen-year-old, probably ______.",
+      "choices": ["begins to feel sleepy earlier in the evening", "needs much less sleep", "wakes up later in the morning", "uses a phone more often at night"],
+      "answer": 0,
+      "explanation": "During adolescence teenagers begin to feel sleepy later “than they did as children.” A child therefore tends to feel sleepy earlier than a teenager.",
+      "distractors": {
+        "B": "The passage says teenagers’ sleep need remains high; it gives no basis for saying children need much less.",
+        "C": "Nothing suggests children wake later.",
+        "D": "Phone use by children is not discussed."
+      },
+      "strategy": "Comparisons in the text (“later than they did as children”) can be reversed to make a valid inference.",
+      "evidence": ["do not begin to feel sleepy until later in the evening than they did as children"]
+    },
+    {
+      "id": "GAT-W2-F08", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-P2",
+      "stem": "The example in paragraph 3 suggests that ______.",
+      "choices": ["going to bed earlier is always easy for teenagers", "teenagers who lose sleep are simply lazy", "most teenagers fall asleep before ten o’clock", "early school start times can conflict with teenagers’ natural sleep patterns"],
+      "answer": 3,
+      "explanation": "The teenager goes to bed as soon as he feels tired (midnight) but must wake at six for school, so he loses sleep. The example shows a conflict between early school times and his biology.",
+      "distractors": {
+        "A": "The example suggests the opposite: he cannot fall asleep earlier, because he does not feel tired.",
+        "B": "He goes to bed as soon as he is tired, so laziness is not the issue.",
+        "C": "The passage describes teenagers feeling sleepy later, not earlier."
+      },
+      "strategy": "Ask what problem an example illustrates — the inference is usually that problem in general terms.",
+      "evidence": ["falls asleep at midnight but must wake at six for school", "even if he goes to bed as soon as he feels tired"]
+    },
+    {
+      "id": "GAT-W2-F09", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-P2",
+      "stem": "The author’s argument in paragraph 3 assumes that ______.",
+      "choices": ["all teenagers go to bed at exactly the same time", "a person who feels tired is usually able to fall asleep soon afterward", "adults need more sleep than teenagers", "phones improve the quality of sleep"],
+      "answer": 1,
+      "explanation": "The example treats going to bed “as soon as he feels tired” as the best a teenager can do, which assumes that feeling tired is when a person can actually fall asleep.",
+      "distractors": {
+        "A": "The passage speaks of “many teenagers,” not all, and gives one example.",
+        "C": "This contradicts paragraph 2, which says teenagers usually need more sleep than adults.",
+        "D": "Nothing suggests phones improve sleep."
+      },
+      "strategy": "To find an assumption, look for an idea the argument treats as obvious without stating it.",
+      "evidence": ["even if he goes to bed as soon as he feels tired"]
+    },
+    {
+      "id": "GAT-W2-F10", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Foundation", "passageId": "GAT-W2-P2",
+      "stem": "The author would most likely say that criticizing teenagers for staying up late ______.",
+      "choices": ["is always justified", "will solve the problem quickly", "is the responsibility of schools rather than parents", "may overlook a biological cause of their behavior"],
+      "answer": 3,
+      "explanation": "The author presents a biological shift in the body’s clock that pushes sleepiness later. Criticism that blames only habits would overlook this cause.",
+      "distractors": {
+        "A": "The author argues that habits are not the whole story, so criticism is not “always” justified.",
+        "B": "The passage offers no evidence that criticism solves anything.",
+        "C": "The author does not assign responsibility to schools or parents."
+      },
+      "strategy": "Use the author’s main point to predict how the author would react to a related idea.",
+      "evidence": ["Sleep researchers, however, point to a biological change as well"]
+    },
+    {
+      "id": "GAT-W2-I01", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-P3",
+      "stem": "It can be inferred from paragraph 1 that coffeehouses were significant partly because they ______.",
+      "choices": ["brought together people who might not otherwise have met", "replaced private homes as places to live", "were open only to wealthy merchants", "were the places where coffee was first grown"],
+      "answer": 0,
+      "explanation": "Unlike private homes, coffeehouses “welcomed men from many backgrounds.” Gathering people from different backgrounds in one public place implies meetings that would not happen in private homes.",
+      "distractors": {
+        "B": "Coffeehouses were places to gather, not to live.",
+        "C": "They welcomed men from “many backgrounds,” not only the wealthy.",
+        "D": "Where coffee was grown is not discussed."
+      },
+      "strategy": "A contrast (“Unlike private homes…”) often reveals what made something new or important.",
+      "evidence": ["Unlike private homes, coffeehouses welcomed men from many backgrounds"]
+    },
+    {
+      "id": "GAT-W2-I02", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-P3",
+      "stem": "It can be inferred from paragraph 2 that attempts to close coffeehouses ______.",
+      "choices": ["were supported by most customers", "succeeded permanently in most cities", "failed largely because the coffeehouses remained popular", "were caused by a shortage of coffee"],
+      "answer": 2,
+      "explanation": "The closures “rarely lasted long”; the coffeehouses reopened and “their customers returned.” The customers’ return shows that continuing popularity undermined the closures.",
+      "distractors": {
+        "A": "The customers returned, which suggests they did not support the closures.",
+        "B": "The efforts “rarely lasted long,” so they were not permanent.",
+        "D": "The passage gives political and social reasons, not a shortage."
+      },
+      "strategy": "Read to the end of the paragraph: the outcome often explains why an earlier action succeeded or failed.",
+      "evidence": ["These efforts rarely lasted long; the coffeehouses reopened, and their customers returned"]
+    },
+    {
+      "id": "GAT-W2-I03", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-P3",
+      "stem": "The passage implies that some officials saw coffeehouses as a threat because ______.",
+      "choices": ["they sold coffee at very high prices", "conversations there could include criticism of those in power", "the storytellers performed too loudly", "they took business away from markets"],
+      "answer": 1,
+      "explanation": "Officials worried that coffeehouses “allowed people to criticize those in power.” Places where people freely discuss the news can become places of political criticism.",
+      "distractors": {
+        "A": "Prices are never mentioned.",
+        "C": "Noise is not given as a concern.",
+        "D": "Competition with markets is not mentioned."
+      },
+      "strategy": "Inference questions about attitudes are answered by the reasons the text gives for those attitudes.",
+      "evidence": ["allowed people to criticize those in power"]
+    },
+    {
+      "id": "GAT-W2-I04", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-P3",
+      "stem": "What relationship between paragraphs 1 and 3 does the author suggest?",
+      "choices": ["European coffeehouses were completely different from those in the Middle East.", "European coffeehouses were built to stop the spread of coffee drinking.", "Middle Eastern coffeehouses copied European business practices.", "Coffeehouses in both regions served as centers for sharing information."],
+      "answer": 3,
+      "explanation": "Paragraph 3 says European coffeehouses “played a similar role.” Paragraph 1 describes people hearing the news, and paragraph 3 describes merchants exchanging information about ships and prices.",
+      "distractors": {
+        "A": "The author explicitly calls their role “similar.”",
+        "B": "This makes no sense in context; the coffeehouses spread coffee drinking.",
+        "C": "This reverses the chronology: Middle Eastern coffeehouses came first."
+      },
+      "strategy": "Signal words like “similar” or “by contrast” tell you how two parts of a passage relate.",
+      "evidence": ["they played a similar role", "hear the latest news", "exchange information about ships and prices"]
+    },
+    {
+      "id": "GAT-W2-I05", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-P3",
+      "stem": "Which conclusion about coffeehouses is best supported by the passage?",
+      "choices": ["They were the main cause of economic growth in Europe.", "Their social role helped make them lasting and influential institutions.", "They were permanently banned in the seventeenth century.", "Historians agree that all insurance businesses began in coffeehouses."],
+      "answer": 1,
+      "explanation": "Coffeehouses survived repeated closures because customers kept returning, and in Europe they hosted the exchange of business information. Both points support the idea that their social role made them lasting and influential.",
+      "distractors": {
+        "A": "This is an unsupported generalization; the passage makes no claim about Europe’s economy as a whole.",
+        "C": "Closures “rarely lasted long.”",
+        "D": "“Some historians” argue that “certain” coffeehouses played this role — not all historians, and not all businesses."
+      },
+      "strategy": "Reject conclusions that turn “some” into “all” or “certain” into “every.”",
+      "evidence": ["the coffeehouses reopened, and their customers returned", "some historians argue that certain coffeehouses"]
+    },
+    {
+      "id": "GAT-W2-I06", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-P4",
+      "stem": "It can be inferred that the people who ask whether language learning is still worth the effort believe that ______.",
+      "choices": ["language teachers are paid too much", "translation apps are too expensive for most travelers", "learning a language is easier than it used to be", "translation apps may make language skills less necessary"],
+      "answer": 3,
+      "explanation": "The question arises from the apps’ convenience. People asking whether learning is “still worth the effort” must think the apps might replace the need to speak another language.",
+      "distractors": {
+        "A": "Teachers’ pay is never mentioned.",
+        "B": "The passage stresses the apps’ convenience, not their cost.",
+        "C": "The difficulty of learning is not discussed."
+      },
+      "strategy": "Ask what belief would make someone raise a particular question.",
+      "evidence": ["This convenience has led some people to ask whether learning a foreign language is still worth the effort"]
+    },
+    {
+      "id": "GAT-W2-I07", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-P4",
+      "stem": "It can be inferred from paragraph 2 that language teachers consider understanding a joke to be ______.",
+      "choices": ["unimportant for serious learners", "something that depends on more than knowing the words", "easy to achieve with a translation app", "the main reason people study languages"],
+      "answer": 1,
+      "explanation": "Teachers argue that an app “can supply the words” but cannot help a speaker understand a joke. This implies that understanding jokes requires more than vocabulary.",
+      "distractors": {
+        "A": "Teachers list it as something worth learning, so they do not consider it unimportant.",
+        "C": "Teachers say the app cannot provide this.",
+        "D": "It is one example among several, not the main reason."
+      },
+      "strategy": "A contrast (“X can do this, but it cannot do that”) implies that the second thing needs something extra.",
+      "evidence": ["An app can supply the words, they argue, but it cannot"]
+    },
+    {
+      "id": "GAT-W2-I08", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-P4",
+      "stem": "The author implies that looking at a screen during a conversation ______.",
+      "choices": ["is impolite in every situation", "improves the accuracy of a translation", "can weaken the personal connection between speakers in important relationships", "is necessary when ordering a meal"],
+      "answer": 2,
+      "explanation": "The author says the loss of attention “hardly matters” in brief exchanges but “may matter a great deal” in friendships or negotiations — relationships where personal connection is important.",
+      "distractors": {
+        "A": "The author says it hardly matters in brief exchanges, so “every situation” is an unsupported generalization.",
+        "B": "Accuracy is not connected to looking at the screen.",
+        "D": "Nothing says it is necessary."
+      },
+      "strategy": "Notice when an author limits a claim to certain situations, and reject answers that drop the limit.",
+      "evidence": ["In brief exchanges this hardly matters; in a friendship or a business negotiation, it may matter a great deal"]
+    },
+    {
+      "id": "GAT-W2-I09", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-P4",
+      "stem": "Which of the following can be concluded about the author’s view of translation apps?",
+      "choices": ["The author sees them as useful for some purposes but limited for others.", "The author believes travelers should not use them.", "The author thinks they will soon replace language teachers.", "The author considers them inaccurate for simple requests."],
+      "answer": 0,
+      "explanation": "The author calls the apps “remarkably convenient” for travelers but presents their limits in conversation and relationships — a balanced view.",
+      "distractors": {
+        "B": "The author praises their convenience for travelers.",
+        "C": "The passage presents teachers’ arguments for continuing to learn languages.",
+        "D": "The author describes them as convenient for ordering meals and asking directions."
+      },
+      "strategy": "When an author gives both advantages and drawbacks, expect a balanced answer.",
+      "evidence": ["the technology is remarkably convenient", "There is also a question of attention"]
+    },
+    {
+      "id": "GAT-W2-I10", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-P4",
+      "stem": "The teachers’ mention of recognizing sarcasm suggests that ______.",
+      "choices": ["sarcasm is rare in most languages", "apps translate sarcasm more accurately than people do", "meaning can depend on tone and context, not only on words", "language learners should avoid using sarcasm"],
+      "answer": 2,
+      "explanation": "Sarcasm means saying the opposite of what one means, signaled by tone and context. Teachers say an app supplying the words cannot detect it, implying meaning goes beyond the words themselves.",
+      "distractors": {
+        "A": "How common sarcasm is, is not discussed.",
+        "B": "This contradicts the teachers’ point that apps cannot do this.",
+        "D": "No advice about using sarcasm is given."
+      },
+      "strategy": "Examples are chosen for a reason. Ask what feature of the example makes it support the author’s point.",
+      "evidence": ["to recognize when someone is being sarcastic"]
+    },
+    {
+      "id": "GAT-W2-A01", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-P5",
+      "stem": "It can be inferred that the businesses described in paragraph 1 assume that ______.",
+      "choices": ["customers prefer shopping in person", "offering fewer options reduces their costs", "offering more options will attract or satisfy more customers", "psychologists support their strategy"],
+      "answer": 2,
+      "explanation": "Businesses “compete to offer customers ever more options,” and the author names the assumption: “more choice must be better.” For businesses, this means more options will win or please customers.",
+      "distractors": {
+        "A": "Online shops and streaming services are included, so in-person shopping is not the point.",
+        "B": "The businesses are increasing options, not reducing them.",
+        "D": "Paragraph 2 says some psychologists challenged the assumption."
+      },
+      "strategy": "Assumptions often hide behind behavior. Ask why someone would act this way.",
+      "evidence": ["compete to offer customers ever more options", "if some choice is good, more choice must be better"]
+    },
+    {
+      "id": "GAT-W2-A02", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-P5",
+      "stem": "It can be inferred from paragraph 2 that, in the jam experiment, the larger selection ______.",
+      "choices": ["was offered at a lower price", "contained only unfamiliar flavors", "was preferred by most shoppers once they tasted the jams", "led a smaller proportion of shoppers to make a purchase"],
+      "answer": 3,
+      "explanation": "Shoppers offered the small selection were “more likely to buy one,” so a smaller proportion of those offered the large selection bought jam.",
+      "distractors": {
+        "A": "Prices are not mentioned.",
+        "B": "The flavors are not described; this is speculation.",
+        "C": "Nothing is said about tasting preferences, and the result points the other way."
+      },
+      "strategy": "“More likely” statements can be restated from the other group’s point of view.",
+      "evidence": ["were more likely to buy one than shoppers who were offered a much larger selection"]
+    },
+    {
+      "id": "GAT-W2-A03", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-P5",
+      "stem": "The word “however” at the start of paragraph 3 signals that the later studies ______.",
+      "choices": ["complicated the conclusion suggested by the earlier experiment", "confirmed every finding of the jam experiment", "were carried out by the same researchers", "examined only online shopping"],
+      "answer": 0,
+      "explanation": "“However” introduces a contrast: the later studies found “mixed results,” showing that large selections do not always discourage buyers. That complicates the earlier conclusion.",
+      "distractors": {
+        "B": "Mixed results do not confirm every finding.",
+        "C": "The researchers’ identities are not given.",
+        "D": "The settings of the later studies are not specified."
+      },
+      "strategy": "Transition words reveal the relationship between ideas — “however” means the next idea qualifies or contradicts the previous one.",
+      "evidence": ["Later studies, however, have produced mixed results"]
+    },
+    {
+      "id": "GAT-W2-A04", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-P5",
+      "stem": "Which of the following would the author most likely regard as an unsupported generalization?",
+      "choices": ["Large selections sometimes discourage buyers.", "Offering more choices always makes customers less happy.", "Shoppers who know what they want may handle many options well.", "The way options are presented can affect people’s decisions."],
+      "answer": 1,
+      "explanation": "The author concludes that the effects of choice “depend on who is choosing and how the options are presented.” A claim that more choice “always” makes customers less happy ignores this dependence.",
+      "distractors": {
+        "A": "The author reports that this happened “in some situations.”",
+        "C": "The author says large assortments helped “particularly when shoppers already knew what they wanted.”",
+        "D": "This matches the author’s final sentence."
+      },
+      "strategy": "Absolute words (“always,” “never,” “all”) are the usual mark of an unsupported generalization.",
+      "evidence": ["its effects depend on who is choosing and how the options are presented"]
+    },
+    {
+      "id": "GAT-W2-A05", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-P5",
+      "stem": "Based on the passage, a shopper who already knows exactly which product she wants is most likely to ______.",
+      "choices": ["be relatively untroubled by a very large selection", "refuse to choose from a large selection", "prefer stores that offer only one product", "behave like the shoppers in the small-selection group"],
+      "answer": 0,
+      "explanation": "Paragraph 3 says large assortments made no difference or even helped “particularly when shoppers already knew what they wanted.” Such a shopper is unlikely to be troubled by many options.",
+      "distractors": {
+        "B": "Refusing to choose is the problem the passage links to feeling overwhelmed, which this shopper is less likely to experience.",
+        "C": "Nothing suggests a preference for a single option.",
+        "D": "The passage does not connect such shoppers to the small-selection group; this speculates beyond the text."
+      },
+      "strategy": "Apply a general statement from the passage to the specific case described in the question.",
+      "evidence": ["particularly when shoppers already knew what they wanted"]
+    },
+    {
+      "id": "GAT-W2-A06", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-P6",
+      "stem": "It can be inferred from paragraph 1 that tourism helps to preserve historic monuments by ______.",
+      "choices": ["discouraging new construction near them", "providing money that pays for their upkeep", "limiting the number of people who visit them", "moving valuable objects into museums"],
+      "answer": 1,
+      "explanation": "Visitors “pay for the restoration of ancient buildings,” and without them old centers “would struggle to maintain” their monuments. Tourism therefore preserves monuments by funding their maintenance.",
+      "distractors": {
+        "A": "Construction is not discussed.",
+        "C": "Tourism increases visitor numbers rather than limiting them.",
+        "D": "Moving objects is not mentioned; museums are supported, not filled from monuments."
+      },
+      "strategy": "Combine two statements: what tourists provide, and what would happen without them.",
+      "evidence": ["pay for the restoration of ancient buildings", "would struggle to maintain the very monuments"]
+    },
+    {
+      "id": "GAT-W2-A07", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-P6",
+      "stem": "The author implies that the replacement of residents’ shops by souvenir stores ______.",
+      "choices": ["can make a district less suited to the needs of the people who live there", "increases the number of local workers living in the district", "is required by law in most historic cities", "has no effect on a city’s character"],
+      "answer": 0,
+      "explanation": "Shops “that once served residents” give way to stores aimed at tourists, so residents lose services they rely on. The district becomes less suited to everyday life.",
+      "distractors": {
+        "B": "The passage says local workers may be priced out and move away.",
+        "C": "No laws are mentioned.",
+        "D": "The paragraph links these changes to the loss of “the people who give a city its character.”"
+      },
+      "strategy": "Look at what is lost in a change, not just what replaces it.",
+      "evidence": ["shops that once served residents give way to souvenir stores"]
+    },
+    {
+      "id": "GAT-W2-A08", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-P6",
+      "stem": "Which assumption underlies the author’s concern in paragraph 2?",
+      "choices": ["Tourists prefer hotels to short-term rentals.", "Souvenir stores earn less money than bakeries.", "All residents of historic cities work in tourism.", "Long-time residents contribute to what makes a city distinctive."],
+      "answer": 3,
+      "explanation": "The author worries that bakers, tailors and long-established families may move away, describing them as “the people who give a city its character.” The concern assumes that such residents are part of what makes the city distinctive.",
+      "distractors": {
+        "A": "Tourists’ accommodation preferences are not part of the argument.",
+        "B": "Earnings are not compared.",
+        "C": "The passage mentions local workers priced out by rents, which does not mean all residents work in tourism."
+      },
+      "strategy": "An author’s worry reveals an assumption about what is valuable.",
+      "evidence": ["the people who give a city its character"]
+    },
+    {
+      "id": "GAT-W2-A09", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-P6",
+      "stem": "It can be inferred that businesses that depend on tourism oppose some of the measures in paragraph 3 because the measures ______.",
+      "choices": ["would increase the number of cruise ships", "were designed by tourists rather than residents", "might reduce their income", "apply only to residents"],
+      "answer": 2,
+      "explanation": "These businesses “fear any reduction in visitor numbers.” Since their income comes from visitors, fewer visitors would mean less income.",
+      "distractors": {
+        "A": "One measure limits cruise-ship arrivals — the opposite.",
+        "B": "Who designed the measures is not mentioned.",
+        "D": "Entry fees and visitor guidance target tourists, not residents."
+      },
+      "strategy": "Connect a group’s fear to its interests to infer its reasoning.",
+      "evidence": ["businesses that depend on tourism fear any reduction in visitor numbers"]
+    },
+    {
+      "id": "GAT-W2-A10", "exam": "GAT", "week": 2, "bank": "independent", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Advanced", "passageId": "GAT-W2-P6",
+      "stem": "Which statement best captures the author’s overall position?",
+      "choices": ["Historic cities should stop accepting tourists.", "Tourism has no real benefits for historic cities.", "Residents should move out of historic centers to make room for visitors.", "Cities must balance the economic benefits of tourism against its effects on residents."],
+      "answer": 3,
+      "explanation": "The author calls tourism “both a lifeline and a burden” and ends by describing the challenge of staying welcoming to guests without becoming unlivable for hosts — a call for balance.",
+      "distractors": {
+        "A": "The author values the money tourism brings and never proposes ending it.",
+        "B": "Paragraph 1 lists several real benefits.",
+        "C": "The author is concerned about residents leaving, not encouraging it."
+      },
+      "strategy": "The opening and closing sentences of a balanced passage usually reveal the author’s position together.",
+      "evidence": ["tourism is both a lifeline and a burden", "keep a city welcoming to guests without making it unlivable for hosts"]
+    },
+    {
+      "id": "GAT-W2-X01", "exam": "GAT", "week": 2, "bank": "exit", "domain": "Reading Comprehension", "skill": "Inference", "difficulty": "Intermediate", "passageId": "GAT-W2-PX",
+      "stem": "It can be inferred from the passage that the sailors who kept these logbooks ______.",
+      "choices": ["intended their notes to be used by climate scientists", "recorded the weather only during storms", "did not anticipate the scientific value their records would later have", "used the same instruments that modern scientists use"],
+      "answer": 2,
+      "explanation": "The notes were written “for practical reasons” — navigation and documenting voyages. Today they serve climate research, a use the sailors could not have had in mind.",
+      "distractors": {
+        "A": "The passage says the notes had practical purposes, not scientific ones.",
+        "B": "They recorded weather “several times a day.”",
+        "D": "The logbooks date from before modern instruments were widespread."
+      },
+      "strategy": "Compare the original purpose described in the text with the later use. The gap between them supports the inference.",
+      "evidence": ["These notes were written for practical reasons", "help researchers reconstruct weather patterns"]
+    }
+  ]
+}

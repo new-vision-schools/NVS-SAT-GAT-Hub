@@ -1,0 +1,1917 @@
+{
+  "meta": {
+    "exam": "GAT",
+    "set": "Final GAT mini-mocks",
+    "note": "Original, unofficial GAT-style verbal practice. Not official ETEC material. The distribution and timing are platform choices, not official ETEC specifications."
+  },
+  "passages": [
+    {
+      "id": "GAT-SIM-M1-PL",
+      "title": "Messages on the Wing",
+      "text": "For centuries before the telegraph and the telephone, people sent urgent messages with homing pigeons. These birds have a remarkable ability to return to their home loft, sometimes from hundreds of kilometers away, and armies, merchants and news services all made use of it.\n\nA pigeon post worked in only one direction. Birds raised in a loft in one city were carried in cages to another place. When a message needed to be sent, a small, light note was tied to a bird’s leg and the bird was released. It then flew straight back to its own loft, where the message was collected.\n\nEqually impressive is the way the birds find their route. Researchers believe that pigeons combine several cues, including the position of the sun and Earth’s magnetic field, and some studies suggest that they also recognize familiar landmarks and even smells. They can therefore stay on course over ground they have never crossed before.\n\nThe spread of the electric telegraph in the nineteenth century made pigeon messages far less important, although the birds were still used in wartime emergencies when other systems failed. Today, pigeon racing keeps the old skills alive, and the birds’ navigation remains an active subject of scientific study."
+    },
+    {
+      "id": "GAT-SIM-M1-PS1",
+      "title": "A Review of the City Atlas",
+      "text": "The new atlas of the city is handsome, printed on heavy paper with bright maps of every district. Unfortunately, its beauty hides serious problems. Several neighborhoods are labeled with names that have not been used for decades, two new bridges are missing entirely, and the index lists streets that the maps do not show. Readers looking for a reliable guide should look elsewhere."
+    },
+    {
+      "id": "GAT-SIM-M1-PS2",
+      "title": "A Growing Festival",
+      "text": "The festival began as a small gathering of local musicians in a village square. Over twenty years it has burgeoned into an event that attracts performers from across the region and tens of thousands of visitors each summer."
+    },
+    {
+      "id": "GAT-SIM-M1-PS3",
+      "title": "Two Feeders",
+      "text": "Researchers placed identical bird feeders in two gardens. In the first garden, the feeder hung beside a dense hedge; in the second, it stood in the middle of an open lawn. Small birds visited the hedge-side feeder far more often, and whenever a hawk flew over, they vanished into the branches within seconds."
+    },
+    {
+      "id": "GAT-SIM-M2-PL",
+      "title": "Why Teenagers Stay Up Late",
+      "text": "Parents often assume that teenagers stay up late simply because they prefer screens to sleep. Sleep researchers, however, point to a change in the body’s internal clock. During adolescence, the release of melatonin, a hormone that signals the body to prepare for sleep, tends to begin later in the evening than it does in younger children and in most adults.\n\nThis shift means that many teenagers do not feel sleepy until late at night. Yet school often begins early in the morning, so students may have to wake up before their bodies have had enough rest. Sleep experts generally recommend that teenagers sleep eight to ten hours a night, but surveys suggest that many get considerably less on school nights.\n\nSome school districts have responded by moving their start times later. Studies of these changes have reported that students slept longer on average, and several found improvements in attendance. Critics note that later start times can complicate bus schedules, after-school activities and parents’ work routines, and that is one reason many districts have been slow to adopt them."
+    },
+    {
+      "id": "GAT-SIM-M2-PS1",
+      "title": "Pressing On",
+      "text": "Most of the explorer’s companions turned back when the weather worsened, but she pressed on, resolute in her plan to reach the northern coast before winter."
+    },
+    {
+      "id": "GAT-SIM-M2-PS2",
+      "title": "On Video Games",
+      "text": "Some critics dismiss video games as a waste of time. That view ignores a growing body of research suggesting that certain games can improve players’ spatial reasoning and problem-solving. Of course, not every game offers these benefits, and hours spent playing are hours not spent elsewhere. But to condemn all games is as careless as to praise them all."
+    },
+    {
+      "id": "GAT-SIM-M2-PS3",
+      "title": "The Kingdom of Aksum",
+      "text": "The Kingdom of Aksum, centered in what is now northern Ethiopia and Eritrea, was a major trading power in the first centuries CE. It minted its own coins in gold, silver and bronze, and its merchants traded ivory and other goods with the Roman world, Arabia and India."
+    },
+    {
+      "id": "GAT-SIM-M3-PL",
+      "title": "Coastal Guardians",
+      "text": "Mangroves are trees and shrubs that grow along tropical and subtropical coastlines, where their roots stand in salty water that would kill most land plants. Some species filter out salt at their roots; others store it in older leaves, which they later shed.\n\nThese coastal forests provide a remarkable range of services. Their dense, tangled roots slow incoming waves, reducing erosion and offering some protection to coastal villages during storms. Young fish shelter among the roots, and many commercially important species spend part of their lives there. Mangrove soils also store large amounts of carbon, often more per hectare than many inland forests.\n\nDespite these benefits, mangroves have been cleared in many regions to make way for shrimp farms, ports and housing. Fortunately, a growing number of communities are now replanting them. Such efforts are encouraging, but planting alone is not enough: young mangroves survive only where the water flow and soil conditions suit them, and projects that ignore those needs often fail."
+    },
+    {
+      "id": "GAT-SIM-M3-PS1",
+      "title": "A Short-Lived Treaty",
+      "text": "At first the treaty seemed durable, but within two years both sides had broken its terms, and it collapsed."
+    },
+    {
+      "id": "GAT-SIM-M3-PS2",
+      "title": "A New Menu",
+      "text": "The chef’s new menu is spare: each dish contains only three or four ingredients, chosen so that a single flavor can stand out."
+    },
+    {
+      "id": "GAT-SIM-M3-PS3",
+      "title": "Lights on the Riverside",
+      "text": "When the town installed streetlights along the riverside path, the number of people walking there after dark doubled within a year. Over the same period, the café beside the path extended its closing time from 7 p.m. to 10 p.m."
+    }
+  ],
+  "questions": [
+    {
+      "id": "GAT-SIM-M1-01",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "choices": [
+        "tall : short",
+        "giant : castle",
+        "tiny : minute",
+        "heavy : weight"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Antonyms, not synonyms.",
+        "B": "An association from stories, not similar meanings.",
+        "D": "Heavy describes weight (attribute–dimension)."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "HUGE",
+        "ENORMOUS"
+      ],
+      "relationship": "synonyms",
+      "concept": "synonyms",
+      "explanation": "Relationship: Huge means almost the same as enormous. Test the correct pair in the same sentence: tiny means almost the same as minute (very small).",
+      "strategy": "State the relationship as a full sentence, test every pair in that sentence and check the direction."
+    },
+    {
+      "id": "GAT-SIM-M1-02",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "choices": [
+        "ruler : length",
+        "clock : alarm",
+        "compass : map",
+        "length : ruler"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "An alarm is a feature of some clocks, not what a clock measures.",
+        "C": "A compass and a map are used together (association).",
+        "D": "Reversed: the quantity comes first."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "THERMOMETER",
+        "TEMPERATURE"
+      ],
+      "relationship": "instrument–measurement",
+      "concept": "instrument–measurement",
+      "explanation": "Relationship: A thermometer is an instrument that measures temperature. Test the correct pair in the same sentence: a ruler is an instrument that measures length.",
+      "strategy": "State the relationship as a full sentence, test every pair in that sentence and check the direction."
+    },
+    {
+      "id": "GAT-SIM-M1-03",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "choices": [
+        "smoke : chimney",
+        "wave : ocean",
+        "fire : spark",
+        "spark : fire"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Smoke rises through a chimney (thing–place).",
+        "B": "A wave is part of the ocean.",
+        "C": "Reversed: the effect comes first."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "EARTHQUAKE",
+        "TSUNAMI"
+      ],
+      "relationship": "cause–effect",
+      "concept": "cause–effect",
+      "explanation": "Relationship: An earthquake can cause a tsunami. Test the correct pair in the same sentence: a spark can cause a fire.",
+      "strategy": "State the relationship as a full sentence, test every pair in that sentence and check the direction."
+    },
+    {
+      "id": "GAT-SIM-M1-04",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "choices": [
+        "stanza : verse",
+        "lullaby : song",
+        "poet : elegy",
+        "melody : music"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "A stanza is a unit within verse (part–whole), not a type.",
+        "C": "A poet writes an elegy (agent–product).",
+        "D": "A melody is an element of music, not a type of composition."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "ELEGY",
+        "POEM"
+      ],
+      "relationship": "classification",
+      "concept": "classification",
+      "explanation": "Relationship: An elegy is a type of poem. Test the correct pair in the same sentence: a lullaby is a type of song.",
+      "strategy": "If two pairs seem to fit, make the relationship more specific (type of vs. part of)."
+    },
+    {
+      "id": "GAT-SIM-M1-05",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Intermediate",
+      "format": "odd-one-out",
+      "choices": [
+        "inch",
+        "meter",
+        "mile",
+        "kilogram"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "“inch” belongs to the group: a unit of length.",
+        "B": "“meter” belongs to the group: a unit of length.",
+        "C": "“mile” belongs to the group: a unit of length."
+      },
+      "stem": "Which of the following is the odd one out?",
+      "concept": "semantic classification",
+      "ambiguityReview": "Rival rules checked: metric vs. imperial splits the words 2–2 (meter and kilogram vs. inch and mile), so it cannot identify a single answer; “long distances” fits only mile. No competing three-word rule exists.",
+      "explanation": "Precise rule: inch, meter and mile are units of length. A kilogram is a unit of mass.",
+      "strategy": "Find the most precise feature shared by exactly three words, then check that no other rule would exclude a different single word."
+    },
+    {
+      "id": "GAT-SIM-M1-06",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Advanced",
+      "format": "odd-one-out",
+      "choices": [
+        "democracy",
+        "constitution",
+        "monarchy",
+        "oligarchy"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "“democracy” belongs to the group: a form of government.",
+        "C": "“monarchy” belongs to the group: a form of government.",
+        "D": "“oligarchy” belongs to the group: a form of government."
+      },
+      "stem": "Which of the following is the odd one out?",
+      "concept": "categories and subcategories",
+      "ambiguityReview": "Rival rules checked: rule by many / one / few gives three different answers rather than a shared feature; all four relate to politics (too broad). No rule isolates another single word.",
+      "explanation": "Precise rule: democracy, monarchy and oligarchy are forms of government. A constitution is a document that sets out how a government works, not a form of government.",
+      "strategy": "Find the most precise feature shared by exactly three words, then check that no other rule would exclude a different single word."
+    },
+    {
+      "id": "GAT-SIM-M1-07",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "choices": [
+        "quiet",
+        "crowded",
+        "bright",
+        "modern"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "A crowded room would be noisy.",
+        "C": "Brightness does not explain hearing a clock.",
+        "D": "Being modern does not explain the silence."
+      },
+      "blanks": 1,
+      "concept": "single blank (result)",
+      "passage": "The library was so ______ that you could hear the clock ticking on the far wall.",
+      "stem": "Choose the word that best completes the sentence.",
+      "explanation": "Hearing a clock across the room shows how silent the library was: “quiet.”",
+      "strategy": "“So… that” links the blank to its result."
+    },
+    {
+      "id": "GAT-SIM-M1-08",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "choices": [
+        "dangerous — cautious",
+        "promising — enthusiastic",
+        "promising — cautious",
+        "ineffective — hopeful"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Blank 2 fits, but “Although dangerous… remained cautious” has no contrast.",
+        "B": "Blank 1 fits, but “Although promising… remained enthusiastic” has no contrast, and waiting for confirmation suggests caution.",
+        "D": "An ineffective medicine would not need its safety confirmed before use; the logic fails."
+      },
+      "blanks": 2,
+      "concept": "double blank (concession)",
+      "passage": "Although the new medicine was ______ in early trials, doctors remained ______ until larger studies confirmed its safety.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "explanation": "Blank 1: early trials were positive (“promising”). Blank 2: “Although” and “until larger studies confirmed its safety” show doctors were careful: “cautious.” Both blanks must fit.",
+      "strategy": "In double blanks, check each blank against the signal word."
+    },
+    {
+      "id": "GAT-SIM-M1-09",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "causality",
+      "replacement": "tightly",
+      "passage": "The driver gripped the steering wheel **loosely** and **slowed** down because the road was **icy** and **dangerous**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "loosely",
+        "slowed",
+        "icy",
+        "dangerous"
+      ],
+      "answer": 0,
+      "explanation": "An icy, dangerous road makes a careful driver hold the wheel firmly and slow down. “loosely” contradicts this meaning. A contextually appropriate replacement is “tightly.”",
+      "distractors": {
+        "B": "“slowed” fits: slowing down is a sensible response to ice.",
+        "C": "“icy” fits: it explains the danger.",
+        "D": "“dangerous” fits: it states why the driver is careful."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M1-10",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "contextual appropriateness",
+      "replacement": "welcome",
+      "passage": "Children can **touch** most of the objects, the guides **discourage** questions, and the displays are **colorful**, so the exhibit is **popular** with families.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "touch",
+        "discourage",
+        "colorful",
+        "popular"
+      ],
+      "answer": 1,
+      "explanation": "Every detail explains why the exhibit appeals to families. “discourage” contradicts this meaning. A contextually appropriate replacement is “welcome.”",
+      "distractors": {
+        "A": "“touch” fits: hands-on objects appeal to children.",
+        "C": "“colorful” fits: bright displays attract families.",
+        "D": "“popular” fits: it states the result."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M1-11",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "continuation",
+      "replacement": "success",
+      "passage": "The team’s **careful** preparation paid off: the launch went **smoothly**, the rocket reached **orbit**, and the mission was declared a **failure**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "careful",
+        "smoothly",
+        "orbit",
+        "failure"
+      ],
+      "answer": 3,
+      "explanation": "“Paid off” and the colon introduce a list of good results. “failure” contradicts this meaning. A contextually appropriate replacement is “success.”",
+      "distractors": {
+        "A": "“careful” fits: careful preparation is what paid off.",
+        "B": "“smoothly” fits: a smooth launch is a good result.",
+        "C": "“orbit” fits: reaching orbit is a good result."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M1-12",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "absolute vs. qualified",
+      "replacement": "certain",
+      "passage": "The scientist’s claim was **modest**: she argued only that the drug **might** ease symptoms in **some** patients under **all** conditions.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "modest",
+        "might",
+        "some",
+        "all"
+      ],
+      "answer": 3,
+      "explanation": "The colon explains a modest, limited claim: “only,” “might” and “some” all qualify it. “all” contradicts this meaning. A contextually appropriate replacement is “certain.”",
+      "distractors": {
+        "A": "“modest” fits: it names the limited claim.",
+        "B": "“might” fits: it qualifies the claim.",
+        "C": "“some” fits: it limits the claim to part of the group."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M1-13",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "choices": [
+        "the invention of the electric telegraph",
+        "the rules of modern pigeon racing",
+        "the use of homing pigeons to carry messages, how the birds find their way and how their role changed",
+        "how armies communicate in wartime today"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "The telegraph appears only in the last paragraph.",
+        "B": "Racing is mentioned once, as a detail.",
+        "D": "The passage is mostly about pigeon messages in the past."
+      },
+      "passageId": "GAT-SIM-M1-PL",
+      "concept": "main idea",
+      "stem": "The passage is mainly about ______.",
+      "explanation": "The passage explains what a pigeon post was, how it was organized, how pigeons navigate and how the telegraph reduced their importance. The first choice covers all four paragraphs.",
+      "strategy": "A main idea must cover every paragraph.",
+      "evidence": [
+        "people sent urgent messages with homing pigeons"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M1-14",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "choices": [
+        "the birds could carry only light notes",
+        "each bird flew back only to its own home loft",
+        "the cages could be used only once",
+        "messages could be written in only one city"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "This is true, but it explains the size of the message, not its direction.",
+        "C": "Not mentioned.",
+        "D": "Not mentioned."
+      },
+      "passageId": "GAT-SIM-M1-PL",
+      "concept": "supporting detail",
+      "stem": "According to paragraph 2, a pigeon post worked in only one direction because ______.",
+      "explanation": "Birds were carried away from their loft and, when released, flew “straight back to its own loft.” So messages could travel only toward the loft.",
+      "strategy": "Locate the paragraph named in the question and find the stated reason.",
+      "evidence": [
+        "A pigeon post worked in only one direction",
+        "It then flew straight back to its own loft"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M1-15",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "the researchers",
+        "the familiar landmarks",
+        "the pigeons",
+        "the studies"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Researchers study the birds; they do not stay on course over unfamiliar ground.",
+        "B": "Landmarks do not travel or keep a course.",
+        "D": "Studies cannot fly or stay on course."
+      },
+      "passageId": "GAT-SIM-M1-PL",
+      "concept": "pronoun or demonstrative reference (they)",
+      "stem": "The word “They” in the last sentence of paragraph 3 refers to ______.",
+      "explanation": "“They can therefore stay on course”: only the pigeons, which use the cues just described, travel and keep a course.",
+      "strategy": "Substitute each choice for the pronoun; only one makes sense.",
+      "evidence": [
+        "pigeons combine several cues",
+        "They can therefore stay on course"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M1-16",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "ordinary",
+        "extraordinary",
+        "useful",
+        "dangerous"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "This is a synonym of “remarkable,” not an opposite.",
+        "C": "Usefulness is related to the birds’ value, but it is not the opposite of “remarkable.”",
+        "D": "Danger is unrelated to the meaning of “remarkable.”"
+      },
+      "passageId": "GAT-SIM-M1-PL",
+      "concept": "opposite meaning in context",
+      "stem": "In paragraph 1, the word “remarkable” is opposite in meaning to ______.",
+      "explanation": "A remarkable ability is unusual and worth noticing. The opposite is “ordinary.”",
+      "strategy": "Decide the word’s meaning in context, then find its opposite.",
+      "evidence": [
+        "a remarkable ability to return to their home loft"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M1-17",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "choices": [
+        "Paragraph 3 gives an example of the cages described in paragraph 2.",
+        "Paragraph 3 contradicts the description in paragraph 2.",
+        "Paragraph 2 explains how a pigeon post was organized, and paragraph 3 turns to the equally notable question of how the birds navigate.",
+        "Paragraph 3 explains why the notes in paragraph 2 had to be light."
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "Paragraph 3 is about navigation, not cages.",
+        "B": "Nothing is contradicted.",
+        "D": "Paragraph 3 does not discuss the notes."
+      },
+      "passageId": "GAT-SIM-M1-PL",
+      "concept": "relationship between ideas",
+      "stem": "What is the relationship between paragraph 2 and paragraph 3?",
+      "explanation": "“Equally impressive is the way the birds find their route” links paragraph 3 to paragraph 2 and shifts from how the system was organized to how the birds navigate.",
+      "strategy": "Transitional phrases at the start of a paragraph show how it connects to the previous one.",
+      "evidence": [
+        "Equally impressive is the way the birds find their route"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M1-18",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "choices": [
+        "critical, despite admiring its appearance",
+        "entirely enthusiastic",
+        "neutral and uninterested",
+        "angry at the city government"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "The author lists serious problems and advises readers to look elsewhere.",
+        "C": "The author makes a firm recommendation.",
+        "D": "The city government is never mentioned."
+      },
+      "passageId": "GAT-SIM-M1-PS1",
+      "concept": "author attitude or tone",
+      "stem": "The author’s attitude toward the new atlas can best be described as ______.",
+      "explanation": "The author praises the atlas as “handsome” but says its beauty “hides serious problems” and tells readers to “look elsewhere.” The attitude is critical, with acknowledgment of its looks.",
+      "strategy": "Attitude answers must match both the positive and the negative signals in a text.",
+      "evidence": [
+        "The new atlas of the city is handsome",
+        "Readers looking for a reliable guide should look elsewhere"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M1-19",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "shrunk",
+        "relocated",
+        "ended",
+        "expanded"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "The opposite: the festival grew.",
+        "B": "Nothing says the festival moved.",
+        "C": "The festival continues each summer."
+      },
+      "passageId": "GAT-SIM-M1-PS2",
+      "concept": "similar meaning",
+      "stem": "The word “burgeoned” is closest in meaning to ______.",
+      "explanation": "From a small gathering to an event with tens of thousands of visitors: “burgeoned” means expanded (grew quickly).",
+      "strategy": "Use the before-and-after description to work out the meaning.",
+      "evidence": [
+        "began as a small gathering",
+        "tens of thousands of visitors"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M1-20",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-1",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "the food in the first feeder was better",
+        "the hedge offered quick shelter from predators",
+        "the open lawn was too noisy",
+        "hawks never flew over the first garden"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "The feeders were identical.",
+        "C": "Noise is not mentioned.",
+        "D": "A hawk flew over, and the birds hid in the hedge."
+      },
+      "passageId": "GAT-SIM-M1-PS3",
+      "concept": "inference",
+      "stem": "It can be inferred from the passage that small birds preferred the first feeder mainly because ______.",
+      "explanation": "The feeders were identical; the difference was the hedge, into which the birds “vanished” when a hawk appeared. The hedge provided cover.",
+      "strategy": "When everything else is equal, the remaining difference explains the behavior.",
+      "evidence": [
+        "identical bird feeders",
+        "they vanished into the branches within seconds"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M2-01",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "choices": [
+        "rich : wealthy",
+        "fertile : barren",
+        "rare : gem",
+        "dry : desert"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "Synonyms.",
+        "C": "A gem may be rare (attribute–object).",
+        "D": "A desert is dry (attribute–place)."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "ABUNDANT",
+        "SCARCE"
+      ],
+      "relationship": "antonyms",
+      "concept": "antonyms",
+      "explanation": "Relationship: Abundant is the opposite of scarce. Test the correct pair in the same sentence: fertile is the opposite of barren.",
+      "strategy": "State the relationship as a full sentence, test every pair in that sentence and check the direction."
+    },
+    {
+      "id": "GAT-SIM-M2-02",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "choices": [
+        "wheel : bicycle",
+        "film : director",
+        "camera : photographer",
+        "light : shadow"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "A director makes a film (product–agent).",
+        "C": "A photographer uses a camera (tool–user).",
+        "D": "Opposites, or cause and effect, not part and whole."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "LENS",
+        "CAMERA"
+      ],
+      "relationship": "part–whole",
+      "concept": "part–whole",
+      "explanation": "Relationship: A lens is a part of a camera. Test the correct pair in the same sentence: a wheel is a part of a bicycle.",
+      "strategy": "State the relationship as a full sentence, test every pair in that sentence and check the direction."
+    },
+    {
+      "id": "GAT-SIM-M2-03",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "choices": [
+        "ice : cold",
+        "kitchen : cook",
+        "regulate : thermostat",
+        "thermostat : regulate"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Cold describes ice (object–attribute).",
+        "B": "A kitchen is a place where people cook (place–activity).",
+        "C": "Reversed: the function comes first."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "REFRIGERATOR",
+        "PRESERVE"
+      ],
+      "relationship": "function / purpose",
+      "concept": "function / purpose",
+      "explanation": "Relationship: A refrigerator is used to preserve (food). Test the correct pair in the same sentence: a thermostat is used to regulate (temperature).",
+      "strategy": "State the relationship as a full sentence, test every pair in that sentence and check the direction."
+    },
+    {
+      "id": "GAT-SIM-M2-04",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "choices": [
+        "librarian : book",
+        "reader : novel",
+        "lexicographer : dictionary",
+        "atlas : geographer"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "A librarian organizes books but does not make them.",
+        "B": "A reader uses a novel; a reader does not create it.",
+        "D": "Reversed and imprecise: a geographer studies, not necessarily makes, atlases."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "CARTOGRAPHER",
+        "MAP"
+      ],
+      "relationship": "agent–product",
+      "concept": "agent–product",
+      "explanation": "Relationship: A cartographer is a person who makes maps. Test the correct pair in the same sentence: a lexicographer is a person who makes dictionaries.",
+      "strategy": "Distinguish “makes” from “uses” or “works with”; precise sentences eliminate near-misses."
+    },
+    {
+      "id": "GAT-SIM-M2-05",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Intermediate",
+      "format": "odd-one-out",
+      "choices": [
+        "cotton",
+        "nylon",
+        "wool",
+        "silk"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "“cotton” belongs to the group: a natural fiber.",
+        "C": "“wool” belongs to the group: a natural fiber.",
+        "D": "“silk” belongs to the group: a natural fiber."
+      },
+      "stem": "Which of the following is the odd one out?",
+      "concept": "shared characteristic",
+      "ambiguityReview": "Rival rules checked: “from animals” fits only wool and silk (two words), and “from plants” fits only cotton; neither is a three-word rule. All four are textiles (too broad).",
+      "explanation": "Precise rule: cotton, wool and silk are natural fibers. Nylon is a synthetic (human-made) fiber.",
+      "strategy": "Find the most precise feature shared by exactly three words, then check that no other rule would exclude a different single word."
+    },
+    {
+      "id": "GAT-SIM-M2-06",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Advanced",
+      "format": "odd-one-out",
+      "choices": [
+        "erosion",
+        "weathering",
+        "eruption",
+        "deposition"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "“erosion” belongs to the group: a process that wears away or moves rock and soil at the surface.",
+        "B": "“weathering” belongs to the group: a process that wears away or moves rock and soil at the surface.",
+        "D": "“deposition” belongs to the group: a process that wears away or moves rock and soil at the surface."
+      },
+      "stem": "Which of the following is the odd one out?",
+      "concept": "conceptual relationships",
+      "ambiguityReview": "Rival rules checked: “wears away” fits erosion and weathering but not deposition (2–2 split with eruption and deposition building up), so it does not isolate one word; “geological processes” includes all four (too broad).",
+      "explanation": "Precise rule: erosion, weathering and deposition are surface processes that break down, carry or lay down rock and soil. An eruption is a volcanic event in which material comes from inside the Earth.",
+      "strategy": "Find the most precise feature shared by exactly three words, then check that no other rule would exclude a different single word."
+    },
+    {
+      "id": "GAT-SIM-M2-07",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "choices": [
+        "popular",
+        "stale",
+        "expensive",
+        "plain"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Stale bread would not draw lines of customers.",
+        "C": "High prices do not explain customers lining up early.",
+        "D": "Plainness does not explain the demand."
+      },
+      "blanks": 1,
+      "concept": "single blank (result)",
+      "passage": "The bakery’s bread is so ______ that customers line up outside before the doors open each morning.",
+      "stem": "Choose the word that best completes the sentence.",
+      "explanation": "Customers lining up before opening shows high demand: “popular.”",
+      "strategy": "“So… that”: the blank causes the result."
+    },
+    {
+      "id": "GAT-SIM-M2-08",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "choices": [
+        "analytical — descriptive",
+        "brief — detailed",
+        "fictional — factual",
+        "descriptive — analytical"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Reversed: the journal describes events but does not analyze decisions.",
+        "B": "Contradicts “vivid detail.”",
+        "C": "Nothing suggests the journal is invented."
+      },
+      "blanks": 2,
+      "concept": "double blank (contrast with rather than)",
+      "passage": "The explorer’s journal is ______ rather than ______: it records events in vivid detail but rarely explains why decisions were made.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "explanation": "Blank 1: recording events in vivid detail = descriptive. Blank 2: rarely explaining decisions = not analytical. Both blanks must fit their positions.",
+      "strategy": "Test each word in its own blank; reversed pairs are common traps."
+    },
+    {
+      "id": "GAT-SIM-M2-09",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "contradiction",
+      "replacement": "small",
+      "passage": "Because of its **enormous** size, the **tiny** kitten could **easily** climb into the **narrow** box.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "enormous",
+        "tiny",
+        "easily",
+        "narrow"
+      ],
+      "answer": 0,
+      "explanation": "A tiny kitten can fit into a narrow box because it is small. “enormous” contradicts this meaning. A contextually appropriate replacement is “small.”",
+      "distractors": {
+        "B": "“tiny” fits: it describes the kitten.",
+        "C": "“easily” fits: a small kitten would climb in without difficulty.",
+        "D": "“narrow” fits: a narrow box explains why size matters."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M2-10",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "sequence",
+      "replacement": "sliced",
+      "passage": "The baker **mixed** the dough, let it **rise**, **baked** it in the oven and finally **kneaded** the finished loaves.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "mixed",
+        "rise",
+        "baked",
+        "kneaded"
+      ],
+      "answer": 3,
+      "explanation": "The sentence lists the steps of making bread in order; “finally” refers to something done to finished loaves. “kneaded” contradicts this meaning. A contextually appropriate replacement is “sliced.”",
+      "distractors": {
+        "A": "“mixed” fits: mixing is the first step.",
+        "B": "“rise” fits: dough rises before baking.",
+        "C": "“baked” fits: baking comes after rising."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M2-11",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "general vs. specific",
+      "replacement": "detailed",
+      "passage": "The report was frustratingly **vague**: it gave **exact** dates, **named** every witness and listed the **precise** cost of each repair.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "vague",
+        "exact",
+        "named",
+        "precise"
+      ],
+      "answer": 0,
+      "explanation": "The colon introduces specific details (exact dates, named witnesses, precise costs), so the report was detailed, not vague. “vague” contradicts this meaning. A contextually appropriate replacement is “detailed.”",
+      "distractors": {
+        "B": "“exact” fits: exact dates are specific.",
+        "C": "“named” fits: naming witnesses is specific.",
+        "D": "“precise” fits: precise costs are specific."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M2-12",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "contrast",
+      "replacement": "unconvincing",
+      "passage": "Although the critics **admired** the novel’s **inventive** structure, they found its characters **memorable**, describing them as flat and **forgettable**.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "admired",
+        "inventive",
+        "memorable",
+        "forgettable"
+      ],
+      "answer": 2,
+      "explanation": "“Although” contrasts praise for the structure with criticism of the characters, who are described as flat and forgettable. “memorable” contradicts this meaning. A contextually appropriate replacement is “unconvincing.”",
+      "distractors": {
+        "A": "“admired” fits: it states the praise for the structure.",
+        "B": "“inventive” fits: it describes what the critics liked.",
+        "D": "“forgettable” fits: it matches the criticism of the characters."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M2-13",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "choices": [
+        "Teenagers stay up late mainly because they prefer screens to sleep.",
+        "A biological change can make it hard for teenagers to fall asleep early, and some schools have adjusted start times in response despite practical difficulties.",
+        "Melatonin is released at the same time in teenagers and adults.",
+        "Every school district has moved its start time later."
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "The passage presents this as a common assumption that researchers question.",
+        "C": "Contradicts paragraph 1.",
+        "D": "Only some districts have; many have been slow."
+      },
+      "passageId": "GAT-SIM-M2-PL",
+      "concept": "main idea",
+      "stem": "Which of the following best expresses the main idea of the passage?",
+      "explanation": "The passage explains the delayed sleep timing (paragraph 1), its conflict with early school (paragraph 2) and the later-start response and its difficulties (paragraph 3).",
+      "strategy": "Include the problem, the response and any limitation.",
+      "evidence": [
+        "point to a change in the body’s internal clock",
+        "Some school districts have responded"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M2-14",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "choices": [
+        "work period",
+        "increase",
+        "mistake",
+        "change"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "This is the job meaning (a work shift), which does not fit.",
+        "B": "The timing moves later; it does not increase.",
+        "C": "Nothing suggests an error."
+      },
+      "passageId": "GAT-SIM-M2-PL",
+      "concept": "similar meaning",
+      "stem": "The word “shift” in paragraph 2 is closest in meaning to ______.",
+      "explanation": "“This shift” refers to melatonin release beginning later, a change in timing.",
+      "strategy": "Read the sentence before the word to see what it refers to.",
+      "evidence": [
+        "tends to begin later in the evening",
+        "This shift means"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M2-15",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "students sleeping longer on average",
+        "improvements in attendance",
+        "the practical difficulties that later start times can cause",
+        "the release of melatonin"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "This is a benefit, not a reason for being slow to adopt later times.",
+        "B": "Also a benefit, not a reason for delay.",
+        "D": "Melatonin is discussed in paragraph 1, not in this sentence."
+      },
+      "passageId": "GAT-SIM-M2-PL",
+      "concept": "pronoun or demonstrative reference (that)",
+      "stem": "The word “that” in the final sentence (“that is one reason”) refers to ______.",
+      "explanation": "“That” points back to the problems critics note (bus schedules, activities, parents’ routines), which explain why districts have been slow.",
+      "strategy": "Demonstratives usually refer to the idea immediately before them; test by substitution.",
+      "evidence": [
+        "later start times can complicate bus schedules, after-school activities and parents’ work routines"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M2-16",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "It tends to begin earlier in the evening.",
+        "It tends to begin later in the evening.",
+        "It is exactly the same.",
+        "It stops completely during adolescence."
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "The reverse of the passage.",
+        "C": "The passage describes a difference.",
+        "D": "The passage says it begins later, not that it stops."
+      },
+      "passageId": "GAT-SIM-M2-PL",
+      "concept": "comparison of information",
+      "stem": "According to paragraph 1, how does the timing of melatonin release in teenagers compare with that in younger children?",
+      "explanation": "Melatonin release “tends to begin later in the evening than it does in younger children.”",
+      "strategy": "For comparison questions, find the sentence that compares the two groups directly.",
+      "evidence": [
+        "tends to begin later in the evening than it does in younger children"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M2-17",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "choices": [
+        "cause melatonin to be released earlier",
+        "may prevent some students from getting the amount of sleep experts recommend",
+        "are recommended by sleep experts",
+        "affect adults more than teenagers"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "The passage does not say school changes melatonin timing.",
+        "C": "Experts recommend eight to ten hours of sleep, not early starts.",
+        "D": "Adults are not discussed in paragraph 2."
+      },
+      "passageId": "GAT-SIM-M2-PL",
+      "concept": "inference",
+      "stem": "It can be inferred from paragraph 2 that early school start times ______.",
+      "explanation": "Teenagers feel sleepy late, school starts early, and many get less than the recommended eight to ten hours. Early starts can therefore limit sleep.",
+      "strategy": "Combine stated facts to reach a cautious conclusion (may).",
+      "evidence": [
+        "school often begins early in the morning",
+        "many get considerably less on school nights"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M2-18",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "hesitant",
+        "determined",
+        "exhausted",
+        "lonely"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "This is a synonym of “resolute.”",
+        "C": "Tiredness is not the opposite of determination.",
+        "D": "Being alone is unrelated to the meaning."
+      },
+      "passageId": "GAT-SIM-M2-PS1",
+      "concept": "opposite meaning in context",
+      "stem": "The word “resolute” is opposite in meaning to ______.",
+      "explanation": "She “pressed on” while others turned back, so “resolute” means determined; the opposite is “hesitant.”",
+      "strategy": "Find the meaning in context first, then its opposite.",
+      "evidence": [
+        "she pressed on",
+        "resolute in her plan"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M2-19",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "choices": [
+        "strongly hostile",
+        "uncritically enthusiastic",
+        "indifferent",
+        "balanced, rejecting both blanket condemnation and blanket praise"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "The author defends games against blanket criticism.",
+        "B": "The author admits not every game helps and notes the time cost.",
+        "C": "The author argues a clear position."
+      },
+      "passageId": "GAT-SIM-M2-PS2",
+      "concept": "author attitude or tone",
+      "stem": "The author’s attitude toward video games is best described as ______.",
+      "explanation": "The author criticizes dismissing all games, acknowledges limits (“not every game,” time spent) and concludes that condemning all and praising all are equally careless.",
+      "strategy": "Look for concessions (of course) that balance an argument.",
+      "evidence": [
+        "Of course, not every game offers these benefits",
+        "to condemn all games is as careless as to praise them all"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M2-20",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-2",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "It was located in present-day Egypt.",
+        "It traded only with the Roman world.",
+        "It produced its own coins in several metals.",
+        "It was founded in the sixteenth century."
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "It was in present-day Ethiopia and Eritrea.",
+        "B": "It also traded with Arabia and India.",
+        "D": "It flourished in the first centuries CE."
+      },
+      "passageId": "GAT-SIM-M2-PS3",
+      "concept": "supporting detail",
+      "stem": "According to the passage, which of the following is true of Aksum?",
+      "explanation": "“It minted its own coins in gold, silver and bronze.”",
+      "strategy": "Check each choice against the exact wording of the passage.",
+      "evidence": [
+        "minted its own coins in gold, silver and bronze"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M3-01",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Foundation",
+      "format": "analogy",
+      "choices": [
+        "heart : love",
+        "bird : wing",
+        "rose : thorn",
+        "war : soldier"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "A wing is part of a bird (whole–part).",
+        "C": "A thorn is part of a rose stem (whole–part).",
+        "D": "A soldier takes part in war (event–participant)."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "DOVE",
+        "PEACE"
+      ],
+      "relationship": "association (symbol)",
+      "concept": "association (symbol)",
+      "explanation": "Relationship: A dove is a symbol of peace. Test the correct pair in the same sentence: a heart is a symbol of love.",
+      "strategy": "State the relationship as a full sentence, test every pair in that sentence and check the direction."
+    },
+    {
+      "id": "GAT-SIM-M3-02",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "choices": [
+        "cold : hot",
+        "damp : soaked",
+        "wet : water",
+        "soaked : damp"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "Antonyms, not degrees of the same quality.",
+        "C": "Water makes things wet (cause–attribute).",
+        "D": "Reversed: the greater degree comes first."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "WARM",
+        "HOT"
+      ],
+      "relationship": "degree (lesser : greater)",
+      "concept": "degree (lesser : greater)",
+      "explanation": "Relationship: Warm is a lesser degree of hot. Test the correct pair in the same sentence: damp is a lesser degree of soaked.",
+      "strategy": "State the relationship as a full sentence, test every pair in that sentence and check the direction."
+    },
+    {
+      "id": "GAT-SIM-M3-03",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Intermediate",
+      "format": "analogy",
+      "choices": [
+        "forest : tree",
+        "seed : plant",
+        "foundation : building",
+        "leaf : green"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "A forest is made of trees (group–member, reversed size).",
+        "B": "A seed grows into a plant (origin–result).",
+        "D": "Green describes a leaf (object–attribute)."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "ROOT",
+        "TREE"
+      ],
+      "relationship": "part–whole",
+      "concept": "part–whole",
+      "explanation": "Relationship: A root is a part of a tree. Test the correct pair in the same sentence: a foundation is a part of a building.",
+      "strategy": "State the relationship as a full sentence, test every pair in that sentence and check the direction."
+    },
+    {
+      "id": "GAT-SIM-M3-04",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Verbal Analogies",
+      "skill": "Verbal Analogy",
+      "difficulty": "Advanced",
+      "format": "analogy",
+      "choices": [
+        "telescope : astronomy",
+        "odometer : car",
+        "velocity : speedometer",
+        "speedometer : velocity"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "A telescope is used in astronomy (instrument–field), not to measure it.",
+        "B": "An odometer is found in a car (instrument–location).",
+        "C": "Reversed: the quantity comes first."
+      },
+      "stem": "Choose the pair of words whose relationship is most similar to that of the given pair.",
+      "pair": [
+        "ALTIMETER",
+        "ALTITUDE"
+      ],
+      "relationship": "instrument–measurement",
+      "concept": "instrument–measurement",
+      "explanation": "Relationship: An altimeter is an instrument that measures altitude. Test the correct pair in the same sentence: a speedometer is an instrument that measures velocity (speed).",
+      "strategy": "Check precisely what the instrument does: measure a quantity, not belong to a field or a place."
+    },
+    {
+      "id": "GAT-SIM-M3-05",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Intermediate",
+      "format": "odd-one-out",
+      "choices": [
+        "sprint",
+        "swim",
+        "jog",
+        "stroll"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "“sprint” belongs to the group: a way of moving on foot.",
+        "C": "“jog” belongs to the group: a way of moving on foot.",
+        "D": "“stroll” belongs to the group: a way of moving on foot."
+      },
+      "stem": "Which of the following is the odd one out?",
+      "concept": "shared characteristic",
+      "ambiguityReview": "Rival rules checked: “running” fits sprint and jog only (two words), so stroll and swim cannot be separated by it; “ways of moving” includes all four (too broad).",
+      "explanation": "Precise rule: sprint, jog and stroll are ways of moving on foot. Swimming is moving through water.",
+      "strategy": "Find the most precise feature shared by exactly three words, then check that no other rule would exclude a different single word."
+    },
+    {
+      "id": "GAT-SIM-M3-06",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Additional Practice Formats",
+      "skill": "Odd One Out",
+      "difficulty": "Advanced",
+      "format": "odd-one-out",
+      "choices": [
+        "biography",
+        "autobiography",
+        "novel",
+        "memoir"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "“biography” belongs to the group: a nonfiction account of a real person’s life.",
+        "B": "“autobiography” belongs to the group: a nonfiction account of a real person’s life.",
+        "D": "“memoir” belongs to the group: a nonfiction account of a real person’s life."
+      },
+      "stem": "Which of the following is the odd one out?",
+      "concept": "categories and subcategories (fiction vs. nonfiction)",
+      "ambiguityReview": "Rival rules checked: “written by the subject” fits autobiography and memoir only (2–2 split); “books” or “narratives” include all four (too broad).",
+      "explanation": "Precise rule: biography, autobiography and memoir are nonfiction accounts of real lives. A novel is a work of fiction.",
+      "strategy": "Find the most precise feature shared by exactly three words, then check that no other rule would exclude a different single word."
+    },
+    {
+      "id": "GAT-SIM-M3-07",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Foundation",
+      "format": "completion",
+      "choices": [
+        "detailed",
+        "missing",
+        "confusing",
+        "rushed"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Missing notes would make repeating the experiment difficult.",
+        "C": "Confusing notes would not make it easy.",
+        "D": "Rushed notes would be less useful."
+      },
+      "blanks": 1,
+      "concept": "single blank (result)",
+      "passage": "The scientist’s ______ notes made it easy for her colleagues to repeat the experiment exactly.",
+      "stem": "Choose the word that best completes the sentence.",
+      "explanation": "Notes that let colleagues repeat an experiment exactly must be thorough: “detailed.”",
+      "strategy": "Ask what quality would produce the result described."
+    },
+    {
+      "id": "GAT-SIM-M3-08",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Sentence Completion",
+      "skill": "Sentence Completion",
+      "difficulty": "Intermediate",
+      "format": "completion",
+      "choices": [
+        "grew — moved",
+        "declined — returned",
+        "doubled — traveled",
+        "declined — moved"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "Blank 2 fits, but families leaving would not make the population grow.",
+        "B": "Blank 1 fits, but “returned to cities in search of work” contradicts the town losing people.",
+        "C": "A doubling contradicts families leaving."
+      },
+      "blanks": 2,
+      "concept": "double blank (cause and effect)",
+      "passage": "The town’s population ______ after the factory closed, as many families ______ to cities in search of work.",
+      "stem": "Choose the pair of words that best completes the sentence.",
+      "explanation": "Families leaving for cities (blank 2 = moved) explains a falling population (blank 1 = declined).",
+      "strategy": "Use the “as” clause to connect the two blanks as cause and effect."
+    },
+    {
+      "id": "GAT-SIM-M3-09",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Foundation",
+      "format": "contextual-error",
+      "concept": "causality",
+      "replacement": "hard",
+      "passage": "The **heavy** suitcase was **easy** to lift, so Rania **asked** her brother to **help** her carry it.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "heavy",
+        "easy",
+        "asked",
+        "help"
+      ],
+      "answer": 1,
+      "explanation": "A heavy suitcase would be hard to lift, which is why Rania asked for help. “easy” contradicts this meaning. A contextually appropriate replacement is “hard.”",
+      "distractors": {
+        "A": "“heavy” fits: it explains the difficulty.",
+        "C": "“asked” fits: asking for help follows from the difficulty.",
+        "D": "“help” fits: help is what she needed."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M3-10",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "contrast",
+      "replacement": "reserved",
+      "passage": "Unlike her **outgoing** sister, Lina was **shy** and **talkative**, preferring to listen **quietly** at parties.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "outgoing",
+        "shy",
+        "talkative",
+        "quietly"
+      ],
+      "answer": 2,
+      "explanation": "“Unlike her outgoing sister” sets up a contrast: Lina is quiet and reserved. “talkative” contradicts this meaning. A contextually appropriate replacement is “reserved.”",
+      "distractors": {
+        "A": "“outgoing” fits: it describes the sister, the other side of the contrast.",
+        "B": "“shy” fits: it describes Lina.",
+        "D": "“quietly” fits: listening quietly fits a shy person."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M3-11",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Intermediate",
+      "format": "contextual-error",
+      "concept": "complementarity",
+      "replacement": "differ",
+      "passage": "The two colleagues work **well** together because their skills **overlap** completely: one **writes** the computer code and the other **tests** it.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "well",
+        "overlap",
+        "writes",
+        "tests"
+      ],
+      "answer": 1,
+      "explanation": "The colon explains that each colleague does a different, complementary job. “overlap” contradicts this meaning. A contextually appropriate replacement is “differ.”",
+      "distractors": {
+        "A": "“well” fits: they are an effective team.",
+        "C": "“writes” fits: writing code is one person’s job.",
+        "D": "“tests” fits: testing is the other person’s, complementary job."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M3-12",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Contextual Error",
+      "skill": "Contextual Errors",
+      "difficulty": "Advanced",
+      "format": "contextual-error",
+      "concept": "critical thinking",
+      "replacement": "examining",
+      "passage": "The committee’s report was **balanced**, giving **equal** attention to the plan’s strengths and weaknesses and carefully **dismissing** every **objection** without discussion.",
+      "stem": "Which of the four boldfaced words is inconsistent with the overall meaning?",
+      "choices": [
+        "balanced",
+        "equal",
+        "dismissing",
+        "objection"
+      ],
+      "answer": 2,
+      "explanation": "A balanced report gives fair, equal treatment to all sides, including objections. “dismissing” contradicts this meaning. A contextually appropriate replacement is “examining.”",
+      "distractors": {
+        "A": "“balanced” fits: it states the report’s main quality.",
+        "B": "“equal” fits: equal attention to strengths and weaknesses shows balance.",
+        "D": "“objection” fits: objections are what a balanced report would consider."
+      },
+      "strategy": "Read the whole sentence, decide its intended meaning and logical relationship, then find the one bold word that breaks it."
+    },
+    {
+      "id": "GAT-SIM-M3-13",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "choices": [
+        "Mangroves are the only plants that can survive in salt water.",
+        "Shrimp farms are the main source of income in coastal regions.",
+        "Replanting mangroves always succeeds.",
+        "Mangroves are specially adapted coastal forests that provide important benefits but face threats, which replanting can address only under the right conditions."
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "The passage says salt water would kill most land plants, not all plants.",
+        "B": "Shrimp farms are mentioned as one cause of clearing.",
+        "C": "The passage says projects that ignore conditions often fail."
+      },
+      "passageId": "GAT-SIM-M3-PL",
+      "concept": "main idea",
+      "stem": "Which of the following best summarizes the passage?",
+      "explanation": "The passage covers adaptations (paragraph 1), benefits (paragraph 2), and threats and replanting with its limits (paragraph 3).",
+      "strategy": "A summary must include every paragraph’s main point, including limits.",
+      "evidence": [
+        "provide a remarkable range of services",
+        "planting alone is not enough"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M3-14",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Foundation",
+      "choices": [
+        "slowing incoming waves",
+        "filtering their drinking water",
+        "providing building materials",
+        "attracting tourists"
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Not mentioned.",
+        "C": "Not mentioned.",
+        "D": "Not mentioned."
+      },
+      "passageId": "GAT-SIM-M3-PL",
+      "concept": "supporting detail",
+      "stem": "According to paragraph 2, mangrove roots help coastal villages by ______.",
+      "explanation": "“Their dense, tangled roots slow incoming waves… offering some protection to coastal villages.”",
+      "strategy": "Find the sentence that mentions the villages.",
+      "evidence": [
+        "Their dense, tangled roots slow incoming waves"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M3-15",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "the older leaves",
+        "the roots",
+        "most land plants",
+        "certain mangrove species"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "The leaves are what is shed; they cannot shed themselves.",
+        "B": "Roots are mentioned in the previous clause about filtering salt.",
+        "C": "Land plants are mentioned as plants that would die in salt water."
+      },
+      "passageId": "GAT-SIM-M3-PL",
+      "concept": "pronoun or demonstrative reference (they)",
+      "stem": "The word “they” in paragraph 1 refers to ______.",
+      "explanation": "“Others store it in older leaves, which they later shed”: “others” means other mangrove species, and those species shed the leaves.",
+      "strategy": "Ask who or what performs the action (shedding).",
+      "evidence": [
+        "others store it in older leaves, which they later shed"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M3-16",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "Paragraph 2 describes the benefits of mangroves, and paragraph 3 describes threats to them and efforts to restore them.",
+        "Paragraph 3 gives further examples of the benefits in paragraph 2.",
+        "Paragraph 3 explains how the roots described in paragraph 2 grow.",
+        "Paragraph 3 disproves the claims in paragraph 2."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "Paragraph 3 begins “Despite these benefits” and discusses clearing.",
+        "C": "Root growth is not discussed.",
+        "D": "Paragraph 3 accepts the benefits."
+      },
+      "passageId": "GAT-SIM-M3-PL",
+      "concept": "relationship between ideas",
+      "stem": "What is the relationship between paragraph 2 and paragraph 3?",
+      "explanation": "“Despite these benefits” connects paragraph 3 to paragraph 2 and turns from benefits to threats and restoration.",
+      "strategy": "Opening phrases (despite, as a result, for example) reveal how paragraphs connect.",
+      "evidence": [
+        "Despite these benefits"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M3-17",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "choices": [
+        "entirely dismissive",
+        "cautiously optimistic",
+        "unconditionally enthusiastic",
+        "indifferent"
+      ],
+      "answer": 1,
+      "distractors": {
+        "A": "The author calls the efforts “encouraging.”",
+        "C": "The author warns that planting alone is not enough.",
+        "D": "The author expresses clear views."
+      },
+      "passageId": "GAT-SIM-M3-PL",
+      "concept": "author attitude or tone",
+      "stem": "The author’s attitude toward community replanting projects can best be described as ______.",
+      "explanation": "The author is positive (“Fortunately,” “encouraging”) but adds a warning (“planting alone is not enough”): cautiously optimistic.",
+      "strategy": "Weigh every evaluative word, including qualifications after “but.”",
+      "evidence": [
+        "Fortunately",
+        "Such efforts are encouraging, but planting alone is not enough"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M3-18",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "lasting",
+        "secret",
+        "expensive",
+        "fragile"
+      ],
+      "answer": 3,
+      "distractors": {
+        "A": "This is a synonym of “durable.”",
+        "B": "Unrelated to how long the treaty lasted.",
+        "C": "Unrelated to the meaning."
+      },
+      "passageId": "GAT-SIM-M3-PS1",
+      "concept": "opposite meaning in context",
+      "stem": "The word “durable” is opposite in meaning to ______.",
+      "explanation": "The treaty “seemed durable” but collapsed within two years; durable means lasting, so the opposite is fragile.",
+      "strategy": "Use the contrast (but… collapsed) to confirm the meaning.",
+      "evidence": [
+        "At first the treaty seemed durable",
+        "it collapsed"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M3-19",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Intermediate",
+      "choices": [
+        "extra",
+        "free",
+        "simple",
+        "generous"
+      ],
+      "answer": 2,
+      "distractors": {
+        "A": "This is the common meaning (a spare key), which does not fit.",
+        "B": "Nothing suggests the food costs nothing.",
+        "D": "The menu uses few ingredients, the opposite of generous."
+      },
+      "passageId": "GAT-SIM-M3-PS2",
+      "concept": "vocabulary in context",
+      "stem": "The word “spare” in the passage is closest in meaning to ______.",
+      "explanation": "The colon explains: each dish has only three or four ingredients so one flavor stands out. “Spare” means simple, minimal.",
+      "strategy": "Ignore the most common meaning; use the explanation after the colon.",
+      "evidence": [
+        "each dish contains only three or four ingredients"
+      ]
+    },
+    {
+      "id": "GAT-SIM-M3-20",
+      "exam": "GAT",
+      "bank": "simulator",
+      "assessment": "GAT-MOCK-3",
+      "domain": "Reading Comprehension",
+      "skill": "Reading Comprehension",
+      "difficulty": "Advanced",
+      "choices": [
+        "The café likely extended its hours partly because more people were using the path in the evening.",
+        "The streetlights were installed because the café asked for them.",
+        "Walking after dark became less popular elsewhere in town.",
+        "The café’s food improved during the year."
+      ],
+      "answer": 0,
+      "distractors": {
+        "B": "No reason for the lights is given.",
+        "C": "Other places are not discussed.",
+        "D": "Food quality is not mentioned."
+      },
+      "passageId": "GAT-SIM-M3-PS3",
+      "concept": "inference",
+      "stem": "Which of the following can most reasonably be inferred from the passage?",
+      "explanation": "Evening foot traffic doubled after the lights were installed, and the café stayed open later during the same period. The most reasonable, cautious inference links the two.",
+      "strategy": "Prefer cautious inferences (likely, partly) that connect facts given in the text.",
+      "evidence": [
+        "the number of people walking there after dark doubled",
+        "extended its closing time from 7 p.m. to 10 p.m."
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "GAT-MOCK-1",
+      "exam": "GAT",
+      "title": "GAT Mini-Mock 1",
+      "description": "20 original verbal questions in this order: Verbal Analogies, Odd One Out, Sentence Completion, Contextual Error, then Reading Comprehension.",
+      "defaultMinutes": 20,
+      "isDemo": false,
+      "status": "published",
+      "questionIds": [
+        "GAT-SIM-M1-01",
+        "GAT-SIM-M1-02",
+        "GAT-SIM-M1-03",
+        "GAT-SIM-M1-04",
+        "GAT-SIM-M1-05",
+        "GAT-SIM-M1-06",
+        "GAT-SIM-M1-07",
+        "GAT-SIM-M1-08",
+        "GAT-SIM-M1-09",
+        "GAT-SIM-M1-10",
+        "GAT-SIM-M1-11",
+        "GAT-SIM-M1-12",
+        "GAT-SIM-M1-13",
+        "GAT-SIM-M1-14",
+        "GAT-SIM-M1-15",
+        "GAT-SIM-M1-16",
+        "GAT-SIM-M1-17",
+        "GAT-SIM-M1-18",
+        "GAT-SIM-M1-19",
+        "GAT-SIM-M1-20"
+      ],
+      "distributionNote": "Platform simulation distribution (not an official ETEC allocation): Reading Comprehension 8 · Verbal Analogies 4 · Contextual Error 4 · Sentence Completion 2 · Odd One Out 2. The 20-minute duration is a platform-selected practice time, not an official ETEC timing."
+    },
+    {
+      "id": "GAT-MOCK-2",
+      "exam": "GAT",
+      "title": "GAT Mini-Mock 2",
+      "description": "20 original verbal questions in this order: Verbal Analogies, Odd One Out, Sentence Completion, Contextual Error, then Reading Comprehension.",
+      "defaultMinutes": 20,
+      "isDemo": false,
+      "status": "published",
+      "questionIds": [
+        "GAT-SIM-M2-01",
+        "GAT-SIM-M2-02",
+        "GAT-SIM-M2-03",
+        "GAT-SIM-M2-04",
+        "GAT-SIM-M2-05",
+        "GAT-SIM-M2-06",
+        "GAT-SIM-M2-07",
+        "GAT-SIM-M2-08",
+        "GAT-SIM-M2-09",
+        "GAT-SIM-M2-10",
+        "GAT-SIM-M2-11",
+        "GAT-SIM-M2-12",
+        "GAT-SIM-M2-13",
+        "GAT-SIM-M2-14",
+        "GAT-SIM-M2-15",
+        "GAT-SIM-M2-16",
+        "GAT-SIM-M2-17",
+        "GAT-SIM-M2-18",
+        "GAT-SIM-M2-19",
+        "GAT-SIM-M2-20"
+      ],
+      "distributionNote": "Platform simulation distribution (not an official ETEC allocation): Reading Comprehension 8 · Verbal Analogies 4 · Contextual Error 4 · Sentence Completion 2 · Odd One Out 2. The 20-minute duration is a platform-selected practice time, not an official ETEC timing."
+    },
+    {
+      "id": "GAT-MOCK-3",
+      "exam": "GAT",
+      "title": "GAT Mini-Mock 3",
+      "description": "20 original verbal questions in this order: Verbal Analogies, Odd One Out, Sentence Completion, Contextual Error, then Reading Comprehension.",
+      "defaultMinutes": 20,
+      "isDemo": false,
+      "status": "published",
+      "questionIds": [
+        "GAT-SIM-M3-01",
+        "GAT-SIM-M3-02",
+        "GAT-SIM-M3-03",
+        "GAT-SIM-M3-04",
+        "GAT-SIM-M3-05",
+        "GAT-SIM-M3-06",
+        "GAT-SIM-M3-07",
+        "GAT-SIM-M3-08",
+        "GAT-SIM-M3-09",
+        "GAT-SIM-M3-10",
+        "GAT-SIM-M3-11",
+        "GAT-SIM-M3-12",
+        "GAT-SIM-M3-13",
+        "GAT-SIM-M3-14",
+        "GAT-SIM-M3-15",
+        "GAT-SIM-M3-16",
+        "GAT-SIM-M3-17",
+        "GAT-SIM-M3-18",
+        "GAT-SIM-M3-19",
+        "GAT-SIM-M3-20"
+      ],
+      "distributionNote": "Platform simulation distribution (not an official ETEC allocation): Reading Comprehension 8 · Verbal Analogies 4 · Contextual Error 4 · Sentence Completion 2 · Odd One Out 2. The 20-minute duration is a platform-selected practice time, not an official ETEC timing."
+    }
+  ]
+}
