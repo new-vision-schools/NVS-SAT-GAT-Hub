@@ -39,7 +39,7 @@ export function buildDeck(lesson, guidedSelection) {
 
 function tag(exam) { return `<span class="s-tag ${exam === "SAT" ? "sat" : "gat"}">${exam}</span>`; }
 
-function questionSlide(q, { role, reveal = 0, step = -1 }) {
+function questionSlide(q, { role, reveal = 0, step = -1, sel = null }) {
   // reveal: 0 hidden · 1 evidence · 2 answer · 3 explanation   (diagnostic / guided / exit)
   // step:  -1 question only … steps.length-1  (modeled)
   const p = passageFor(q);
@@ -56,13 +56,19 @@ function questionSlide(q, { role, reveal = 0, step = -1 }) {
   } else if (reveal >= 1) { phrases = q.evidence || []; hiCats = q.chartHighlight || []; }
   const showAnswer = reveal >= 2;
   const stim = hasStimulus(q) ? `<div class="s-passage ${q.chart ? "has-chart" : ""} ${q.notes ? "has-notes" : ""}" role="region" tabindex="0" aria-label="Passage">${stimulusInner(q, { highlights: phrases, chartHighlight: hiCats, large: true })}</div>` : "";
+  // Choices are real buttons: mouse, touch, smartboard pen, Tab + Enter/Space, or the A–D keys.
+  // A selection is a class prediction only: it is never scored or recorded.
   const choices = q.choices.map((c, i) => {
     const cls = ["s-choice"];
+    const picked = sel === i;
     if (showAnswer && i === q.answer) cls.push("correct");
+    else if (showAnswer && picked) cls.push("wrong");
     else if (showAnswer) cls.push("dim");
     if (elim.includes(i)) cls.push("eliminated", "dim");
     if (hiChoices.includes(i) && !showAnswer) cls.push("highlighted");
-    return `<li class="${cls.join(" ")}"><span class="letter">${LETTERS[i]}</span><span class="ctext">${rich(c)}</span></li>`;
+    if (picked) cls.push("selected");
+    const chip = picked ? `<span class="s-sel-chip">${showAnswer ? (i === q.answer ? "Class choice ✓" : "Class choice ✗") : "Selected"}</span>` : (showAnswer && i === q.answer ? `<span class="s-sel-chip ok">Correct</span>` : "");
+    return `<li class="${cls.join(" ")}"><button type="button" class="s-pick" data-pick="${i}" aria-pressed="${picked}" ${showAnswer ? 'aria-disabled="true"' : ""} aria-label="Choice ${LETTERS[i]}${picked ? ", selected" : ""}${showAnswer && i === q.answer ? ", correct answer" : ""}"><span class="letter">${LETTERS[i]}</span><span class="ctext">${rich(c)}</span>${chip}</button></li>`;
   }).join("");
 
   let below = "", stepBox = "";
@@ -71,8 +77,9 @@ function questionSlide(q, { role, reveal = 0, step = -1 }) {
     stepBox = `<div class="s-step"><b>Step ${step + 1} of ${q.steps.length}</b>${escapeHTML(st.title)} — ${rich(st.text)}</div>`;
   }
   if (showAnswer) {
-    below += `<div class="s-reveal"><h3>Correct answer: ${LETTERS[q.answer]}</h3><p style="margin:0">${rich(q.explanation)}</p>
-      ${reveal >= 3 ? `<ul>${LETTERS.slice(0, 4).map((L, i) => i !== q.answer && q.distractors?.[L] ? `<li><strong>${L}:</strong> ${rich(q.distractors[L])}</li>` : "").join("")}</ul>${q.strategy ? `<p style="margin:.4em 0 0"><strong>Strategy:</strong> ${rich(q.strategy)}</p>` : ""}` : ""}</div>`;
+    const verdict = sel == null ? "" : sel === q.answer ? ` <span class="s-verdict ok">— the class chose ${LETTERS[sel]}: correct</span>` : ` <span class="s-verdict bad">— the class chose ${LETTERS[sel]}</span>`;
+    below += `<div class="s-reveal"><h3>Correct answer: ${LETTERS[q.answer]}${verdict}</h3><p style="margin:0">${rich(q.explanation)}</p>
+      ${reveal >= 3 ? `<h4 class="s-dist-h">Why the other choices are wrong</h4><ul>${LETTERS.slice(0, 4).map((L, i) => i !== q.answer && q.distractors?.[L] ? `<li><strong>${L}:</strong> ${rich(q.distractors[L])}</li>` : "").join("")}</ul>${q.strategy ? `<p style="margin:.4em 0 0"><strong>Strategy:</strong> ${rich(q.strategy)}</p>` : ""}` : ""}</div>`;
   }
   return `<div class="slide">
     <div class="s-eyebrow">${tag(q.exam)} ${escapeHTML(role)} · ${escapeHTML(q.skill)}</div>
@@ -103,20 +110,24 @@ export function renderSlide(slide, lesson, state) {
         </div></div>`;
     }
     case "modeled":
-      return questionSlide(content.question(slide.qid), { role: "Expert Modeling", reveal: state.reveal, step: state.step });
+      return questionSlide(content.question(slide.qid), { role: "Expert Modeling", reveal: state.reveal, step: state.step, sel: state.sel });
     case "question":
-      return questionSlide(content.question(slide.qid), { role: slide.role, reveal: state.reveal });
+      return questionSlide(content.question(slide.qid), { role: slide.role, reveal: state.reveal, sel: state.sel });
     case "section":
       return `<div class="slide s-title"><span class="s-week">STAGE ${slide.stage + 1}</span><h1>${escapeHTML(slide.title)}</h1><p class="muted">${escapeHTML(slide.body)}</p></div>`;
-    case "path":
+    case "path": {
+      // Each path opens the week's own independent practice (no re-selection); "Return to the lesson" comes back to this slide.
+      const pathHref = (exam) => `#/practice-set?exam=${exam}&week=${lesson.week}&from=classroom&slide=${slide.i}`;
+      const academy = (exam) => `${exam} Academy → Week ${lesson.week} → Practice`;
       return `<div class="slide"><div class="s-eyebrow">Independent Practice</div><h1 style="text-align:center">CHOOSE YOUR PATH</h1>
         <div class="s-path">
           <div class="path-card sat"><h2>SAT Path</h2><p>${escapeHTML(wk.sat?.focus || lesson.sat.skill)} · 30 questions · Foundation, Intermediate, Advanced</p>
-            <div class="path-actions"><a href="#/bank?exam=SAT&week=${lesson.week}&bank=independent" target="_blank" rel="noopener">Open SAT practice</a><a href="#/print?exam=SAT&week=${lesson.week}" target="_blank" rel="noopener">Print worksheet</a></div></div>
+            <div class="path-actions"><a href="${pathHref("SAT")}" data-path="SAT">Open SAT practice</a><a href="#/print?exam=SAT&week=${lesson.week}" target="_blank" rel="noopener">Print worksheet</a></div></div>
           <div class="path-card gat"><h2>GAT Path</h2><p>${escapeHTML(wk.gat?.focus || lesson.gat.skill)} · 30 questions · Foundation, Intermediate, Advanced</p>
-            <div class="path-actions"><a href="#/bank?exam=GAT&week=${lesson.week}&bank=independent" target="_blank" rel="noopener">Open GAT practice</a><a href="#/print?exam=GAT&week=${lesson.week}" target="_blank" rel="noopener">Print worksheet</a></div></div>
+            <div class="path-actions"><a href="${pathHref("GAT")}" data-path="GAT">Open GAT practice</a><a href="#/print?exam=GAT&week=${lesson.week}" target="_blank" rel="noopener">Print worksheet</a></div></div>
         </div>
-        <p class="s-path-steps">On your device: open the Learning Hub → <code>Question Bank</code> → Week ${lesson.week} → your path. Choose any difficulty. Complete what you can now and continue at home — your progress is saved on your browser.<br><strong>No device?</strong> Work on the printed worksheet for your path; your teacher has the answer key.</p></div>`;
+        <p class="s-path-steps">On your device: open the Learning Hub → <code>${academy("SAT")}</code> or <code>${academy("GAT")}</code>. Choose any level. Complete what you can now and continue at home — your progress is saved on your browser.<br><strong>No device?</strong> Work on the printed worksheet for your path; your teacher has the answer key.</p></div>`;
+    }
     case "recap":
       return `<div class="slide"><div class="s-eyebrow">Performance Review</div><h2>Key strategy recap</h2>
         <div class="s-objectives"><ol>${lesson.review.recap.map((r) => `<li>${rich(r)}</li>`).join("")}</ol></div></div>`;
@@ -145,14 +156,14 @@ export function revealMax(slide, lesson) {
 /* ------------------------------------------------------------------ */
 /* Presenter                                                           */
 /* ------------------------------------------------------------------ */
-export function present(lesson, { onExit }) {
+export function present(lesson, { onExit, startAt = 0 }) {
   analytics.suspend();
   const selKey = `nvs-hub-guided-sel-w${lesson.week}`;
   let saved = null;
   try { saved = JSON.parse(localStorage.getItem(selKey) || "null"); } catch {}
   const selection = new Set(saved || lesson.guided?.defaultSelection || [...(lesson.guided?.sat || []).slice(0, 2), ...(lesson.guided?.gat || []).slice(0, 2)]);
   let deck = buildDeck(lesson, selection);
-  const st = { i: 0, reveal: 0, step: -1, teacher: false };
+  const st = { i: Math.max(0, Math.min(deck.length - 1, Number(startAt) || 0)), reveal: 0, step: -1, sel: null, teacher: false };
   const chan = "BroadcastChannel" in window ? new BroadcastChannel(`nvs-classroom-w${lesson.week}`) : null;
 
   const root = document.createElement("div");
@@ -190,13 +201,16 @@ export function present(lesson, { onExit }) {
       const n = q().steps?.length || 0;
       return `<button class="cr-btn secondary" data-act="stepPrev" ${st.step < 0 ? "disabled" : ""}>Previous step</button>
         <button class="cr-btn gold" data-act="stepNext" ${st.step >= n - 1 ? "disabled" : ""}>${st.step < 0 ? "Start walkthrough" : "Next step"}</button>
-        <button class="cr-btn secondary" data-act="answer">${st.reveal >= 2 ? "Distractors" : "Reveal answer"}</button>
-        <button class="cr-btn secondary" data-act="restart" title="Restart walkthrough">${icon("refresh", "icon-sm")}</button>`;
+        <button class="cr-btn secondary" data-act="answer" ${st.reveal >= 3 ? "disabled" : ""}>${st.reveal >= 2 ? "Show explanation" : "Reveal answer"}</button>
+        <button class="cr-btn secondary" data-act="reset" ${st.sel == null && st.reveal === 0 ? "disabled" : ""} title="Reset selection (Backspace)">Reset</button>
+        <button class="cr-btn secondary" data-act="restart" title="Restart walkthrough" aria-label="Restart walkthrough">${icon("refresh", "icon-sm")}</button>`;
     }
     if (s.type === "question") {
       return `<button class="cr-btn secondary" data-act="evidence" ${st.reveal >= 1 ? "disabled" : ""}>Show evidence</button>
-        <button class="cr-btn gold" data-act="answer" ${st.reveal >= 3 ? "disabled" : ""}>${st.reveal >= 2 ? "Explain distractors" : "Reveal answer"}</button>
-        <button class="cr-btn secondary" data-act="hide" ${st.reveal === 0 ? "disabled" : ""}>Hide</button>`;
+        <button class="cr-btn gold" data-act="answer" ${st.reveal >= 2 ? "disabled" : ""}>Reveal answer</button>
+        <button class="cr-btn secondary" data-act="explain" ${st.reveal >= 3 ? "disabled" : ""}>Show explanation</button>
+        <button class="cr-btn secondary" data-act="reset" ${st.sel == null && st.reveal === 0 ? "disabled" : ""} title="Reset selection (Backspace)">Reset selection</button>
+        <button class="cr-btn secondary" data-act="hide" ${st.reveal === 0 ? "disabled" : ""} title="Hide the answer again (H)">Hide</button>`;
     }
     if (s.type === "misconceptions") {
       return `<button class="cr-btn gold" data-act="answer" ${st.reveal >= revealMax(s, lesson) ? "disabled" : ""}>Reveal next</button>`;
@@ -217,13 +231,13 @@ export function present(lesson, { onExit }) {
     $('[data-act="prev"]', root).disabled = st.i === 0;
     $('[data-act="next"]', root).disabled = st.i === deck.length - 1;
     if (st.teacher) drawTeacher();
-    chan?.postMessage({ type: "state", i: st.i, reveal: st.reveal, step: st.step, selection: [...selection] });
+    chan?.postMessage({ type: "state", i: st.i, reveal: st.reveal, step: st.step, sel: st.sel, selection: [...selection] });
     if (focusVp) vp.focus?.();
   }
 
   function go(i) {
     st.i = Math.max(0, Math.min(deck.length - 1, i));
-    st.reveal = 0; st.step = -1;
+    st.reveal = 0; st.step = -1; st.sel = null;
     draw();
   }
 
@@ -234,10 +248,13 @@ export function present(lesson, { onExit }) {
       case "prev": return go(st.i - 1);
       case "evidence": st.reveal = Math.max(st.reveal, 1); break;
       case "answer": st.reveal = Math.min(revealMax(s, lesson), st.reveal + (s.type === "question" && st.reveal === 0 ? 2 : 1)); if (s.type === "modeled" && st.reveal < 2) st.reveal = 2; break;
+      case "explain": if (s.type === "question" || s.type === "modeled") st.reveal = 3; break;
       case "hide": st.reveal = 0; break;
+      case "reset": st.sel = null; st.reveal = 0; break;
+      case "pick": break;
       case "stepNext": if (q()?.steps && st.step < q().steps.length - 1) st.step++; break;
       case "stepPrev": if (st.step >= 0) st.step--; break;
-      case "restart": st.step = -1; st.reveal = 0; break;
+      case "restart": st.step = -1; st.reveal = 0; st.sel = null; break;
       case "teacher": st.teacher = !st.teacher; $('[data-act="teacher"]', root).setAttribute("aria-pressed", String(st.teacher)); if (!st.teacher) $(".cr-teacher", root)?.remove(); break;
       case "fs": toggleFS(); return;
       case "exit": return exit();
@@ -288,7 +305,19 @@ export function present(lesson, { onExit }) {
     draw();
   }
 
+  /** Select (or change) the class's predicted answer. Locked once the answer is revealed. */
+  function pick(i) {
+    const s = slide(), qq = q();
+    if (!qq || (s.type !== "question" && s.type !== "modeled")) return;
+    if (st.reveal >= 2 || i < 0 || i >= qq.choices.length) return;
+    st.sel = st.sel === i ? null : i;
+    draw();
+    vp.querySelector(`[data-pick="${i}"]`)?.focus({ preventScroll: true });
+  }
+
   function onClick(e) {
+    const pb = e.target.closest("[data-pick]");
+    if (pb && root.contains(pb)) return pick(Number(pb.dataset.pick));
     const b = e.target.closest("[data-act],[data-stage],[data-goto]");
     if (!b || !root.contains(b)) return;
     if (b.dataset.stage != null) return go(deck.findIndex((x) => x.stage === Number(b.dataset.stage)));
@@ -300,7 +329,10 @@ export function present(lesson, { onExit }) {
   function onKey(e) {
     if (e.target.closest?.("input,textarea,select")) return;
     if (document.querySelector(".modal-backdrop")) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
     const k = e.key;
+    // A focused answer choice handles Enter / Space itself (select), so they do not advance the slide.
+    if ((k === " " || k === "Enter") && e.target.closest?.("[data-pick]")) return;
     if (k === "ArrowRight" || k === "PageDown") { e.preventDefault(); act("next"); }
     else if (k === "ArrowLeft" || k === "PageUp") { e.preventDefault(); act("prev"); }
     else if (k === "ArrowDown" || k === "ArrowUp") {
@@ -312,6 +344,8 @@ export function present(lesson, { onExit }) {
       target?.scrollBy({ top: (k === "ArrowDown" ? 1 : -1) * target.clientHeight * 0.4, behavior: "smooth" });
     }
     else if (k === " " || (k === "Enter" && !e.target.closest("button,a"))) { e.preventDefault(); advance(); }
+    else if (/^[a-d]$/i.test(k) && (slide().type === "question" || slide().type === "modeled")) { e.preventDefault(); pick(k.toUpperCase().charCodeAt(0) - 65); }
+    else if (k === "Backspace" || k === "Delete") { if (st.sel != null || st.reveal) { e.preventDefault(); act("reset"); } }
     else if (k === "r" || k === "R") act("answer");
     else if (k === "e" || k === "E") act("evidence");
     else if (k === "h" || k === "H") act("hide");
@@ -375,7 +409,7 @@ export function teacherPanelHTML(lesson, deck, st, selection, { presenter = fals
     <h3>Jump to slide</h3>
     <div class="row" style="gap:4px">${deck.map((d, k) => `<button class="btn btn-sm ${k === st.i ? "btn-primary" : "btn-outline"}" data-goto="${k}" style="min-width:38px;padding:4px 8px">${k + 1}</button>`).join("")}</div>
     <h3>Keyboard</h3>
-    <p class="small"><kbd>→</kbd>/<kbd>←</kbd> slides · <kbd>↓</kbd>/<kbd>↑</kbd> scroll long text · <kbd>Space</kbd> next reveal step · <kbd>R</kbd> reveal · <kbd>E</kbd> evidence · <kbd>H</kbd> hide · <kbd>1</kbd>–<kbd>5</kbd> stages · <kbd>F</kbd> full screen · <kbd>T</kbd> panel · <kbd>Esc</kbd> exit</p>
+    <p class="small"><kbd>→</kbd>/<kbd>←</kbd> slides · <kbd>↓</kbd>/<kbd>↑</kbd> scroll long text · <kbd>A</kbd>–<kbd>D</kbd> or click/tap select an answer · <kbd>Backspace</kbd> reset selection · <kbd>Space</kbd> next reveal step · <kbd>R</kbd> reveal · <kbd>E</kbd> evidence · <kbd>H</kbd> hide · <kbd>1</kbd>–<kbd>5</kbd> stages · <kbd>F</kbd> full screen · <kbd>T</kbd> panel · <kbd>Esc</kbd> exit</p>
     <h3>Printables</h3>
     <p class="small"><a href="#/print?week=${lesson.week}&exam=SAT" target="_blank" rel="noopener">SAT worksheet</a> · <a href="#/print?week=${lesson.week}&exam=GAT" target="_blank" rel="noopener">GAT worksheet</a> · <a href="#/print?week=${lesson.week}&exam=SAT&key=1" target="_blank" rel="noopener">SAT key</a> · <a href="#/print?week=${lesson.week}&exam=GAT&key=1" target="_blank" rel="noopener">GAT key</a></p>`;
 }

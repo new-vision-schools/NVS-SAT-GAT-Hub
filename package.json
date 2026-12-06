@@ -1,0 +1,15 @@
+{
+  "name": "nvs-sat-gat-learning-hub",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "NVS SAT & GAT Learning Hub — static site (no build step). This file only enables the optional local content validator.",
+  "scripts": {
+    "validate": "node tools/validate-content.js",
+    "serve": "python3 -m http.server 8080",
+    "verify": "node tools/verify-quantitative.js",
+    "audit": "node tools/audit-phase3.js",
+    "audit4": "node tools/audit-phase4.js",
+    "audit5": "node tools/audit-phase5.js"
+  }
+}

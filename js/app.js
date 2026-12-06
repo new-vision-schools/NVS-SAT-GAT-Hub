@@ -6,6 +6,14 @@ import { loadContent, content } from "./core/content.js";
 import { analytics } from "./services/analytics.js";
 import { $, $$, setTitle, loadingHTML } from "./core/ui.js";
 import { escapeHTML } from "./core/sanitize.js";
+import { store } from "./core/store.js";
+
+/** Highlight the navigation item of the context a focused practice set belongs to. */
+function practiceNav(q = {}) {
+  if (q.from === "classroom") return "classroom";
+  if (q.module) return "sat";
+  return String(q.exam || "").toLowerCase();
+}
 
 const routes = [
   { re: /^\/?$/, page: () => import("./pages/home.js"), nav: "" },
@@ -17,7 +25,8 @@ const routes = [
   { re: /^\/modeling\/?$/, page: () => import("./pages/modeling.js"), nav: "modeling" },
   { re: /^\/modeling\/([\w.\-]+)$/, page: () => import("./pages/modeling.js"), nav: "modeling", keys: ["id"] },
   { re: /^\/bank\/?$/, page: () => import("./pages/bank.js"), nav: "bank" },
-  { re: /^\/practice\/?$/, page: () => import("./pages/bank.js"), nav: "bank", keys: [], mode: "practice" },
+  { re: /^\/practice\/?$/, page: () => import("./pages/bank.js"), nav: () => store.getSession()?.ctx?.nav || "", keys: [], mode: "practice" },
+  { re: /^\/practice-set\/?$/, page: () => import("./pages/focus.js"), nav: (m, q) => practiceNav(q) },
   { re: /^\/notebook\/?$/, page: () => import("./pages/notebook.js"), nav: "performance" },
   { re: /^\/simulator\/?$/, page: () => import("./pages/simulator.js"), nav: "simulator" },
   { re: /^\/simulator\/([\w.\-]+)$/, page: () => import("./pages/simulator.js"), nav: "simulator", keys: ["id"] },
@@ -27,6 +36,7 @@ const routes = [
 ];
 
 let cleanup = null;
+let routeToken = 0;
 const main = () => $("#main");
 
 function parseHash() {
@@ -36,13 +46,14 @@ function parseHash() {
 }
 
 async function route() {
+  const token = ++routeToken;   // a newer navigation makes any pending render stale
   const { path, query } = parseHash();
   if (typeof cleanup === "function") { try { cleanup(); } catch {} }
   cleanup = null;
   const el = main();
   let match = null, r = null;
   for (const x of routes) { const m = path.match(x.re); if (m) { match = m; r = x; break; } }
-  const navKey = r ? (typeof r.nav === "function" ? r.nav(match) : r.nav) : "";
+  const navKey = r ? (typeof r.nav === "function" ? r.nav(match, query) : r.nav) : "";
   $$(".main-nav a").forEach((a) => (a.dataset.nav === navKey ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
   closeNav();
   if (!r) {
@@ -55,7 +66,10 @@ async function route() {
   el.innerHTML = loadingHTML();
   try {
     const mod = await r.page();
-    cleanup = await mod.render(el, { params, query, mode: r.mode, path });
+    if (token !== routeToken) return;
+    const c = await mod.render(el, { params, query, mode: r.mode, path });
+    if (token !== routeToken) { if (typeof c === "function") { try { c(); } catch {} } return; }
+    cleanup = c;
     const scrollTarget = query.scroll ? null : 0;
     if (scrollTarget === 0) window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
     if (document.activeElement === document.body || !el.contains(document.activeElement)) el.focus({ preventScroll: true });
@@ -80,12 +94,34 @@ function closeNav() {
   $(".nav-toggle")?.setAttribute("aria-expanded", "false");
 }
 
+/* Header fit: show the full navigation only when it fits beside the logo and the
+   complete title; otherwise switch to the menu button (never squeeze or overlap). */
+function fitHeader() {
+  const header = $(".site-header"), inner = $(".header-inner"), brand = $(".site-header .brand"), nav = $("#main-nav");
+  if (!header || !inner || !brand || !nav) return;
+  header.classList.remove("nav-compact");
+  if (window.innerWidth < 1100) { header.classList.add("nav-compact"); return; }
+  const ul = nav.querySelector("ul");
+  const cs = getComputedStyle(inner);
+  const room = inner.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  const need = brand.getBoundingClientRect().width + parseFloat(cs.columnGap || cs.gap || 0) + ul.scrollWidth + 8;
+  if (need > room) header.classList.add("nav-compact");
+}
+
 function initShell() {
   const t = $(".nav-toggle");
-  t?.addEventListener("click", () => {
+  t?.addEventListener("click", (e) => {
+    e.stopPropagation();
     const open = $("#main-nav").classList.toggle("open");
     t.setAttribute("aria-expanded", String(open));
+    if (open) $("#main-nav a")?.focus();
   });
+  document.addEventListener("click", (e) => { if ($("#main-nav")?.classList.contains("open") && !e.target.closest(".site-header")) closeNav(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#main-nav")?.classList.contains("open")) { closeNav(); t?.focus(); } });
+  fitHeader();
+  let raf = 0;
+  window.addEventListener("resize", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(fitHeader); });
+  document.fonts?.ready?.then(fitHeader);
   $$("[data-year]").forEach((e) => (e.textContent = new Date().getFullYear()));
 }
 

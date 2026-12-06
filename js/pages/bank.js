@@ -126,9 +126,15 @@ function practice(el) {
   session.ids = session.ids.filter((id) => content.question(id));   // content may have been unpublished
   if (!session.ids.length) { store.clearSession(); location.hash = "#/bank"; return; }
   let mounted = null;
+  // Sessions opened from a lesson, Academy module or Strategy Essentials keep that context.
+  const cx = session.ctx || null;
+  const safeHref = (h) => (typeof h === "string" && h.startsWith("#/") ? h : "#/");
+  const ctxBar = cx ? `<div class="focus-bar">
+      <a class="btn btn-sm btn-outline" href="${escapeHTML(safeHref(cx.back?.href))}" data-back>${icon("arrowLeft", "icon-sm")} ${escapeHTML(cx.back?.label || "Back")}</a>
+      <a class="btn btn-sm btn-ghost" href="${escapeHTML(safeHref(cx.set?.href))}">${escapeHTML(cx.set?.label || "Choose another level")}</a></div>` : "";
 
-  el.innerHTML = `<div class="container page"><div class="practice-top">
-      <div><h1 class="sr-only">Practice session</h1><span class="eyebrow">${icon("layers", "icon-sm")} Practice session</span><div class="small muted">${escapeHTML(session.label)}</div></div>
+  el.innerHTML = `<div class="container page">${ctxBar}<div class="practice-top">
+      <div><h1 class="sr-only">Practice session</h1><span class="eyebrow">${icon("layers", "icon-sm")} ${cx ? escapeHTML(cx.eyebrow || "Practice") : "Practice session"}</span><div class="small muted">${escapeHTML(session.label)}</div></div>
       <div class="row"><span id="ps-num" class="badge" aria-live="polite"></span><button class="btn btn-sm btn-outline" data-act="end">End session</button></div></div>
     <div class="progress" aria-hidden="true" style="margin-bottom:20px"><span id="ps-bar"></span></div>
     <div id="ps-q"></div></div>`;
@@ -182,7 +188,7 @@ function practice(el) {
         ${wrongIds.length ? `<button class="btn btn-primary" data-act="retry-wrong">${icon("refresh", "icon-sm")} Retry the ${wrongIds.length} incorrect</button>` : ""}
         <a class="btn btn-outline" href="#/notebook">${icon("notebook", "icon-sm")} Error Notebook</a>
         <a class="btn btn-outline" href="#/performance">${icon("chart", "icon-sm")} My Performance</a>
-        <button class="btn btn-ghost" data-act="new">Start a new set</button>
+        ${cx ? `<a class="btn btn-outline" href="${escapeHTML(safeHref(cx.set?.href))}">Choose another level</a><a class="btn btn-ghost" href="${escapeHTML(safeHref(cx.back?.href))}">${icon("arrowLeft", "icon-sm")} ${escapeHTML(cx.back?.label || "Back")}</a>` : `<button class="btn btn-ghost" data-act="new">Start a new set</button>`}
       </div>`;
     if (done.length === qs.length) { session.completed = true; store.saveSession(session); }
   };
@@ -196,12 +202,12 @@ function practice(el) {
     if (a === "back") { session.index = Math.max(0, session.index - 1); store.saveSession(session); show(); }
     if (a === "end") {
       const left = session.ids.length - answeredCount();
-      if (left > 0 && !(await confirmDialog({ title: "End this session?", body: `You have ${left} unanswered question${left === 1 ? "" : "s"}. Your answers so far are saved, and you can resume this session later from the Question Bank.`, confirmLabel: "End and view summary" }))) return;
+      if (left > 0 && !(await confirmDialog({ title: "End this session?", body: `You have ${left} unanswered question${left === 1 ? "" : "s"}. Your answers so far are saved${cx ? "." : ", and you can resume this session later from the Question Bank."}`, confirmLabel: "End and view summary" }))) return;
       session.index = session.ids.length; store.saveSession(session); summary();
     }
     if (a === "retry-wrong") {
       const ids = session.ids.filter((id) => session.answers[id] && !session.answers[id].correct);
-      store.saveSession({ id: Date.now().toString(36), createdAt: Date.now(), label: "Retry: incorrect answers from previous set", ids, index: 0, answers: {} });
+      store.saveSession({ id: Date.now().toString(36), createdAt: Date.now(), label: "Retry: incorrect answers from previous set", ids, index: 0, answers: {}, ...(cx ? { ctx: cx } : {}) });
       location.hash = `#/practice?r=${Date.now().toString(36)}`;
     }
     if (a === "new") { store.clearSession(); location.hash = "#/bank"; }

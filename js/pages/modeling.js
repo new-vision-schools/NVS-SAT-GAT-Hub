@@ -61,7 +61,7 @@ function viewer(el, id) {
   }
   setTitle(`Walkthrough · ${q.skill}`);
   const n = q.steps.length;
-  let step = -1, revealed = false;
+  let step = -1, revealed = false, pred = null;   // pred: the student's predicted answer (never scored or recorded)
 
   const state = () => {
     let hl = [], elim = [], hiC = [], cats = [];
@@ -82,10 +82,13 @@ function viewer(el, id) {
       <div class="q-layout ${stim ? "" : "single"}">
         <div class="stack">${stim}
           <div class="q-panel">${metaHTML(q)}${promptHTML(q)}
-            ${choicesHTML(q, { locked: true, reveal: revealed, selected: null, eliminated: revealed ? [] : elim, highlighted: revealed ? [] : hiC })}</div></div>
+            ${choicesHTML(q, { locked: revealed, reveal: revealed, selected: pred, eliminated: revealed ? [] : elim, highlighted: revealed ? [] : hiC, name: "predict" })}
+            <div class="predict-line" aria-live="polite">${revealed
+              ? (pred == null ? `<span class="muted">You did not record a prediction.</span>` : pred === q.answer ? `${icon("check", "icon-sm")} Your prediction, <strong>${LETTERS[pred]}</strong>, matches the expert’s answer.` : `Your prediction was <strong>${LETTERS[pred]}</strong>; the expert’s answer is <strong>${LETTERS[q.answer]}</strong>. Compare the reasoning in the steps.`)
+              : pred == null ? `<span class="muted">Select the answer you predict. You can change it at any time before you reveal the answer.</span>` : `Your prediction: <strong>${LETTERS[pred]}</strong> <button class="btn btn-sm btn-ghost" data-a="clear">Clear prediction</button>`}</div></div></div>
         <div class="steps-panel" aria-live="polite">
           <div class="step-track" aria-hidden="true">${q.steps.map((_, k) => `<span class="${k < step ? "done" : k === step ? "current" : ""}"></span>`).join("")}</div>
-          ${step < 0 ? `<div class="step-card"><div class="step-num">Before you begin</div><h2 class="h4">Try it yourself first</h2><p>Read the question and choose an answer in your head. Then start the walkthrough and compare your reasoning with the expert’s.</p></div>` : ""}
+          ${step < 0 ? `<div class="step-card"><div class="step-num">Before you begin</div><h2 class="h4">Try it yourself first</h2><p>Read the stimulus and the question, then <strong>select the answer you predict</strong>. Start the walkthrough to compare your reasoning with the expert’s, step by step. Your prediction is not scored.</p></div>` : ""}
           ${q.steps.slice(0, step + 1).map((s, k) => `<div class="step-card ${k < step ? "past" : ""}"><div class="step-num">Step ${k + 1} of ${n}</div><h2 class="h4">${escapeHTML(s.title)}</h2><p>${rich(s.text)}</p></div>`).join("")}
           <div class="practice-actions">
             <button class="btn btn-outline" data-a="prev" ${step < 0 ? "disabled" : ""}>${icon("arrowLeft", "icon-sm")} Previous step</button>
@@ -94,23 +97,32 @@ function viewer(el, id) {
             <button class="btn btn-ghost" data-a="restart">${icon("refresh", "icon-sm")} Restart walkthrough</button>
           </div>
           ${revealed ? feedbackHTML(q, null, { title: `Correct answer: ${LETTERS[q.answer]}` }) : ""}
+          ${practiceLink ? `<div class="model-next"><a class="btn btn-outline" href="${practiceLink.href}">${icon("layers", "icon-sm")} ${escapeHTML(practiceLink.label)}</a>${backLink ? `<a class="btn btn-ghost" href="${backLink.href}">${icon("arrowLeft", "icon-sm")} ${escapeHTML(backLink.label)}</a>` : ""}</div>` : ""}
         </div>
       </div>`;
   };
 
+  // Keep the Academy / Strategy Essentials context: back to the module, then practise the same skill.
+  const ex = String(q.exam).toLowerCase();
+  const weekReady = q.week != null && content.weekIsReady(q.week);
+  const backLink = q.module ? { href: `#/sat/module/${encodeURIComponent(q.module)}`, label: "Return to the module" } : weekReady ? { href: `#/${ex}/week/${q.week}`, label: `Return to the Week ${q.week} skill module` } : null;
+  const practiceLink = q.module ? { href: `#/practice-set?module=${encodeURIComponent(q.module)}&from=essentials`, label: "Practice this skill" } : weekReady ? { href: `#/practice-set?exam=${q.exam}&week=${q.week}&from=academy`, label: "Practice this skill" } : null;
   const sibs = content.questions({ bank: "modeled" });
   const idx = sibs.findIndex((x) => x.id === id);
   el.innerHTML = `<div class="container page">
-    <div class="row-between" style="margin-bottom:14px"><p class="small" style="margin:0"><a href="#/modeling">Expert Modeling</a> / ${escapeHTML(q.exam)} · ${q.week != null ? `Week ${q.week}` : q.module ? `<a href="#/sat/module/${escapeHTML(q.module)}">Strategy Essentials: ${escapeHTML(content.module(q.module)?.title || q.skill)}</a>` : ""}</p>
+    <div class="row-between" style="margin-bottom:14px"><p class="small" style="margin:0"><a href="#/modeling">Expert Modeling</a> / ${escapeHTML(q.exam)} · ${q.week != null ? (weekReady ? `<a href="#/${ex}/week/${q.week}">Week ${q.week}: ${escapeHTML(q.skill)}</a>` : `Week ${q.week}`) : q.module ? `<a href="#/sat/module/${escapeHTML(q.module)}">Strategy Essentials: ${escapeHTML(content.module(q.module)?.title || q.skill)}</a>` : ""}</p>
       <div class="row">${idx > 0 ? `<a class="btn btn-sm btn-outline" href="#/modeling/${sibs[idx - 1].id}">${icon("arrowLeft", "icon-sm")} Previous question</a>` : ""}${idx < sibs.length - 1 ? `<a class="btn btn-sm btn-outline" href="#/modeling/${sibs[idx + 1].id}">Next question ${icon("arrowRight", "icon-sm")}</a>` : ""}</div></div>
     <h1 style="font-size:1.6rem">${escapeHTML(q.skill)} — modeled question</h1>
     <div id="mv"></div></div>`;
   const onClick = (e) => {
+    const c = e.target.closest("[data-choice]");
+    if (c && el.contains(c)) { if (!revealed) { const i = Number(c.dataset.choice); pred = pred === i ? null : i; draw(); el.querySelector(`[data-choice="${i}"]`)?.focus({ preventScroll: true }); } return; }
     const a = e.target.closest("[data-a]")?.dataset.a; if (!a) return;
     if (a === "next" && step < n - 1) step++;
     if (a === "prev" && step >= 0) step--;
     if (a === "reveal") revealed = true;
-    if (a === "restart") { step = -1; revealed = false; }
+    if (a === "restart") { step = -1; revealed = false; pred = null; }
+    if (a === "clear") pred = null;
     draw();
     if (a === "reveal") $(".feedback", el)?.focus();
   };
@@ -118,6 +130,9 @@ function viewer(el, id) {
     if (e.target.closest("input,select,textarea")) return;
     if (e.key === "ArrowRight" && step < n - 1) { step++; draw(); }
     if (e.key === "ArrowLeft" && step >= 0) { step--; draw(); }
+    if (!revealed && !e.ctrlKey && !e.metaKey && !e.altKey && /^[a-d]$/i.test(e.key) && e.key.toUpperCase().charCodeAt(0) - 65 < q.choices.length) {
+      pred = e.key.toUpperCase().charCodeAt(0) - 65; draw(); el.querySelector(`[data-choice="${pred}"]`)?.focus({ preventScroll: true });
+    }
   };
   el.addEventListener("click", onClick);
   document.addEventListener("keydown", onKey);

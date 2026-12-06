@@ -5,7 +5,7 @@ import { icon } from "../core/icons.js";
 import { present, buildDeck, teacherPanelHTML } from "../engines/classroom.js";
 
 export function render(el, { params, query }) {
-  if (params.week) return query.presenter ? presenterView(el, Number(params.week)) : launch(el, Number(params.week));
+  if (params.week) return query.presenter ? presenterView(el, Number(params.week)) : launch(el, Number(params.week), Number(query.slide) || 0);
   setTitle("Classroom Mode");
   const weeks = content.curriculum();
   el.innerHTML = `<div class="container page">
@@ -29,7 +29,7 @@ export function render(el, { params, query }) {
   </div>`;
 }
 
-function launch(el, week) {
+function launch(el, week, startAt = 0) {
   const w = content.week(week);
   const lesson = content.lesson(week);
   setTitle(`Week ${week} Lesson`);
@@ -41,7 +41,7 @@ function launch(el, week) {
     return;
   }
   el.innerHTML = `<div class="container page"><p class="muted">The Week ${week} lesson is open in Classroom Mode. <a href="#/classroom">Return to the lesson list</a>.</p></div>`;
-  const cleanup = present(lesson, { onExit: () => { location.hash = "#/classroom"; } });
+  const cleanup = present(lesson, { startAt, onExit: () => { location.hash = "#/classroom"; } });
   return cleanup;
 }
 

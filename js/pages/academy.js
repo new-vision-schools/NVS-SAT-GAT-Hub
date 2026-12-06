@@ -35,7 +35,7 @@ export function render(el, { params, query }) {
     if (ready && !all.length) return `<div class="skill-row available"><div><h3 class="h4">${escapeHTML(skill)}</h3><div class="skill-meta">Week ${wk} cumulative review · each question is recorded under its own domain and skill</div></div>
       <div class="row"><span class="badge ok">Available</span><a class="btn btn-sm btn-${I.cls}" href="#/${exam.toLowerCase()}/week/${wk}">Open Week ${wk} ${icon("arrowRight", "icon-sm")}</a></div></div>`;
     if (ready) return `<div class="skill-row available"><div><h3 class="h4">${escapeHTML(skill)}</h3><div class="skill-meta">${weeksOf.length > 1 ? `Weeks ${weeksOf.join(" and ")}` : `Week ${wk}`} · ${all.length} practice questions · ${attempted} attempted</div></div>
-      <div class="row"><span class="badge ok">Available</span>${modAny ? `<a class="btn btn-sm btn-ghost" href="#/${exam.toLowerCase()}/module/${modAny.id}">Instruction module</a>` : ""}${weeksOf.length > 1 ? `<a class="btn btn-sm btn-outline" href="#/bank?exam=${exam}&skill=${encodeURIComponent(skill)}&start=1">Practice all</a>` : ""}<a class="btn btn-sm btn-${I.cls}" href="#/${exam.toLowerCase()}/week/${wk}">Open skill ${icon("arrowRight", "icon-sm")}</a></div></div>`;
+      <div class="row"><span class="badge ok">Available</span>${modAny ? `<a class="btn btn-sm btn-ghost" href="#/${exam.toLowerCase()}/module/${modAny.id}">Instruction module</a>` : ""}${weeksOf.length > 1 ? `<a class="btn btn-sm btn-outline" href="#/practice-set?exam=${exam}&skill=${encodeURIComponent(skill)}&from=academy">Practice all</a>` : ""}<a class="btn btn-sm btn-${I.cls}" href="#/${exam.toLowerCase()}/week/${wk}">Open skill ${icon("arrowRight", "icon-sm")}</a></div></div>`;
     return `<div class="skill-row planned"><div><h3 class="h4" style="color:var(--ink-3)">${escapeHTML(skill)}</h3><div class="skill-meta">${wk ? `Scheduled for Week ${wk} · content in development` : "Not covered in the seven-week program"}</div></div>
       <span class="badge planned">${wk ? `Week ${wk} — in development` : "Not in the 7-week program"}</span></div>`;
   };
@@ -112,8 +112,8 @@ function skillModule(el, exam, week) {
       <div class="stack">
         <div class="card ${I.cls}"><h2 class="h3">Practice bank</h2><p class="muted small">${bank.length} questions. Choose any level — you can switch at any time.</p>
           ${byDiff.map((b) => `<div class="skill-row" style="margin-bottom:8px"><div><h3 class="h4">${b.df}</h3><div class="skill-meta">${b.done}/${b.n} attempted${b.done ? ` · ${b.acc}% first-attempt accuracy` : ""}</div></div>
-            <a class="btn btn-sm btn-${I.cls}" href="#/bank?exam=${exam}&week=${week}&bank=independent&difficulty=${b.df}&start=1">Practice</a></div>`).join("")}
-          <a class="btn btn-outline" style="width:100%;margin-top:6px" href="#/bank?exam=${exam}&week=${week}&bank=independent&start=1">Practice all ${bank.length}</a></div>
+            <a class="btn btn-sm btn-${I.cls}" href="#/practice-set?exam=${exam}&week=${week}&from=academy&level=${b.df}" ${b.n ? "" : 'aria-disabled="true"'}>Practice</a></div>`).join("")}
+          <a class="btn btn-outline" style="width:100%;margin-top:6px" href="#/practice-set?exam=${exam}&week=${week}&from=academy&level=all">Practice all ${bank.length}</a></div>
         <div class="card"><h2 class="h3">For teachers</h2>
           <div class="stack"><a class="btn btn-primary" style="width:100%" href="#/classroom/${week}">${icon("presentation", "icon-sm")} Launch Week ${week} lesson</a>
           <a class="btn btn-outline" style="width:100%" href="#/print?week=${week}&exam=${exam}">${icon("printer", "icon-sm")} Printable worksheet</a></div></div>
@@ -183,8 +183,8 @@ function essentialsView(el, m) {
       <div class="stack">
         <div class="card sat"><h2 class="h3">Practice</h2><p class="muted small">${practice.length} questions: Foundation, Intermediate and Advanced. Feedback after every answer.</p>
           ${byDiff.map((b) => `<div class="skill-row" style="margin-bottom:8px"><div><h3 class="h4">${b.df}</h3><div class="skill-meta">${b.done}/${b.n} attempted${b.done ? ` · ${b.acc}% first-attempt accuracy` : ""}</div></div>
-            <a class="btn btn-sm btn-sat" href="#/bank?exam=SAT&module=${escapeHTML(m.id)}&bank=essentials&difficulty=${b.df}&start=1">Practice</a></div>`).join("")}
-          <a class="btn btn-outline" style="width:100%;margin-top:6px" href="#/bank?exam=SAT&module=${escapeHTML(m.id)}&bank=essentials&start=1">Practice all ${practice.length}</a></div>
+            <a class="btn btn-sm btn-sat" href="#/practice-set?module=${encodeURIComponent(m.id)}&from=essentials&level=${b.df}">Practice</a></div>`).join("")}
+          <a class="btn btn-outline" style="width:100%;margin-top:6px" href="#/practice-set?module=${encodeURIComponent(m.id)}&from=essentials&level=all">Practice all ${practice.length}</a></div>
         <div class="card"><h2 class="h3">Recap</h2><ul>${(m.recap || []).map((r) => `<li>${rich(r)}</li>`).join("")}</ul></div>
         <div class="card"><h2 class="h3">Printables</h2><a class="btn btn-outline" style="width:100%" href="#/print?module=${escapeHTML(m.id)}">${icon("printer", "icon-sm")} Printable module worksheet</a></div>
         ${others.length ? `<div class="card"><h2 class="h3">Other Strategy Essentials</h2>${others.map((o) => `<a class="skill-row available" style="text-decoration:none;color:inherit;margin-bottom:6px" href="#/sat/module/${escapeHTML(o.id)}"><div><h3 class="h4">${escapeHTML(o.title)}</h3><div class="skill-meta">${escapeHTML(o.domain)}</div></div>${icon("arrowRight", "icon-sm")}</a>`).join("")}</div>` : ""}
