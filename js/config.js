@@ -14,8 +14,8 @@
  * (analytics and the admin portal will show a "not configured" state).
  */
 export const CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: "",
+  SUPABASE_URL: "https://mrdgjabiyuujwueotduw.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_epWR7IKCExx9dbBmylKSfQ_uBk9xUQ6",
 
   // Supabase JavaScript client, loaded only when Supabase is configured.
   SUPABASE_JS_CDN: "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm",
